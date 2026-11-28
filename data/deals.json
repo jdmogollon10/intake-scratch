@@ -2,22 +2,32 @@
  {
   "src": "PR Newswire",
   "type": "M&A",
+  "industry": "Financials",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "First Citizens Bank Enters into Whole Bank Purchase of United Fidelity Bank, fsb",
+  "link": "https://www.prnewswire.com/news-releases/first-citizens-bank-enters-into-whole-bank-purchase-of-united-fidelity-bank-fsb-302951956.html",
+  "date": "2026-11-28T00:40:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "Financials",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Peak Credit Union Announces Agreement to Acquire Southwest Heritage Bank",
+  "link": "https://www.prnewswire.com/news-releases/peak-credit-union-announces-agreement-to-acquire-southwest-heritage-bank-302951825.html",
+  "date": "2026-11-27T22:30:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
   "industry": "Technology",
   "region": "—",
   "value": "Undisclosed",
   "title": "MDA SPACE COMPLETES ACQUISITION OF BLUE CANYON TECHNOLOGIES",
   "link": "https://www.prnewswire.com/news-releases/mda-space-completes-acquisition-of-blue-canyon-technologies-302951817.html",
   "date": "2026-11-27T15:49:00Z"
- },
- {
-  "src": "WSJ",
-  "type": "IPO",
-  "industry": "—",
-  "region": "Europe",
-  "value": "Undisclosed",
-  "title": "Swiss Bourse to Launch IPO Academy in Bid to Encourage European Listings",
-  "link": "https://www.wsj.com/finance/swiss-bourse-to-launch-ipo-academy-in-bid-to-encourage-european-listings-d98da166?mod=rss_markets_main",
-  "date": "2026-11-27T13:03:00Z"
  },
  {
   "src": "PE Wire",
@@ -168,15 +178,5 @@
   "title": "Dodgers Owner Todd Boehly Clinches Deal for Overseas Assets of Russia’s Lukoil",
   "link": "https://www.wsj.com/business/deals/dodgers-owner-todd-boehly-clinches-deal-for-overseas-assets-of-russias-lukoil-9679356a?mod=pls_whats_news_us_business_f",
   "date": "2026-11-25T18:41:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "Financials",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Luminate Bank Acquires Select Assets of Real Genius, Expanding Consumer-Direct Mortgage Capabilities",
-  "link": "https://www.prnewswire.com/news-releases/luminate-bank-acquires-select-assets-of-real-genius-expanding-consumer-direct-mortgage-capabilities-302950008.html",
-  "date": "2026-11-25T17:00:00Z"
  }
 ]
