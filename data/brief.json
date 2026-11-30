@@ -1,159 +1,223 @@
 {
  "status": "live",
- "session": "Friday, November 27, 2026",
- "builtAt": "2026-11-27T12:00:00Z",
+ "session": "Monday, November 30, 2026",
+ "builtAt": "2026-11-30T12:00:00Z",
  "tape": [
   {
    "n": "S&P 500",
-   "v": "7,182.78",
-   "c": "&minus;0.25% Wed",
-   "dir": "down"
+   "v": "7,297.49",
+   "c": "+1.60% Fri",
+   "dir": "up"
   },
   {
    "n": "Nasdaq Comp",
-   "v": "23,585.80",
-   "c": "&minus;0.62% Wed",
-   "dir": "down"
+   "v": "24,129.50",
+   "c": "+2.31% Fri",
+   "dir": "up"
   },
   {
    "n": "Dow",
-   "v": "50,182.95",
-   "c": "+0.33% Wed",
+   "v": "50,774.94",
+   "c": "+1.18% Fri",
    "dir": "up"
   }
  ],
- "tapeLine": "Latest US close is Wednesday 25 November: S&amp;P 500 &minus;0.25% to 7,182.78; Nasdaq Composite &minus;0.62% to 23,585.80; Dow +0.33% to 50,182.95 (CNBC; Investing.com, 25 Nov). Markets were shut Thursday for Thanksgiving and reopen today for a session ending 1:00 p.m. ET (TipRanks, 27 Nov).",
- "matters": "<p>US index futures were sharply higher before today&rsquo;s half-day session. TipRanks had Nasdaq-100, S&amp;P 500 and Dow futures up 2.38%, 1.74% and 1.30% as of 5:41 a.m. ET; other early-morning snapshots differ because they were taken at different times (TipRanks; SSBCrack; BeInCrypto, 27 Nov). Reports attribute the move to a rebound in chipmakers and other tech shares after Wednesday&rsquo;s intraday flush, with easing worries about the profitability of AI spending; BeInCrypto put S&amp;P 500 futures above 7,300 even as Nvidia sits on S&amp;P Global&rsquo;s CreditWatch negative (BeInCrypto; SSBCrack, 27 Nov).</p><p>Thursday&rsquo;s overseas sessions set that up. Per AP, the Nikkei 225 rose about 0.9% to 57,499.16, Taiwan&rsquo;s Taiex 2.5% and the Hang Seng 1.2%, and the Kospi recovered slightly after a 6.2% drop the day before; AP and Yahoo Finance said the new US Section 301 tariff proposals were seen as less damaging than feared (AP via US News and BNN Bloomberg; Yahoo Finance, 26 Nov). In Europe, Frankfurt and Paris were up nearly 2% and London about 1.6% at midday per Yahoo Finance. No major US data or earnings are scheduled today, and volume is expected to be thin (TipRanks, 27 Nov).</p>",
+ "tapeLine": "Latest US close is Friday 27 November&rsquo;s half-day session: S&amp;P 500 +1.60% to 7,297.49; Nasdaq Composite +2.31% to 24,129.50; Dow +1.18% (+591.99 points) to 50,774.94, with all 11 S&amp;P sectors higher (Kiplinger; JBizNews, 27 Nov). For the holiday-shortened week the S&amp;P 500 rose 5.60%, the Nasdaq 6.68% and the Dow 5.46% (Kiplinger, 27 Nov).",
+ "matters": "<p>US index futures were higher again before today&rsquo;s open, led by tech. Snapshots differ by time: Yahoo Finance had Nasdaq-100 futures up about 1%, S&amp;P 500 about 0.5% and Dow about 0.2%; CNBC first had 0.8%, 0.4% and 0.18% and later reported the gains narrowing to roughly 0.3%, 0.1% and flat (Yahoo Finance; CNBC, 30 Nov). Reports cite improving AI sentiment after last week&rsquo;s rebound, with Jensen Huang&rsquo;s House appearance tomorrow and Friday&rsquo;s November jobs report ahead (Yahoo Finance; Traders Union, 30 Nov). Investing.com notes the Fed is widely expected to raise rates in December (Investing.com, 30 Nov).</p><p>Asia rallied overnight. Per AP and BNN Bloomberg, the Nikkei 225 rose 2.3% to 60,070.75, the Kospi 6.2% to 5,221.17, the Taiex 4.6%, the Shanghai Composite 1.9% to 3,674.49 and the Hang Seng about 0.8&ndash;0.9% (BNN Bloomberg; AP via ClickOnDetroit, 30 Nov). In Europe, Reuters had the Stoxx 600 up 0.6% to 648 by 0804 GMT, with Spain&rsquo;s market up 1.5% after Sunday&rsquo;s election (Reuters via Investing.com, 30 Nov). Today&rsquo;s US calendar is light: the Chicago PMI at 9:45 a.m. ET (MNI; CNBC, 29 Nov).</p>",
  "calendar": [
   {
-   "time": "09:30 ET Fri",
-   "event": "NYSE and Nasdaq open for shortened session",
+   "time": "09:45 ET Mon",
+   "event": "Chicago PMI (Nov)",
    "consensus": "&mdash;",
-   "prior": "&mdash;",
-   "impact": "low"
-  },
-  {
-   "time": "13:00 ET Fri",
-   "event": "NYSE and Nasdaq early close",
-   "consensus": "&mdash;",
-   "prior": "&mdash;",
-   "impact": "low"
-  },
-  {
-   "time": "14:00 ET Fri",
-   "event": "SIFMA-recommended early close for US bond markets",
-   "consensus": "&mdash;",
-   "prior": "&mdash;",
+   "prior": "55.3",
    "impact": "low"
   },
   {
    "time": "Tue 1 Dec",
-   "event": "Jensen Huang scheduled before House committees (Benzinga; Seoul Economic Daily, 25&ndash;26 Nov)",
+   "event": "Jensen Huang closed-door transcribed interview with three House committees (Axios; Let&rsquo;s Data Science, Nov)",
    "consensus": "&mdash;",
    "prior": "&mdash;",
    "impact": "medium"
+  },
+  {
+   "time": "10:00 ET Tue",
+   "event": "ISM Manufacturing (Nov)",
+   "consensus": "55.0",
+   "prior": "55.5",
+   "impact": "medium"
+  },
+  {
+   "time": "Wed 2 Dec",
+   "event": "ADP employment (Nov)",
+   "consensus": "+80k",
+   "prior": "&mdash;",
+   "impact": "medium"
+  },
+  {
+   "time": "Thu 3 Dec",
+   "event": "ISM Services (Nov)",
+   "consensus": "54.5",
+   "prior": "&mdash;",
+   "impact": "medium"
+  },
+  {
+   "time": "08:30 ET Fri 4 Dec",
+   "event": "November jobs report; payroll consensus about 80k&ndash;90k, unemployment 4.1&ndash;4.2% (TalkMarkets; Univest)",
+   "consensus": "80k&ndash;90k",
+   "prior": "&mdash;",
+   "impact": "high"
   }
  ],
- "alsoOnTape": "No major US economic releases or corporate earnings are scheduled today (TipRanks, 27 Nov). Treasury, dollar and gold levels since Wednesday&rsquo;s close were not confirmed in this morning&rsquo;s search and are left out; oil figures seen were not cleanly attributable and are left out.",
+ "alsoOnTape": "US 10-year Treasury yield around 4.93% this morning (Euronews, 30 Nov). Brent figures conflict &mdash; about $92 per Euronews and Saxo versus $96.10 in an Analytics Insight FTSE-open report &mdash; and are left out; Euronews and AP tie the rise to Strait of Hormuz tension and an OPEC+ meeting that ended without disclosed 2027 targets (Euronews; BNN Bloomberg, 30 Nov).",
  "overnight": [
-  "<b>US futures</b> &mdash; Nasdaq-100 +2.38%, S&amp;P 500 +1.74%, Dow +1.30% as of 5:41 a.m. ET; a premarket snapshot, not a close (TipRanks, 27 Nov).",
-  "<b>Asia, Thursday</b> &mdash; Nikkei 225 about +0.9% to 57,499.16; Taiex +2.5%; Hang Seng +1.2%; Kospi slightly higher after a 6.2% fall on Wednesday (AP via US News; BNN Bloomberg, 26 Nov).",
-  "<b>Europe, Thursday</b> &mdash; Frankfurt and Paris up nearly 2% and London about 1.6% at midday (Yahoo Finance, 26 Nov); full-day closes not confirmed and left out."
+  "<b>US futures</b> &mdash; Nasdaq-100 about +1%, S&amp;P 500 about +0.5%, Dow about +0.2% in an early snapshot; CNBC later saw the gains narrow to about +0.3%, +0.1% and flat. Premarket, not closes (Yahoo Finance; CNBC, 30 Nov).",
+  "<b>Asia, Monday</b> &mdash; Nikkei 225 +2.3% to 60,070.75; Kospi +6.2% to 5,221.17; Taiex +4.6%; Shanghai Composite +1.9% to 3,674.49; Hang Seng about +0.8&ndash;0.9%; ASX 200 +1.1% to 8,929.00 (BNN Bloomberg; AP via ClickOnDetroit, 30 Nov).",
+  "<b>Europe, Monday</b> &mdash; Stoxx 600 +0.6% to 648 by 0804 GMT; Spain +1.5% after the election (Reuters via Investing.com, 30 Nov). Closes not yet available and left out."
  ],
  "deals": [
-  "<b>Lukoil International / US-led consortium</b> &mdash; group led by Eldridge, with the US International Development Finance Corporation, UAE-based Catena Investment Holding and Xtellus Partners, agreed to buy Lukoil&rsquo;s international assets; per Reuters the deal involves $10 billion in securities, with the assets valued around $16 billion. Subject to US Treasury approval (BNN Bloomberg; The National, 25&ndash;26 Nov).",
-  "<b>PHINIA / FMP Group</b> &mdash; PHINIA agreed to acquire FMP Group, the Australian business behind Bendix brakes and Trico wipers, in a deal reported at US$160 million (Australian Car Mechanic, 26 Nov).",
-  "<b>APR Corp. / Brand 501</b> &mdash; APR agreed to acquire Dr. Melaxin operator Brand 501 for about 390 billion won, disclosed in a regulatory filing Thursday (World Today Journal, 27 Nov)."
+  "<b>Targa Resources / Kinetik</b> &mdash; definitive agreement to acquire Kinetik for about $13.3 billion in cash and stock, including about $4.1 billion of net debt; closing expected Q1 2027 subject to shareholder approval (StockTitan, 30 Nov).",
+  "<b>Clariant / Ashland</b> &mdash; Clariant agreed to buy Ashland for about $4.7 billion, US$74 per share in cash, and to sell its Adsorbents division to Minerals Technologies for US$957 million (Newsquawk; Belters News, 30 Nov).",
+  "<b>Accelleron / DESMI</b> &mdash; Accelleron agreed to acquire Danish marine pump maker DESMI at an enterprise value of about $545 million (TipRanks, 30 Nov).",
+  "<b>SpaceX / Tesla</b> &mdash; reported to be nearing an all-share merger; unconfirmed by the companies (Newsquawk; Yahoo Finance, 30 Nov)."
  ],
  "macro": [
-  "<b>US calendar</b> &mdash; no major economic data scheduled for today&rsquo;s shortened session (TipRanks, 27 Nov).",
-  "<b>Fed</b> &mdash; Yahoo Finance reported that expectations of a December hike rose after US inflation hit a three-year high; decision 9 Dec (Yahoo Finance, 26 Nov)."
+  "<b>US calendar</b> &mdash; Chicago PMI today at 9:45 a.m. ET, prior 55.3 (Newsquawk; MNI); ISM Manufacturing Tuesday, consensus about 55.0 vs 55.5 prior (XTB, 30 Nov); November payrolls Friday (TalkMarkets).",
+  "<b>Fed</b> &mdash; a December hike is widely expected per Investing.com; the meeting is 8&ndash;9 December (Investing.com; Tyrian Trade, 30 Nov).",
+  "<b>Treasuries</b> &mdash; 10-year near 4.93% this morning (Euronews, 30 Nov) vs 4.896% at Friday&rsquo;s close (Investomine, 27 Nov)."
  ],
  "flow": [
   "Breadth, dealer gamma, put-call and skew are paid data and are not on this page."
  ],
  "levels": [],
  "regime": {
-  "tag": "A tech-led futures rebound into a thin, holiday-shortened session, after Wednesday's intraday flush and a closed Thursday.",
-  "sizing": "Today closes at 1:00 p.m. ET for stocks and 2:00 p.m. ET for bonds; liquidity is thin by schedule."
+  "tag": "A tech-led rebound week carried into Monday, with Asia sharply higher and a heavy US calendar from Tuesday into Friday's payrolls.",
+  "sizing": "Event-dense week: Huang interview Tuesday, ISM Tuesday and Thursday, payrolls Friday, Fed meeting the following week."
  },
  "watchlist": [],
- "secondOrder": "Futures are pointing to a gain larger than Wednesday&rsquo;s whole S&amp;P decline, on a day with no data and a short session. Thursday&rsquo;s overseas rally was read as relief that the tariff proposals were milder than feared, while the proposals themselves have not changed. Observations, not forecasts.",
+ "secondOrder": "Last week&rsquo;s gains came after what reports call the S&amp;P&rsquo;s and Nasdaq&rsquo;s worst November since 2008 (Kiplinger, 27 Nov), so the rebound is from a deep drawdown rather than from highs. US futures gains narrowed through the early morning in CNBC&rsquo;s updates even as Asia closed far higher. Observations, not forecasts.",
  "scorecard": [
   {
    "verdict": "right",
-   "text": "The prior brief listed a 1:00 p.m. ET early close for NYSE and Nasdaq on Friday. Today&rsquo;s session is 9:30 a.m. to 1:00 p.m. ET (TipRanks, 27 Nov)."
+   "text": "The prior brief noted futures sharply higher before Friday&rsquo;s half-day session (Nasdaq-100 +2.38%, S&amp;P +1.74%, Dow +1.30% premarket). Cash indexes closed Nasdaq +2.31%, S&amp;P +1.60%, Dow +1.18% (Kiplinger, 27 Nov)."
   },
   {
    "verdict": "right",
-   "text": "The prior brief said no Friday macro release had been confirmed. Today has no major economic data scheduled (TipRanks, 27 Nov)."
+   "text": "The prior brief listed a 1:00 p.m. ET early close for stocks on Friday; the session ended at 1 p.m. (Kiplinger, 27 Nov)."
   },
   {
    "verdict": "right",
-   "text": "The prior brief reported the Lukoil International sale at about $10 billion in securities, with assets valued around $16 billion and needing US Treasury/OFAC approval. Further reports carry the same terms (BNN Bloomberg; The National, 25&ndash;26 Nov)."
+   "text": "The prior brief said futures pointed to a gain larger than Wednesday&rsquo;s 0.25% S&amp;P decline; the S&amp;P closed +1.60% (Kiplinger, 27 Nov)."
   },
   {
    "verdict": "open",
-   "text": "The prior brief noted S&amp;P&rsquo;s CreditWatch on Nvidia with a verdict due within up to 90 days; no rating action yet."
+   "text": "The prior brief listed Jensen Huang before House committees on Tue 1 Dec; still scheduled, as a closed-door transcribed interview (Axios, 17 Nov)."
   },
   {
    "verdict": "open",
-   "text": "The prior brief left Dell&rsquo;s Wednesday close unconfirmed; still not confirmed this morning."
+   "text": "The prior brief noted S&amp;P&rsquo;s CreditWatch negative on Nvidia; no rating action found this morning."
+  },
+  {
+   "verdict": "open",
+   "text": "The prior brief noted rising December hike expectations; decision due at the 8&ndash;9 December meeting."
   }
  ],
  "midday": null,
  "sources": [
   {
-   "label": "CNBC — Dow closes higher Wednesday, wiping out 1,100-point loss",
-   "url": "https://www.cnbc.com/2026/11/24/stock-market-today-live-updates-.html"
+   "label": "Kiplinger — Dow adds 592 points on Black Friday as AI fear fades",
+   "url": "https://www.kiplinger.com/investing/stocks/dow-adds-592-points-on-black-friday-as-ai-fear-fades-stock-market-today"
   },
   {
-   "label": "Investing.com — U.S. stocks mixed at close of trade; Dow up 0.33%",
-   "url": "https://investing.com/news/stock-market-news/us-stocks-mixed-at-close-of-trade-dow-jones-industrial-average-up-033-5051523"
+   "label": "JBizNews — U.S. stocks close sharply higher in shortened Black Friday session",
+   "url": "https://jbiznews.com/u-s-stocks-close-sharply-higher-in-shortened-black-friday-session-and-post-big-weekly-gains-dow-jones-industrial-average-up-1-18-sp-500-up-1-60-nasdaq-composite-up-2-31/"
   },
   {
-   "label": "TipRanks — Stock Market Today, Nov. 27: Markets reopen for shortened Black Friday trading",
-   "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
+   "label": "Yahoo Finance — Stock market today, Monday November 30",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html"
   },
   {
-   "label": "TipRanks — U.S. stock futures in focus ahead of a shortened Black Friday session",
-   "url": "https://www.tipranks.com/news/u-s-stock-futures-in-focus-ahead-of-a-shortened-black-friday-session"
+   "label": "CNBC — Stock market today: live updates",
+   "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
   },
   {
-   "label": "SSBCrack — US stock futures rally as tech shares rebound ahead of early Black Friday close",
-   "url": "https://news.ssbcrack.com/us-stock-futures-rally-as-tech-shares-rebound-ahead-of-early-black-friday-close/"
+   "label": "Investing.com — U.S. stock index futures rise with tech rebound",
+   "url": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-as-markets-look-to-bigger-rebound-in-tech-5054779"
   },
   {
-   "label": "BeInCrypto — S&P 500 futures rise above 7,300 after Thanksgiving close",
-   "url": "https://beincrypto.com/sp-500-futures-black-friday-nvidia/"
+   "label": "Traders Union — U.S. stock futures rise as tech rebound faces jobs data test",
+   "url": "https://tradersunion.com/news/stocks/show/4462229-us-stock-futures-tech-jobs/"
   },
   {
-   "label": "US News (AP) — Global stocks rise and tech shares rebound as US closes for Thanksgiving",
-   "url": "https://www.usnews.com/news/us/articles/2026-11-26/asian-shares-rebound-led-by-ai-stocks-after-wall-street-pares-sharp-losses"
+   "label": "BNN Bloomberg — World shares advance Monday",
+   "url": "https://bnnbloomberg.ca/markets/dow-jones/2026/11/30/world-stocks-advance-following-last-weeks-recovery-on-wall-street"
   },
   {
-   "label": "BNN Bloomberg — Global stocks rise and tech shares rebound as U.S. closes for Thanksgiving",
-   "url": "https://www.bnnbloomberg.ca/markets/2026/11/26/global-stocks-rise-and-tech-shares-rebound-as-us-closes-for-thanksgiving/"
+   "label": "ClickOnDetroit (AP) — Asian markets advance following last week's recovery",
+   "url": "https://www.clickondetroit.com/business/2026/11/30/asian-markets-advance-following-last-weeks-rally-on-wall-street/"
   },
   {
-   "label": "Yahoo Finance — European stocks rally as tech jitters ease",
-   "url": "https://sg.finance.yahoo.com/news/asian-stocks-enjoy-another-bounce-023024050.html"
+   "label": "Investing.com (Reuters) — European shares gain on tech boost, Spain election optimism",
+   "url": "https://www.investing.com/news/stock-market-news/european-shares-gain-on-tech-boost-spain-election-optimism-5055112"
   },
   {
-   "label": "BNN Bloomberg — US-led consortium agrees to acquire assets from Russian oil company Lukoil",
-   "url": "https://bnnbloomberg.ca/business/international/2026/11/26/us-led-consortium-agrees-to-acquire-assets-from-russian-oil-company-lukoil"
+   "label": "Euronews — Spain's benchmark stock index rises as right-wing parties win majority",
+   "url": "https://euronews.com/2026/11/30/spains-benchmark-stock-index-rises-as-right-wing-parties-win-election-majority"
   },
   {
-   "label": "The National — US-led group reaches deal to acquire Lukoil's global assets",
-   "url": "https://www.thenationalnews.com/business/energy/2026/11/25/us-led-group-reaches-deal-to-acquire-lukoils-global-assets/"
+   "label": "Investomine — Weekly Market Report, 27 November 2026",
+   "url": "https://investomine.substack.com/p/weekly-market-report27-november-2026"
   },
   {
-   "label": "Australian Car Mechanic — PHINIA acquires FMP Group, Bendix & Trico Australia in US$160M deal",
-   "url": "https://www.mechanics-mag.com.au/phinia-acquires-fmp-group-bendix-trico-australia-in-us160m-deal"
+   "label": "XTB — Economic calendar: what to expect this week (30.11.2026)",
+   "url": "https://www.xtb.com/en/market-analysis/economic-calendar-what-to-expect-this-week-30-11-2026"
   },
   {
-   "label": "World Today Journal — APR Corp. agrees to acquire Brand 501 for 390 billion won",
-   "url": "https://world-today-journal.com/apr-corp-agrees-to-acquire-brand-501-for-390-billion-won-uniting-top-2-us-tiktok-shop-skincare-brands/"
+   "label": "TalkMarkets — Economic data forecast for the week of Nov. 30, 2026",
+   "url": "https://talkmarkets.com/article/economic-data-forecast-for-the-week-of-nov-30-2026"
+  },
+  {
+   "label": "Univest — US markets week ahead, 30 Nov–4 Dec 2026",
+   "url": "https://univest.in/blogs/us-markets-week-ahead-30-november-4-december-2026-ism-adp-jobs-report-fed-8-9-december-hike-odds-ist-timings-india-impact"
+  },
+  {
+   "label": "CNBC — Stock market next week: outlook for Nov. 30–Dec. 4, 2026",
+   "url": "https://cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html"
+  },
+  {
+   "label": "Newsquawk — US Chicago PMI (Oct) 55.3 vs. exp. 56.1",
+   "url": "https://www.newsquawk.com/headlines/us-chicago-pmi-oct-553-vs-exp-561-prev-588"
+  },
+  {
+   "label": "MNI — Chicago Business Barometer publication calendar",
+   "url": "https://www.mnimarkets.com/chicago-business-barometer-aka-chicago-pmi-publication-calendar"
+  },
+  {
+   "label": "Axios — Jensen Huang agrees to face Congress",
+   "url": "https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates"
+  },
+  {
+   "label": "Let's Data Science — Huang agrees to appear before Congress Dec. 1",
+   "url": "https://letsdatascience.com/news/ousted-nvidia-ceo-jensen-huang-agrees-to-testify-dec-1-a09df9c6"
+  },
+  {
+   "label": "Tyrian Trade — US jobs report and Huang testimony headline the week",
+   "url": "https://tyriantrade.com/social/home/post/8ad0b42e-5205-4409-8b60-bd2cce31a0b0"
+  },
+  {
+   "label": "StockTitan — Targa Resources to acquire Kinetik for ~$13.3B",
+   "url": "https://www.stocktitan.net/news/TRGP/targa-resources-corp-to-acquire-kinetik-holdings-inc-in-an-llvydi6h3orm.html"
+  },
+  {
+   "label": "Newsquawk — European open: Clariant agrees USD 4.7bln Ashland deal",
+   "url": "https://www.newsquawk.com/headlines/european-open-cln-sw-agrees-usd-47bln-ash-deal-puig-sm-buys-75-of-artessence-group-nwg-ln-appoints-luisa-gomez-bravo-cfo-india-accuses-vow3-gy-of-misleading-claims-spcx--tsla-reportedly-nearing-all-share-merger"
+  },
+  {
+   "label": "Belters News — Clariant agrees $4.7bn takeover of Ashland",
+   "url": "http://belters.news/newsroom/swiss-chemicals-giant-clariant-agrees-4-7bn-takeover-of-us-rival-ashland"
+  },
+  {
+   "label": "TipRanks — Accelleron agrees to acquire DESMI",
+   "url": "https://www.tipranks.com/news/company-announcements/accelleron-agrees-to-acquire-desmi-in-maritime-portfolio-expansion"
   }
  ]
 }
