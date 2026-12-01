@@ -1,40 +1,33 @@
 {
  "status": "live",
- "session": "Monday, November 30, 2026",
- "builtAt": "2026-11-30T12:00:00Z",
+ "session": "Tuesday, December 1, 2026",
+ "builtAt": "2026-12-01T12:00:00Z",
  "tape": [
   {
    "n": "S&P 500",
-   "v": "7,297.49",
-   "c": "+1.60% Fri",
+   "v": "7,344.73",
+   "c": "+0.65% Mon",
    "dir": "up"
   },
   {
    "n": "Nasdaq Comp",
-   "v": "24,129.50",
-   "c": "+2.31% Fri",
+   "v": "24,479.21",
+   "c": "+1.45% Mon",
    "dir": "up"
   },
   {
    "n": "Dow",
-   "v": "50,774.94",
-   "c": "+1.18% Fri",
+   "v": "50,823.73",
+   "c": "+0.10% Mon",
    "dir": "up"
   }
  ],
- "tapeLine": "Latest US close is Friday 27 November&rsquo;s half-day session: S&amp;P 500 +1.60% to 7,297.49; Nasdaq Composite +2.31% to 24,129.50; Dow +1.18% (+591.99 points) to 50,774.94, with all 11 S&amp;P sectors higher (Kiplinger; JBizNews, 27 Nov). For the holiday-shortened week the S&amp;P 500 rose 5.60%, the Nasdaq 6.68% and the Dow 5.46% (Kiplinger, 27 Nov).",
- "matters": "<p>US index futures were higher again before today&rsquo;s open, led by tech. Snapshots differ by time: Yahoo Finance had Nasdaq-100 futures up about 1%, S&amp;P 500 about 0.5% and Dow about 0.2%; CNBC first had 0.8%, 0.4% and 0.18% and later reported the gains narrowing to roughly 0.3%, 0.1% and flat (Yahoo Finance; CNBC, 30 Nov). Reports cite improving AI sentiment after last week&rsquo;s rebound, with Jensen Huang&rsquo;s House appearance tomorrow and Friday&rsquo;s November jobs report ahead (Yahoo Finance; Traders Union, 30 Nov). Investing.com notes the Fed is widely expected to raise rates in December (Investing.com, 30 Nov).</p><p>Asia rallied overnight. Per AP and BNN Bloomberg, the Nikkei 225 rose 2.3% to 60,070.75, the Kospi 6.2% to 5,221.17, the Taiex 4.6%, the Shanghai Composite 1.9% to 3,674.49 and the Hang Seng about 0.8&ndash;0.9% (BNN Bloomberg; AP via ClickOnDetroit, 30 Nov). In Europe, Reuters had the Stoxx 600 up 0.6% to 648 by 0804 GMT, with Spain&rsquo;s market up 1.5% after Sunday&rsquo;s election (Reuters via Investing.com, 30 Nov). Today&rsquo;s US calendar is light: the Chicago PMI at 9:45 a.m. ET (MNI; CNBC, 29 Nov).</p>",
+ "tapeLine": "Latest US close is Monday 30 November: S&amp;P 500 +0.65% to 7,344.73; Nasdaq Composite +1.45% to 24,479.21; Dow +0.10% to 50,823.73 (NBC Palm Springs; Yahoo Finance, 30 Nov). A minority of outlets print different closes (e.g. The Weekend Spread, 24/7 Wall St.); the majority figures are used. Despite the rebound, Reuters-based reporting puts November&rsquo;s losses at 3.1% for the S&amp;P 500 and 3.8% for the Nasdaq (Yahoo Finance, 30 Nov).",
+ "matters": "<p>Tech led Monday&rsquo;s close: Alphabet rose 7.35% to $295.16, with Western Digital +10.7%, Seagate +9.9% and Micron +8.1% on reported memory demand (Avalon Capital Research; Yahoo Finance, 30 Nov). The Chicago PMI printed 57.4 against about 55 expected and 55.3 prior, a third month above 50, with prices paid reported at the highest since December 2021 (Newsquawk; Advisor Perspectives; roic.ai, 30 Nov).</p><p>This morning S&amp;P 500 futures were up roughly 0.3% (Fortune, 1 Dec). Asia was mixed: Saxo had the Kospi about +1.5%, Taiex +1% and Nikkei +0.7% with the Hang Seng &minus;0.8%; IC Markets had the Kospi above +2% and the Hang Seng about &minus;0.9% (Saxo; IC Markets, 1 Dec). Early in Europe the DAX was about +0.6% and FTSE 100 about +0.5% (AP via CP24, 1 Dec). Today: Jensen Huang&rsquo;s closed-door transcribed interview with the House Foreign Affairs and China Select committees, and ISM Manufacturing at 10:00 ET (CNBC, 30 Nov; XTB, 30 Nov).</p>",
  "calendar": [
   {
-   "time": "09:45 ET Mon",
-   "event": "Chicago PMI (Nov)",
-   "consensus": "&mdash;",
-   "prior": "55.3",
-   "impact": "low"
-  },
-  {
    "time": "Tue 1 Dec",
-   "event": "Jensen Huang closed-door transcribed interview with three House committees (Axios; Let&rsquo;s Data Science, Nov)",
+   "event": "Jensen Huang closed-door transcribed interview, House Foreign Affairs and China Select committees (CNBC; NBC News, 30 Nov)",
    "consensus": "&mdash;",
    "prior": "&mdash;",
    "impact": "medium"
@@ -54,6 +47,20 @@
    "impact": "medium"
   },
   {
+   "time": "Wed 2 Dec",
+   "event": "Nvidia general counsel Tim Teter transcribed interview (CNBC, 30 Nov)",
+   "consensus": "&mdash;",
+   "prior": "&mdash;",
+   "impact": "low"
+  },
+  {
+   "time": "Thu 3 Dec",
+   "event": "Huang public hearing, Senate Banking Committee (NBC News; CNBC, 30 Nov)",
+   "consensus": "&mdash;",
+   "prior": "&mdash;",
+   "impact": "medium"
+  },
+  {
    "time": "Thu 3 Dec",
    "event": "ISM Services (Nov)",
    "consensus": "54.5",
@@ -68,49 +75,45 @@
    "impact": "high"
   }
  ],
- "alsoOnTape": "US 10-year Treasury yield around 4.93% this morning (Euronews, 30 Nov). Brent figures conflict &mdash; about $92 per Euronews and Saxo versus $96.10 in an Analytics Insight FTSE-open report &mdash; and are left out; Euronews and AP tie the rise to Strait of Hormuz tension and an OPEC+ meeting that ended without disclosed 2027 targets (Euronews; BNN Bloomberg, 30 Nov).",
+ "alsoOnTape": "US 10-year Treasury yield closed Monday at 4.953% (Investing.com, 30 Nov). Brent rose 1.7% to $89.48 as attacks resumed in the Strait of Hormuz (AP via SooLeader, 1 Dec).",
  "overnight": [
-  "<b>US futures</b> &mdash; Nasdaq-100 about +1%, S&amp;P 500 about +0.5%, Dow about +0.2% in an early snapshot; CNBC later saw the gains narrow to about +0.3%, +0.1% and flat. Premarket, not closes (Yahoo Finance; CNBC, 30 Nov).",
-  "<b>Asia, Monday</b> &mdash; Nikkei 225 +2.3% to 60,070.75; Kospi +6.2% to 5,221.17; Taiex +4.6%; Shanghai Composite +1.9% to 3,674.49; Hang Seng about +0.8&ndash;0.9%; ASX 200 +1.1% to 8,929.00 (BNN Bloomberg; AP via ClickOnDetroit, 30 Nov).",
-  "<b>Europe, Monday</b> &mdash; Stoxx 600 +0.6% to 648 by 0804 GMT; Spain +1.5% after the election (Reuters via Investing.com, 30 Nov). Closes not yet available and left out."
+  "<b>US futures</b> &mdash; S&amp;P 500 futures about +0.3%; Dow futures slightly higher. Premarket, not closes (Fortune; Premarket Daily, 1 Dec).",
+  "<b>Asia, Tuesday</b> &mdash; Kospi about +1.5% (Saxo) or above +2% (IC Markets); Taiex about +1%; Nikkei about +0.7%; Hang Seng about &minus;0.8 to &minus;0.9% (Saxo; IC Markets, 1 Dec). Snapshots at different times; closes not confirmed.",
+  "<b>Europe, Tuesday</b> &mdash; DAX about +0.6%, FTSE 100 about +0.5% in early trade (AP via CP24, 1 Dec). Closes not yet available and left out."
  ],
- "deals": [
-  "<b>Targa Resources / Kinetik</b> &mdash; definitive agreement to acquire Kinetik for about $13.3 billion in cash and stock, including about $4.1 billion of net debt; closing expected Q1 2027 subject to shareholder approval (StockTitan, 30 Nov).",
-  "<b>Clariant / Ashland</b> &mdash; Clariant agreed to buy Ashland for about $4.7 billion, US$74 per share in cash, and to sell its Adsorbents division to Minerals Technologies for US$957 million (Newsquawk; Belters News, 30 Nov).",
-  "<b>Accelleron / DESMI</b> &mdash; Accelleron agreed to acquire Danish marine pump maker DESMI at an enterprise value of about $545 million (TipRanks, 30 Nov).",
-  "<b>SpaceX / Tesla</b> &mdash; reported to be nearing an all-share merger; unconfirmed by the companies (Newsquawk; Yahoo Finance, 30 Nov)."
- ],
+ "deals": [],
  "macro": [
-  "<b>US calendar</b> &mdash; Chicago PMI today at 9:45 a.m. ET, prior 55.3 (Newsquawk; MNI); ISM Manufacturing Tuesday, consensus about 55.0 vs 55.5 prior (XTB, 30 Nov); November payrolls Friday (TalkMarkets).",
-  "<b>Fed</b> &mdash; a December hike is widely expected per Investing.com; the meeting is 8&ndash;9 December (Investing.com; Tyrian Trade, 30 Nov).",
-  "<b>Treasuries</b> &mdash; 10-year near 4.93% this morning (Euronews, 30 Nov) vs 4.896% at Friday&rsquo;s close (Investomine, 27 Nov)."
+  "<b>Chicago PMI (Nov)</b> &mdash; 57.4 vs about 55 expected and 55.3 prior; consensus figures vary by source (54.2&ndash;55.1) (Newsquawk; Advisor Perspectives, 30 Nov).",
+  "<b>US calendar</b> &mdash; ISM Manufacturing today, consensus about 55.0 vs 55.5 prior (XTB, 30 Nov); ADP Wednesday; ISM Services Thursday; payrolls Friday (TalkMarkets).",
+  "<b>Fed</b> &mdash; a December hike is widely expected at the 8&ndash;9 December meeting (Premarket Daily, 1 Dec; Investing.com, 30 Nov).",
+  "<b>Treasuries</b> &mdash; 10-year closed 4.953% Monday (Investing.com, 30 Nov) vs 4.896% at Friday&rsquo;s close (Investomine, 27 Nov)."
  ],
  "flow": [
   "Breadth, dealer gamma, put-call and skew are paid data and are not on this page."
  ],
  "levels": [],
  "regime": {
-  "tag": "A tech-led rebound week carried into Monday, with Asia sharply higher and a heavy US calendar from Tuesday into Friday's payrolls.",
-  "sizing": "Event-dense week: Huang interview Tuesday, ISM Tuesday and Thursday, payrolls Friday, Fed meeting the following week."
+  "tag": "Tech-led rebound extended into month-end after the worst November for the S&amp;P and Nasdaq since 2008, with a dense event week now under way.",
+  "sizing": "Event-dense week: Huang House interview today and Senate hearing Thursday, ISM today and Thursday, payrolls Friday, Fed meeting 8&ndash;9 December."
  },
  "watchlist": [],
- "secondOrder": "Last week&rsquo;s gains came after what reports call the S&amp;P&rsquo;s and Nasdaq&rsquo;s worst November since 2008 (Kiplinger, 27 Nov), so the rebound is from a deep drawdown rather than from highs. US futures gains narrowed through the early morning in CNBC&rsquo;s updates even as Asia closed far higher. Observations, not forecasts.",
+ "secondOrder": "The Chicago PMI beat came with prices paid reported at a four-year high (roic.ai, 30 Nov) while the 10-year sits near 4.95% and a December hike is widely expected. Monday&rsquo;s Nasdaq gain was roughly double the S&amp;P&rsquo;s and over ten times the Dow&rsquo;s, so the rebound remains concentrated in tech and memory names. Observations, not forecasts.",
  "scorecard": [
   {
    "verdict": "right",
-   "text": "The prior brief noted futures sharply higher before Friday&rsquo;s half-day session (Nasdaq-100 +2.38%, S&amp;P +1.74%, Dow +1.30% premarket). Cash indexes closed Nasdaq +2.31%, S&amp;P +1.60%, Dow +1.18% (Kiplinger, 27 Nov)."
+   "text": "The prior brief noted US futures higher before Monday&rsquo;s open, led by tech (Nasdaq-100 about +1% early). Cash closed Nasdaq +1.45%, S&amp;P +0.65%, Dow +0.10% (NBC Palm Springs; Yahoo Finance, 30 Nov)."
+  },
+  {
+   "verdict": "wrong",
+   "text": "The prior brief listed Huang&rsquo;s Tuesday interview as with three House committees. Per CNBC, the House Intelligence Committee was dropped, leaving Foreign Affairs and the China Select Committee (CNBC, 30 Nov)."
   },
   {
    "verdict": "right",
-   "text": "The prior brief listed a 1:00 p.m. ET early close for stocks on Friday; the session ended at 1 p.m. (Kiplinger, 27 Nov)."
-  },
-  {
-   "verdict": "right",
-   "text": "The prior brief said futures pointed to a gain larger than Wednesday&rsquo;s 0.25% S&amp;P decline; the S&amp;P closed +1.60% (Kiplinger, 27 Nov)."
+   "text": "The prior brief listed the Chicago PMI at 9:45 ET Monday with 55.3 prior; it printed 57.4 (Newsquawk, 30 Nov). The brief gave no consensus and made no call on the number."
   },
   {
    "verdict": "open",
-   "text": "The prior brief listed Jensen Huang before House committees on Tue 1 Dec; still scheduled, as a closed-door transcribed interview (Axios, 17 Nov)."
+   "text": "The prior brief carried a SpaceX/Tesla all-share merger as reported and unconfirmed; no announcement found this morning."
   },
   {
    "verdict": "open",
@@ -118,54 +121,78 @@
   },
   {
    "verdict": "open",
-   "text": "The prior brief noted rising December hike expectations; decision due at the 8&ndash;9 December meeting."
+   "text": "The prior brief noted a December Fed hike is widely expected; decision due at the 8&ndash;9 December meeting."
   }
  ],
  "midday": null,
  "sources": [
   {
-   "label": "Kiplinger — Dow adds 592 points on Black Friday as AI fear fades",
-   "url": "https://www.kiplinger.com/investing/stocks/dow-adds-592-points-on-black-friday-as-ai-fear-fades-stock-market-today"
+   "label": "NBC Palm Springs — Wall Street closes higher as Nasdaq leads Monday market gains",
+   "url": "https://www.nbcpalmsprings.com/business-finance-and-tech/2026/11/30/wall-street-closes-higher-as-nasdaq-leads-monday-market-gains"
   },
   {
-   "label": "JBizNews — U.S. stocks close sharply higher in shortened Black Friday session",
-   "url": "https://jbiznews.com/u-s-stocks-close-sharply-higher-in-shortened-black-friday-session-and-post-big-weekly-gains-dow-jones-industrial-average-up-1-18-sp-500-up-1-60-nasdaq-composite-up-2-31/"
+   "label": "Yahoo Finance — Stock Market Today, Nov. 30: AI stocks rebound, worst November since 2008",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-30-215805349.html"
   },
   {
-   "label": "Yahoo Finance — Stock market today, Monday November 30",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html"
+   "label": "Avalon Capital Research — Closing Bell, Nov 30 2026",
+   "url": "https://avaloncapitalresearch.substack.com/p/closing-bell-nov-30-2026"
   },
   {
-   "label": "CNBC — Stock market today: live updates",
-   "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+   "label": "The Weekend Spread — The Close: Monday, November 30, 2026",
+   "url": "https://theweekendspread.substack.com/p/the-close-monday-november-30-2026"
   },
   {
-   "label": "Investing.com — U.S. stock index futures rise with tech rebound",
-   "url": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-as-markets-look-to-bigger-rebound-in-tech-5054779"
+   "label": "Newsquawk — US Chicago PMI (Nov) 57.4 vs. exp. 55 (prev. 55.3)",
+   "url": "https://www.newsquawk.com/headlines/us-chicago-pmi-nov-574-vs-exp-55-prev-553"
   },
   {
-   "label": "Traders Union — U.S. stock futures rise as tech rebound faces jobs data test",
-   "url": "https://tradersunion.com/news/stocks/show/4462229-us-stock-futures-tech-jobs/"
+   "label": "Advisor Perspectives — Chicago PMI expands for third straight month",
+   "url": "https://www.advisorperspectives.com/dshort/updates/2026/11/30/chicago-pmi-november-2026"
   },
   {
-   "label": "BNN Bloomberg — World shares advance Monday",
-   "url": "https://bnnbloomberg.ca/markets/dow-jones/2026/11/30/world-stocks-advance-following-last-weeks-recovery-on-wall-street"
+   "label": "roic.ai — Chicago PMI surprises with strong November reading",
+   "url": "https://www.roic.ai/news/chicago-pmi-surprises-with-strong-november-reading-11-30-2026"
   },
   {
-   "label": "ClickOnDetroit (AP) — Asian markets advance following last week's recovery",
-   "url": "https://www.clickondetroit.com/business/2026/11/30/asian-markets-advance-following-last-weeks-rally-on-wall-street/"
+   "label": "Fortune — Markets, 1 December 2026",
+   "url": "https://fortune.com/2026/12/01/anthropic-warns-it-has-found-a-way-to-undo-extremely-complex-encryption/"
   },
   {
-   "label": "Investing.com (Reuters) — European shares gain on tech boost, Spain election optimism",
-   "url": "https://www.investing.com/news/stock-market-news/european-shares-gain-on-tech-boost-spain-election-optimism-5055112"
+   "label": "Premarket Daily — Huang under the spotlight as S&P 500 futures rise, Dec 1",
+   "url": "https://premarketdaily.com/2026/12/01/senate-hearing-puts-huang-under-the-spotlight-as-oil-surges/"
   },
   {
-   "label": "Euronews — Spain's benchmark stock index rises as right-wing parties win majority",
-   "url": "https://euronews.com/2026/11/30/spains-benchmark-stock-index-rises-as-right-wing-parties-win-election-majority"
+   "label": "Saxo — Market Quick Take, 1 December 2026",
+   "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---alphabet-lifts-the-nasdaq-as-kospi-extends-its-rally---1-december-2026-01122026"
+  },
+  {
+   "label": "IC Markets — U.S. futures edge higher as November ends",
+   "url": "https://www.icmarkets.com.au/blog/u-s-futures-edge-higher-as-november-ends-1st-december-2026-ic-markets/"
+  },
+  {
+   "label": "CP24 (AP) — World markets are mixed after technology stocks led gains",
+   "url": "https://www.cp24.com/news/money/2026/12/01/world-markets-are-mixed-after-technology-stocks-led-gains-on-wall-street/"
+  },
+  {
+   "label": "SooLeader (AP) — World markets are mixed after technology stocks led gains",
+   "url": "https://www.sooleader.com/michigan-news-ap/world-markets-are-mixed-after-technology-stocks-led-gains-on-wall-street-13077524"
+  },
+  {
+   "label": "Investing.com — US 10-year bond yield historical data",
+   "url": "https://www.investing.com/rates-bonds/u.s.-10-year-bond-yield-historical-data"
   },
   {
    "label": "Investomine — Weekly Market Report, 27 November 2026",
    "url": "https://investomine.substack.com/p/weekly-market-report27-november-2026"
+  },
+  {
+   "label": "CNBC — Democrats slam exclusion from Huang interview",
+   "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html"
+  },
+  {
+   "label": "NBC News — What Jensen Huang tells Congress",
+   "url": "https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061"
   },
   {
    "label": "XTB — Economic calendar: what to expect this week (30.11.2026)",
@@ -180,44 +207,8 @@
    "url": "https://univest.in/blogs/us-markets-week-ahead-30-november-4-december-2026-ism-adp-jobs-report-fed-8-9-december-hike-odds-ist-timings-india-impact"
   },
   {
-   "label": "CNBC — Stock market next week: outlook for Nov. 30–Dec. 4, 2026",
-   "url": "https://cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html"
-  },
-  {
-   "label": "Newsquawk — US Chicago PMI (Oct) 55.3 vs. exp. 56.1",
-   "url": "https://www.newsquawk.com/headlines/us-chicago-pmi-oct-553-vs-exp-561-prev-588"
-  },
-  {
-   "label": "MNI — Chicago Business Barometer publication calendar",
-   "url": "https://www.mnimarkets.com/chicago-business-barometer-aka-chicago-pmi-publication-calendar"
-  },
-  {
-   "label": "Axios — Jensen Huang agrees to face Congress",
-   "url": "https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates"
-  },
-  {
-   "label": "Let's Data Science — Huang agrees to appear before Congress Dec. 1",
-   "url": "https://letsdatascience.com/news/ousted-nvidia-ceo-jensen-huang-agrees-to-testify-dec-1-a09df9c6"
-  },
-  {
-   "label": "Tyrian Trade — US jobs report and Huang testimony headline the week",
-   "url": "https://tyriantrade.com/social/home/post/8ad0b42e-5205-4409-8b60-bd2cce31a0b0"
-  },
-  {
-   "label": "StockTitan — Targa Resources to acquire Kinetik for ~$13.3B",
-   "url": "https://www.stocktitan.net/news/TRGP/targa-resources-corp-to-acquire-kinetik-holdings-inc-in-an-llvydi6h3orm.html"
-  },
-  {
-   "label": "Newsquawk — European open: Clariant agrees USD 4.7bln Ashland deal",
-   "url": "https://www.newsquawk.com/headlines/european-open-cln-sw-agrees-usd-47bln-ash-deal-puig-sm-buys-75-of-artessence-group-nwg-ln-appoints-luisa-gomez-bravo-cfo-india-accuses-vow3-gy-of-misleading-claims-spcx--tsla-reportedly-nearing-all-share-merger"
-  },
-  {
-   "label": "Belters News — Clariant agrees $4.7bn takeover of Ashland",
-   "url": "http://belters.news/newsroom/swiss-chemicals-giant-clariant-agrees-4-7bn-takeover-of-us-rival-ashland"
-  },
-  {
-   "label": "TipRanks — Accelleron agrees to acquire DESMI",
-   "url": "https://www.tipranks.com/news/company-announcements/accelleron-agrees-to-acquire-desmi-in-maritime-portfolio-expansion"
+   "label": "Investing.com — U.S. stock index futures rise with tech rebound",
+   "url": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-as-markets-look-to-bigger-rebound-in-tech-5054779"
   }
  ]
 }
