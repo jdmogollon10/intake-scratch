@@ -1,13 +1,123 @@
 [
  {
+  "src": "WSJ",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Gold Fields Raises Cash Component in Bid for Northern Star Resources",
+  "link": "https://www.wsj.com/business/deals/gold-fields-raises-cash-component-in-bid-for-northern-star-resources-4b9ad234?mod=pls_whats_news_us_business_f",
+  "date": "2026-12-02T08:15:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "—",
+  "region": "US",
+  "value": "Undisclosed",
+  "title": "ASSA ABLOY acquires Rocky Mountain Hardware in the US",
+  "link": "https://www.prnewswire.com/news-releases/assa-abloy-acquires-rocky-mountain-hardware-in-the-us-302955106.html",
+  "date": "2026-12-02T07:29:00Z"
+ },
+ {
   "src": "PR Newswire",
   "type": "M&A",
   "industry": "—",
   "region": "—",
   "value": "Undisclosed",
-  "title": "HuFriedyGroup Completes Acquisition of Mectron's Dental Business, Powering Forward in Preventive Care and Surgery",
-  "link": "https://www.prnewswire.com/news-releases/hufriedygroup-completes-acquisition-of-mectrons-dental-business-powering-forward-in-preventive-care-and-surgery-302953296.html",
-  "date": "2026-12-01T11:00:00Z"
+  "title": "ASSA ABLOY´s acquisition of Gunnebo Entrance Control completed",
+  "link": "https://www.prnewswire.com/news-releases/assa-abloys-acquisition-of-gunnebo-entrance-control-completed-302955084.html",
+  "date": "2026-12-02T07:20:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "Energy",
+  "region": "Asia-Pacific",
+  "value": "Undisclosed",
+  "title": "EIG's MidOcean Energy Acquires Strategic Shareholding in Santos, Expanding Long-Term Australian LNG Position",
+  "link": "https://www.prnewswire.com/news-releases/eigs-midocean-energy-acquires-strategic-shareholding-in-santos-expanding-long-term-australian-lng-position-302954604.html",
+  "date": "2026-12-01T22:50:00Z"
+ },
+ {
+  "src": "WSJ",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Johnson & Johnson Lowers Full-Year Guidance to Account for Ollin Biosciences Acquisition",
+  "link": "https://www.wsj.com/health/pharma/johnson-johnson-lowers-full-year-guidance-to-account-for-ollin-biosciences-acquisition-0464d815?mod=pls_whats_news_us_business_f",
+  "date": "2026-12-01T22:15:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "GreenPointe Holdings completes acquisition of Treasure Cay",
+  "link": "https://www.prnewswire.com/news-releases/greenpointe-holdings-completes-acquisition-of-treasure-cay-302954578.html",
+  "date": "2026-12-01T22:11:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "Technology",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Ace Green Recycling Announces Closing of Business Combination with Athena Technology Acquisition Corp. II",
+  "link": "https://www.prnewswire.com/news-releases/ace-green-recycling-announces-closing-of-business-combination-with-athena-technology-acquisition-corp-ii-302954563.html",
+  "date": "2026-12-01T21:48:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "—",
+  "region": "US",
+  "value": "Undisclosed",
+  "title": "Pennsylvania American Water Acquires Rock Spring Water Company",
+  "link": "https://www.prnewswire.com/news-releases/pennsylvania-american-water-acquires-rock-spring-water-company-302954562.html",
+  "date": "2026-12-01T21:48:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "—",
+  "region": "US",
+  "value": "Undisclosed",
+  "title": "Medtronic recommends rejection of below-market mini-tender offer by New York Stock and Bond LLC",
+  "link": "https://www.prnewswire.com/news-releases/medtronic-recommends-rejection-of-below-market-mini-tender-offer-by-new-york-stock-and-bond-llc-302954511.html",
+  "date": "2026-12-01T21:05:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Vanguard Completes Acquisition of Altruist",
+  "link": "https://www.prnewswire.com/news-releases/vanguard-completes-acquisition-of-altruist-302954525.html",
+  "date": "2026-12-01T21:00:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "Energy",
+  "region": "US",
+  "value": "Undisclosed",
+  "title": "Shell completes acquisition of Tri Star Energy, more than doubling US company-owned convenience retail sites",
+  "link": "https://www.prnewswire.com/news-releases/shell-completes-acquisition-of-tri-star-energy-more-than-doubling-us-company-owned-convenience-retail-sites-302954271.html",
+  "date": "2026-12-01T21:00:00Z"
+ },
+ {
+  "src": "Crunchbase",
+  "type": "IPO",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Crunchbase Predicts: From OpenAI To Oura, 15 Companies To Watch For A 2027 IPO",
+  "link": "https://news.crunchbase.com/public/ipo/startup-predictions-2027-openai-anduril-oura-whoop-discord/",
+  "date": "2026-12-01T12:00:43Z"
  },
  {
   "src": "PE Wire",
@@ -50,86 +160,6 @@
   "date": "2026-12-01T10:25:00Z"
  },
  {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "Consumer",
-  "region": "Europe",
-  "value": "Undisclosed",
-  "title": "HAPE ACQUIRES FRENCH RETRO TOY BRAND BAGHERA",
-  "link": "https://www.prnewswire.com/news-releases/hape-acquires-french-retro-toy-brand-baghera-302953293.html",
-  "date": "2026-12-01T03:03:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "Industrials",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "SJE® Acquires Piedmont Automation and Industrial Control Panels, Inc., Expanding Southeast Automation Capabilities",
-  "link": "https://www.prnewswire.com/news-releases/sje-acquires-piedmont-automation-and-industrial-control-panels-inc-expanding-southeast-automation-capabilities-302953192.html",
-  "date": "2026-12-01T00:22:00Z"
- },
- {
-  "src": "WSJ",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "SpaceX and Tesla Get Closer to a Merger",
-  "link": "https://www.wsj.com/finance/stocks/spacex-and-tesla-get-closer-to-a-merger-84f1449e?mod=rss_markets_main",
-  "date": "2026-11-30T21:28:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "Financials",
-  "region": "—",
-  "value": "$1B",
-  "title": "Composition Wealth Acquires Snider Financial Group and Evexia Wealth, Adding $1 Billion in Client Assets",
-  "link": "https://www.prnewswire.com/news-releases/composition-wealth-acquires-snider-financial-group-and-evexia-wealth-adding-1-billion-in-client-assets-302952951.html",
-  "date": "2026-11-30T19:12:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "Financials",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Luminate Bank Acquires Sammamish Mortgage in Strategic Asset Purchase",
-  "link": "https://www.prnewswire.com/news-releases/luminate-bank-acquires-sammamish-mortgage-in-strategic-asset-purchase-302952918.html",
-  "date": "2026-11-30T18:25:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Marquez Brothers International, Inc. Acquires Bar-M® and Charlie's Pride® Brands from Serv-Rite Meat Company, Inc.",
-  "link": "https://www.prnewswire.com/news-releases/marquez-brothers-international-inc-acquires-bar-m-and-charlies-pride-brands-from-serv-rite-meat-company-inc-302951914.html",
-  "date": "2026-11-30T17:00:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "Technology",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Arcline-Backed Continental Aerospace Technologies Acquires Western Skyways",
-  "link": "https://www.prnewswire.com/news-releases/arcline-backed-continental-aerospace-technologies-acquires-western-skyways-302952734.html",
-  "date": "2026-11-30T17:00:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Active Waste Solutions Acquires Suburban Sanitation, Expanding Residential Trash and Recycling Service in the Charlotte Region",
-  "link": "https://www.prnewswire.com/news-releases/active-waste-solutions-acquires-suburban-sanitation-expanding-residential-trash-and-recycling-service-in-the-charlotte-region-302952843.html",
-  "date": "2026-11-30T16:39:00Z"
- },
- {
   "src": "WSJ",
   "type": "M&A",
   "industry": "—",
@@ -148,35 +178,5 @@
   "title": "US law firms delay private equity deals amid AI billing overhaul",
   "link": "https://privateequitywire.com/news/us-law-firms-delay-private-equity-deals-amid-ai-billing-overhaul",
   "date": "2026-11-30T10:42:00Z"
- },
- {
-  "src": "PE Wire",
-  "type": "Strategic Investment",
-  "industry": "—",
-  "region": "—",
-  "value": "$4.7B",
-  "title": "CD&R to take 30% stake in Clariant as part of $4.7bn Ashland deal",
-  "link": "https://privateequitywire.com/news/cd-r-to-take-30-stake-in-clariant-as-part-of-4-7bn-ashland-deal",
-  "date": "2026-11-30T10:38:00Z"
- },
- {
-  "src": "PE Wire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "GTCR sees buyout opportunities improve as valuations fall",
-  "link": "https://privateequitywire.com/news/gtcr-sees-buyout-opportunities-improve-as-valuations-fall",
-  "date": "2026-11-30T10:34:00Z"
- },
- {
-  "src": "PE Wire",
-  "type": "IPO",
-  "industry": "—",
-  "region": "Asia-Pacific",
-  "value": "Undisclosed",
-  "title": "Bain-backed WHI cuts Japan IPO target to ¥105bn",
-  "link": "https://privateequitywire.com/news/bain-backed-whi-cuts-japan-ipo-target-to-105bn",
-  "date": "2026-11-30T10:31:00Z"
  }
 ]
