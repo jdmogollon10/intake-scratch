@@ -1,5 +1,35 @@
 [
  {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "Financials",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Cognizant Acquires illumifin, Extending its AI Builder Strategy into Agentic Operations for Long-Term Care and Insurance Administration",
+  "link": "https://www.prnewswire.com/news-releases/cognizant-acquires-illumifin-extending-its-ai-builder-strategy-into-agentic-operations-for-long-term-care-and-insurance-administration-302954828.html",
+  "date": "2026-12-02T11:00:00Z"
+ },
+ {
+  "src": "PE Wire",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "$2.2B",
+  "title": "Cinven sought to bar lenders from using Gibson Dunn in $2.2bn debt dealEntry 266259",
+  "link": "https://privateequitywire.com/news/cinven-sought-to-bar-lenders-from-using-gibson-dunn-in-2-2bn-debt-dealentry-266259",
+  "date": "2026-12-02T10:25:00Z"
+ },
+ {
+  "src": "WSJ",
+  "type": "M&A",
+  "industry": "—",
+  "region": "Europe",
+  "value": "Undisclosed",
+  "title": "Italian Regulator Approves Intesa’s Takeover of Monte dei Paschi With Conditions",
+  "link": "https://www.wsj.com/business/deals/italian-regulator-approves-intesas-takeover-of-monte-dei-paschi-with-conditions-63d4edb4?mod=pls_whats_news_us_business_f",
+  "date": "2026-12-02T09:45:00Z"
+ },
+ {
   "src": "WSJ",
   "type": "M&A",
   "industry": "—",
@@ -7,7 +37,7 @@
   "value": "Undisclosed",
   "title": "Gold Fields Raises Cash Component in Bid for Northern Star Resources",
   "link": "https://www.wsj.com/business/deals/gold-fields-raises-cash-component-in-bid-for-northern-star-resources-4b9ad234?mod=pls_whats_news_us_business_f",
-  "date": "2026-12-02T08:15:00Z"
+  "date": "2026-12-02T09:08:00Z"
  },
  {
   "src": "PR Newswire",
@@ -148,35 +178,5 @@
   "title": "KKR plans $1.06bn take-private of Japan’s Ichibanya",
   "link": "https://privateequitywire.com/news/kkr-plans-1-06bn-take-private-of-japans-ichibanya",
   "date": "2026-12-01T10:27:00Z"
- },
- {
-  "src": "WSJ",
-  "type": "Strategic Investment",
-  "industry": "Technology",
-  "region": "Asia-Pacific",
-  "value": "$218M",
-  "title": "Veolia Buys Majority Stake in China’s N-Tech in $218 Million Deal",
-  "link": "https://www.wsj.com/business/deals/veolia-buys-majority-stake-in-chinas-n-tech-in-218-million-deal-9d1ee45b?mod=pls_whats_news_us_business_f",
-  "date": "2026-12-01T10:25:00Z"
- },
- {
-  "src": "WSJ",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "$2.7B",
-  "title": "Condé Nast Owner Strikes $2.7 Billion Deal for Cruise Operator Lindblad",
-  "link": "https://www.wsj.com/business/deals/conde-nast-owner-near-2-7-billion-deal-for-cruise-operator-lindblad-0b1267af?mod=pls_whats_news_us_business_f",
-  "date": "2026-11-30T12:33:00Z"
- },
- {
-  "src": "PE Wire",
-  "type": "M&A",
-  "industry": "Technology",
-  "region": "US",
-  "value": "Undisclosed",
-  "title": "US law firms delay private equity deals amid AI billing overhaul",
-  "link": "https://privateequitywire.com/news/us-law-firms-delay-private-equity-deals-amid-ai-billing-overhaul",
-  "date": "2026-11-30T10:42:00Z"
  }
 ]
