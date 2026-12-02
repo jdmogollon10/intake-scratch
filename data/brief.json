@@ -1,49 +1,35 @@
 {
  "status": "live",
- "session": "Tuesday, December 1, 2026",
- "builtAt": "2026-12-01T12:00:00Z",
+ "session": "Wednesday, December 2, 2026",
+ "builtAt": "2026-12-02T11:36:13Z",
  "tape": [
   {
    "n": "S&P 500",
-   "v": "7,344.73",
-   "c": "+0.65% Mon",
+   "v": "7,404.20",
+   "c": "+0.81% Tue",
    "dir": "up"
   },
   {
    "n": "Nasdaq Comp",
-   "v": "24,479.21",
-   "c": "+1.45% Mon",
+   "v": "24,800.05",
+   "c": "+1.31% Tue",
    "dir": "up"
   },
   {
    "n": "Dow",
-   "v": "50,823.73",
-   "c": "+0.10% Mon",
+   "v": "50,935.33",
+   "c": "+0.22% Tue",
    "dir": "up"
   }
  ],
- "tapeLine": "Latest US close is Monday 30 November: S&amp;P 500 +0.65% to 7,344.73; Nasdaq Composite +1.45% to 24,479.21; Dow +0.10% to 50,823.73 (NBC Palm Springs; Yahoo Finance, 30 Nov). A minority of outlets print different closes (e.g. The Weekend Spread, 24/7 Wall St.); the majority figures are used. Despite the rebound, Reuters-based reporting puts November&rsquo;s losses at 3.1% for the S&amp;P 500 and 3.8% for the Nasdaq (Yahoo Finance, 30 Nov).",
- "matters": "<p>Tech led Monday&rsquo;s close: Alphabet rose 7.35% to $295.16, with Western Digital +10.7%, Seagate +9.9% and Micron +8.1% on reported memory demand (Avalon Capital Research; Yahoo Finance, 30 Nov). The Chicago PMI printed 57.4 against about 55 expected and 55.3 prior, a third month above 50, with prices paid reported at the highest since December 2021 (Newsquawk; Advisor Perspectives; roic.ai, 30 Nov).</p><p>This morning S&amp;P 500 futures were up roughly 0.3% (Fortune, 1 Dec). Asia was mixed: Saxo had the Kospi about +1.5%, Taiex +1% and Nikkei +0.7% with the Hang Seng &minus;0.8%; IC Markets had the Kospi above +2% and the Hang Seng about &minus;0.9% (Saxo; IC Markets, 1 Dec). Early in Europe the DAX was about +0.6% and FTSE 100 about +0.5% (AP via CP24, 1 Dec). Today: Jensen Huang&rsquo;s closed-door transcribed interview with the House Foreign Affairs and China Select committees, and ISM Manufacturing at 10:00 ET (CNBC, 30 Nov; XTB, 30 Nov).</p>",
+ "tapeLine": "Latest US close is Tuesday 1 December: S&amp;P 500 +0.81% to 7,404.20; Nasdaq Composite +1.31% to 24,800.05; Dow +0.22% to 50,935.33 (Vista Global; Business Upturn, 1 Dec). A minority of outlets print slightly different closes (S&amp;P 7,405&ndash;7,406.73; Nasdaq 24,810.47); the majority figures are used. It was a third straight gain for Wall Street (AP via Baltimore Sun, 1 Dec).",
+ "matters": "<p>Berkshire Hathaway announced after Tuesday&rsquo;s close that Warren Buffett died on 1 December, aged 96; no cause was given. Class B shares were down about 0.9&ndash;1.1% in extended trading, with sources differing on the exact print (Yahoo Finance; Fox Business; FX Leaders, 1&ndash;2 Dec). Greg Abel remains CEO.</p><p>Tuesday&rsquo;s session was again chip-led: Nvidia rose about 2.7&ndash;2.8% after Semafor-sourced reporting that the White House treats President Trump&rsquo;s interest in a US government stake in the company as serious; no size or terms were reported and Trump has not raised it with the company (Forbes; Yahoo Finance; stockanalysis.com, 1 Dec). ISM Manufacturing printed 55.4 vs 55.0 expected and 55.5 prior, with prices paid down to 70.2 from 75.2 (investingLive; stockanalysis.com, 1 Dec). The 10-year Treasury yield closed about 5.05&ndash;5.06%, from 4.93% late Monday per AP (AP via Baltimore Sun; Vista Global, 1 Dec), and Brent settled up 4.81% at $94.79 after tankers struck mines in the Strait of Hormuz (Vista Global, 1 Dec).</p><p>This morning S&amp;P 500 futures were about &minus;0.3% and Nasdaq-100 futures about &minus;1%, with Dow futures about +0.25%; Deutsche Bank tied the pullback to more critical reports from Nvidia&rsquo;s closed-door House meetings emerging after the close (CNBC; Deutsche Bank via TMGM, 2 Dec). Today: ADP employment at 13:15 GMT, consensus about 80k vs 86k prior (ATFX, 2 Dec).</p>",
  "calendar": [
   {
-   "time": "Tue 1 Dec",
-   "event": "Jensen Huang closed-door transcribed interview, House Foreign Affairs and China Select committees (CNBC; NBC News, 30 Nov)",
-   "consensus": "&mdash;",
-   "prior": "&mdash;",
-   "impact": "medium"
-  },
-  {
-   "time": "10:00 ET Tue",
-   "event": "ISM Manufacturing (Nov)",
-   "consensus": "55.0",
-   "prior": "55.5",
-   "impact": "medium"
-  },
-  {
-   "time": "Wed 2 Dec",
-   "event": "ADP employment (Nov)",
+   "time": "08:15 ET Wed",
+   "event": "ADP employment (Nov) (ATFX, 2 Dec)",
    "consensus": "+80k",
-   "prior": "&mdash;",
+   "prior": "+86k",
    "impact": "medium"
   },
   {
@@ -62,58 +48,75 @@
   },
   {
    "time": "Thu 3 Dec",
-   "event": "ISM Services (Nov)",
+   "event": "ISM Services (Nov) (TalkMarkets)",
    "consensus": "54.5",
    "prior": "&mdash;",
    "impact": "medium"
   },
   {
    "time": "08:30 ET Fri 4 Dec",
-   "event": "November jobs report; payroll consensus about 80k&ndash;90k, unemployment 4.1&ndash;4.2% (TalkMarkets; Univest)",
-   "consensus": "80k&ndash;90k",
+   "event": "November jobs report; payroll consensus about 90k, unemployment 4.1% (ATFX, 2 Dec)",
+   "consensus": "90k",
+   "prior": "&mdash;",
+   "impact": "high"
+  },
+  {
+   "time": "8&ndash;9 Dec",
+   "event": "Fed meeting",
+   "consensus": "&mdash;",
    "prior": "&mdash;",
    "impact": "high"
   }
  ],
- "alsoOnTape": "US 10-year Treasury yield closed Monday at 4.953% (Investing.com, 30 Nov). Brent rose 1.7% to $89.48 as attacks resumed in the Strait of Hormuz (AP via SooLeader, 1 Dec).",
+ "alsoOnTape": "US 10-year Treasury yield closed Tuesday at about 5.05% (Vista Global: 5.054%; AP via Baltimore Sun: 5.06%, 1 Dec). February Brent settled $94.79, +4.81%; WTI settled about $86.30&ndash;86.41, up about 4.7&ndash;4.9% depending on source (Vista Global, 1 Dec). Brent was above $95 this morning (FXStreet; ATFX, 2 Dec).",
  "overnight": [
-  "<b>US futures</b> &mdash; S&amp;P 500 futures about +0.3%; Dow futures slightly higher. Premarket, not closes (Fortune; Premarket Daily, 1 Dec).",
-  "<b>Asia, Tuesday</b> &mdash; Kospi about +1.5% (Saxo) or above +2% (IC Markets); Taiex about +1%; Nikkei about +0.7%; Hang Seng about &minus;0.8 to &minus;0.9% (Saxo; IC Markets, 1 Dec). Snapshots at different times; closes not confirmed.",
-  "<b>Europe, Tuesday</b> &mdash; DAX about +0.6%, FTSE 100 about +0.5% in early trade (AP via CP24, 1 Dec). Closes not yet available and left out."
+  "<b>US futures</b> &mdash; S&amp;P 500 futures about &minus;0.3%; Nasdaq-100 futures about &minus;1% (one reading &minus;1.08%); Dow futures about +0.25%. Premarket, not closes (CNBC; Deutsche Bank via TMGM, 2 Dec).",
+  "<b>Asia, Wednesday</b> &mdash; Kospi +0.90%, Shanghai Composite +0.79%, S&amp;P/ASX 200 +0.76%, Nikkei +0.58%, Hang Seng &minus;0.56% (Deutsche Bank via TMGM, 2 Dec). Intraday snapshot; closes not confirmed.",
+  "<b>Europe</b> &mdash; Tuesday closes: STOXX 600 +0.75%, DAX +0.73%, CAC 40 +0.83%, FTSE 100 +0.84% (Deutsche Bank via TMGM, 2 Dec). Wednesday: Euro Stoxx 50 futures &minus;0.2% before the open (Newsquawk, 2 Dec).",
+  "<b>Strait of Hormuz</b> &mdash; the IRGC Navy said two oil tankers struck naval mines and caught fire overnight (Newsquawk, 2 Dec)."
  ],
  "deals": [],
  "macro": [
-  "<b>Chicago PMI (Nov)</b> &mdash; 57.4 vs about 55 expected and 55.3 prior; consensus figures vary by source (54.2&ndash;55.1) (Newsquawk; Advisor Perspectives, 30 Nov).",
-  "<b>US calendar</b> &mdash; ISM Manufacturing today, consensus about 55.0 vs 55.5 prior (XTB, 30 Nov); ADP Wednesday; ISM Services Thursday; payrolls Friday (TalkMarkets).",
-  "<b>Fed</b> &mdash; a December hike is widely expected at the 8&ndash;9 December meeting (Premarket Daily, 1 Dec; Investing.com, 30 Nov).",
-  "<b>Treasuries</b> &mdash; 10-year closed 4.953% Monday (Investing.com, 30 Nov) vs 4.896% at Friday&rsquo;s close (Investomine, 27 Nov)."
+  "<b>ISM Manufacturing (Nov)</b> &mdash; 55.4 vs 55.0 expected and 55.5 prior, an 11th straight month above 50. Prices paid 70.2 vs 75.2 prior and 72.0 forecast; new orders 56.9; employment 54.2; production 54.8 vs 59.0 (investingLive; stockanalysis.com, 1 Dec).",
+  "<b>S&amp;P Global manufacturing PMI (Nov)</b> &mdash; 53.8 vs 54.9 prior and 54.5 forecast (stockanalysis.com, 1 Dec).",
+  "<b>US calendar</b> &mdash; ADP today, consensus about 80k vs 86k prior; ISM Services Thursday; payrolls Friday, consensus about 90k with unemployment at 4.1% (ATFX, 2 Dec; TalkMarkets).",
+  "<b>Treasuries</b> &mdash; 10-year closed about 5.05&ndash;5.06% Tuesday vs 4.93% late Monday per AP (AP via Baltimore Sun; Vista Global, 1 Dec). Investing.com&rsquo;s Monday close, used in yesterday&rsquo;s brief, was 4.953%.",
+  "<b>Central banks</b> &mdash; Fed meets 8&ndash;9 December; Newsquawk describes an ECB hike in December as very likely (Newsquawk, 1 Dec)."
  ],
  "flow": [
   "Breadth, dealer gamma, put-call and skew are paid data and are not on this page."
  ],
  "levels": [],
  "regime": {
-  "tag": "Tech-led rebound extended into month-end after the worst November for the S&amp;P and Nasdaq since 2008, with a dense event week now under way.",
-  "sizing": "Event-dense week: Huang House interview today and Senate hearing Thursday, ISM today and Thursday, payrolls Friday, Fed meeting 8&ndash;9 December."
+  "tag": "Three straight gains led by chips, with the 10-year yield back above 5% and Brent up nearly 5% in a session; futures softer this morning after Buffett&rsquo;s death and Nvidia hearing reports.",
+  "sizing": "Event-dense week continues: ADP today, Huang Senate Banking hearing and ISM Services Thursday, payrolls Friday, Fed meeting 8&ndash;9 December."
  },
  "watchlist": [],
- "secondOrder": "The Chicago PMI beat came with prices paid reported at a four-year high (roic.ai, 30 Nov) while the 10-year sits near 4.95% and a December hike is widely expected. Monday&rsquo;s Nasdaq gain was roughly double the S&amp;P&rsquo;s and over ten times the Dow&rsquo;s, so the rebound remains concentrated in tech and memory names. Observations, not forecasts.",
+ "secondOrder": "Tuesday&rsquo;s equity gains came alongside a roughly 12&ndash;13 basis-point rise in the 10-year yield to above 5% and a near-5% jump in crude (AP via Baltimore Sun; Vista Global, 1 Dec), while the ISM prices-paid gauge fell to its lowest since January (stockanalysis.com, 1 Dec) &mdash; that reading predates this week&rsquo;s oil move. The Nasdaq&rsquo;s gain was again well above the Dow&rsquo;s (+1.31% vs +0.22%), and this morning&rsquo;s futures weakness is likewise concentrated in the Nasdaq-100. Observations, not forecasts.",
  "scorecard": [
   {
    "verdict": "right",
-   "text": "The prior brief noted US futures higher before Monday&rsquo;s open, led by tech (Nasdaq-100 about +1% early). Cash closed Nasdaq +1.45%, S&amp;P +0.65%, Dow +0.10% (NBC Palm Springs; Yahoo Finance, 30 Nov)."
-  },
-  {
-   "verdict": "wrong",
-   "text": "The prior brief listed Huang&rsquo;s Tuesday interview as with three House committees. Per CNBC, the House Intelligence Committee was dropped, leaving Foreign Affairs and the China Select Committee (CNBC, 30 Nov)."
+   "text": "The prior brief noted S&amp;P 500 futures about +0.3% before Tuesday&rsquo;s open. Cash closed S&amp;P +0.81%, Nasdaq +1.31%, Dow +0.22% (Vista Global; Business Upturn, 1 Dec)."
   },
   {
    "verdict": "right",
-   "text": "The prior brief listed the Chicago PMI at 9:45 ET Monday with 55.3 prior; it printed 57.4 (Newsquawk, 30 Nov). The brief gave no consensus and made no call on the number."
+   "text": "The prior brief listed ISM Manufacturing at 55.0 consensus vs 55.5 prior; it printed 55.4 (investingLive, 1 Dec). The brief made no call on the number."
+  },
+  {
+   "verdict": "right",
+   "text": "The prior brief observed the rebound was concentrated in tech. Tuesday&rsquo;s Nasdaq gain was again the largest of the three indexes, with Nvidia up about 2.7&ndash;2.8% (Vista Global; AP via Baltimore Sun, 1 Dec)."
+  },
+  {
+   "verdict": "wrong",
+   "text": "The prior brief listed ADP with no prior figure; ATFX gives the prior as 86k (ATFX, 2 Dec). It also did not carry the Trump/Nvidia stake report, which Forbes had moving Nvidia in Tuesday&rsquo;s premarket (Forbes, 1 Dec)."
   },
   {
    "verdict": "open",
-   "text": "The prior brief carried a SpaceX/Tesla all-share merger as reported and unconfirmed; no announcement found this morning."
+   "text": "The prior brief listed Huang&rsquo;s Thursday Senate Banking hearing and Friday&rsquo;s payrolls; both still ahead."
+  },
+  {
+   "verdict": "open",
+   "text": "The prior brief carried a SpaceX/Tesla merger as reported and unconfirmed; no announcement found this morning."
   },
   {
    "verdict": "open",
@@ -127,64 +130,76 @@
  "midday": null,
  "sources": [
   {
-   "label": "NBC Palm Springs — Wall Street closes higher as Nasdaq leads Monday market gains",
-   "url": "https://www.nbcpalmsprings.com/business-finance-and-tech/2026/11/30/wall-street-closes-higher-as-nasdaq-leads-monday-market-gains"
+   "label": "Vista Global — Wall Street opens December higher as AI rebound lifts the Nasdaq 1.3% and the 10-year tops 5%",
+   "url": "https://vistapglobal.com/wall-street-opens-december-higher-as-ai-rebound-lifts-the-nasdaq-1-3-and-the-10-year-yield-tops-5-amd-ant-be-cbrs-eprx-hood-modd-nvda-pltr-ser-spcx-tsla/"
   },
   {
-   "label": "Yahoo Finance — Stock Market Today, Nov. 30: AI stocks rebound, worst November since 2008",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-30-215805349.html"
+   "label": "Business Upturn — US stocks rise at close as Nasdaq leads December gains",
+   "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-rise-at-close-as-nasdaq-leads-december-gains/"
   },
   {
-   "label": "Avalon Capital Research — Closing Bell, Nov 30 2026",
-   "url": "https://avaloncapitalresearch.substack.com/p/closing-bell-nov-30-2026"
+   "label": "Baltimore Sun (AP) — Nvidia and other AI stocks recover more of their losses as Wall Street's winning streak hits 3 days",
+   "url": "https://www.baltimoresun.com/2026/12/01/wall-street-december/"
   },
   {
-   "label": "The Weekend Spread — The Close: Monday, November 30, 2026",
-   "url": "https://theweekendspread.substack.com/p/the-close-monday-november-30-2026"
+   "label": "CNBC — S&P 500 futures edge lower after stocks begin December on a positive note",
+   "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html"
   },
   {
-   "label": "Newsquawk — US Chicago PMI (Nov) 57.4 vs. exp. 55 (prev. 55.3)",
-   "url": "https://www.newsquawk.com/headlines/us-chicago-pmi-nov-574-vs-exp-55-prev-553"
+   "label": "Motley Fool — Stock Market Today, Dec. 1",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
   },
   {
-   "label": "Advisor Perspectives — Chicago PMI expands for third straight month",
-   "url": "https://www.advisorperspectives.com/dshort/updates/2026/11/30/chicago-pmi-november-2026"
+   "label": "Yahoo Finance — Investing legend Warren Buffett dead at 96",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/investing-legend-warren-buffett-dead-001253516.html"
   },
   {
-   "label": "roic.ai — Chicago PMI surprises with strong November reading",
-   "url": "https://www.roic.ai/news/chicago-pmi-surprises-with-strong-november-reading-11-30-2026"
+   "label": "Fox Business — Warren Buffett dies at 96 as Berkshire Hathaway announces his death",
+   "url": "https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96"
   },
   {
-   "label": "Fortune — Markets, 1 December 2026",
-   "url": "https://fortune.com/2026/12/01/anthropic-warns-it-has-found-a-way-to-undo-extremely-complex-encryption/"
+   "label": "FX Leaders — Berkshire Hathaway shares dip 1% after Warren Buffett dies at 96",
+   "url": "https://www.fxleaders.com/news/2026/12/02/berkshire-hathaway-shares-dip-1-after-warren-buffett-dies-at-96/"
   },
   {
-   "label": "Premarket Daily — Huang under the spotlight as S&P 500 futures rise, Dec 1",
-   "url": "https://premarketdaily.com/2026/12/01/senate-hearing-puts-huang-under-the-spotlight-as-oil-surges/"
+   "label": "Forbes — Nvidia rises in premarket after report says Trump is 'seriously' considering US government stake",
+   "url": "https://www.forbes.com/sites/siladityaray/2026/12/01/nvidia-shares-jump-4-after-report-says-trump-is-weighing-government-stake-in-chipmaker/"
   },
   {
-   "label": "Saxo — Market Quick Take, 1 December 2026",
-   "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---alphabet-lifts-the-nasdaq-as-kospi-extends-its-rally---1-december-2026-01122026"
+   "label": "Yahoo Finance — Trump administration mulls buying stake in Nvidia as Jensen Huang testifies to Congress",
+   "url": "https://finance.yahoo.com/technology/articles/trump-administration-mulls-buying-stake-151100351.html"
   },
   {
-   "label": "IC Markets — U.S. futures edge higher as November ends",
-   "url": "https://www.icmarkets.com.au/blog/u-s-futures-edge-higher-as-november-ends-1st-december-2026-ic-markets/"
+   "label": "stockanalysis.com — Trump weighs a US government stake in Nvidia",
+   "url": "https://stockanalysis.com/news/trump-weighs-us-government-stake-nvidia/"
   },
   {
-   "label": "CP24 (AP) — World markets are mixed after technology stocks led gains",
-   "url": "https://www.cp24.com/news/money/2026/12/01/world-markets-are-mixed-after-technology-stocks-led-gains-on-wall-street/"
+   "label": "investingLive — US ISM manufacturing PMI for November 55.4 versus 55.0 expected",
+   "url": "https://investinglive.com/news/us-ism-manufacturing-pmi-for-november-55-4-versus-55-0-expected/"
   },
   {
-   "label": "SooLeader (AP) — World markets are mixed after technology stocks led gains",
-   "url": "https://www.sooleader.com/michigan-news-ap/world-markets-are-mixed-after-technology-stocks-led-gains-on-wall-street-13077524"
+   "label": "stockanalysis.com — US manufacturing index edges down from 55.5 to 55.4 in November",
+   "url": "https://stockanalysis.com/news/ism-manufacturing-november-2026/"
   },
   {
-   "label": "Investing.com — US 10-year bond yield historical data",
-   "url": "https://www.investing.com/rates-bonds/u.s.-10-year-bond-yield-historical-data"
+   "label": "TMGM (Deutsche Bank) — Equities: Global stocks rise but US futures retreat",
+   "url": "https://tmgm.com/en-eu/analysis/market-news/article/equities-global-stocks-rise-but-us-futures-retreat-deutsche-bank-202612020737"
   },
   {
-   "label": "Investomine — Weekly Market Report, 27 November 2026",
-   "url": "https://investomine.substack.com/p/weekly-market-report27-november-2026"
+   "label": "Newsquawk — Daily European Equity Opening News, 2nd December 2026",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---2nd-december-2026"
+  },
+  {
+   "label": "Newsquawk — European Market Wrap, 1st December 2026",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-european-market-wrap---1st-december-2026"
+  },
+  {
+   "label": "ATFX — Wall Street mourns Warren Buffett; markets await US ADP data",
+   "url": "https://www.atfxcapital.com/en/analysis/market-news/20261202-daily-market-highlight"
+  },
+  {
+   "label": "FXStreet — Bad news Wednesday hits sentiment",
+   "url": "https://www.fxstreet.com/analysis/bad-news-wednesday-hits-sentiment-202612020935"
   },
   {
    "label": "CNBC — Democrats slam exclusion from Huang interview",
@@ -195,20 +210,8 @@
    "url": "https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061"
   },
   {
-   "label": "XTB — Economic calendar: what to expect this week (30.11.2026)",
-   "url": "https://www.xtb.com/en/market-analysis/economic-calendar-what-to-expect-this-week-30-11-2026"
-  },
-  {
    "label": "TalkMarkets — Economic data forecast for the week of Nov. 30, 2026",
    "url": "https://talkmarkets.com/article/economic-data-forecast-for-the-week-of-nov-30-2026"
-  },
-  {
-   "label": "Univest — US markets week ahead, 30 Nov–4 Dec 2026",
-   "url": "https://univest.in/blogs/us-markets-week-ahead-30-november-4-december-2026-ism-adp-jobs-report-fed-8-9-december-hike-odds-ist-timings-india-impact"
-  },
-  {
-   "label": "Investing.com — U.S. stock index futures rise with tech rebound",
-   "url": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-as-markets-look-to-bigger-rebound-in-tech-5054779"
   }
  ]
 }
