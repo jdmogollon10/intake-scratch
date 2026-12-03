@@ -1,62 +1,62 @@
 {
  "status": "live",
- "session": "Wednesday, December 2, 2026",
- "builtAt": "2026-12-02T11:36:13Z",
+ "session": "Thursday, December 3, 2026",
+ "builtAt": "2026-12-03T11:36:10Z",
  "tape": [
   {
    "n": "S&P 500",
-   "v": "7,404.20",
-   "c": "+0.81% Tue",
-   "dir": "up"
+   "v": "7,401.26",
+   "c": "-0.04% Wed",
+   "dir": "down"
   },
   {
    "n": "Nasdaq Comp",
-   "v": "24,800.05",
-   "c": "+1.31% Tue",
-   "dir": "up"
+   "v": "24,689.01",
+   "c": "-0.45% Wed",
+   "dir": "down"
   },
   {
    "n": "Dow",
-   "v": "50,935.33",
-   "c": "+0.22% Tue",
+   "v": "51,257.32",
+   "c": "+0.63% Wed",
    "dir": "up"
   }
  ],
- "tapeLine": "Latest US close is Tuesday 1 December: S&amp;P 500 +0.81% to 7,404.20; Nasdaq Composite +1.31% to 24,800.05; Dow +0.22% to 50,935.33 (Vista Global; Business Upturn, 1 Dec). A minority of outlets print slightly different closes (S&amp;P 7,405&ndash;7,406.73; Nasdaq 24,810.47); the majority figures are used. It was a third straight gain for Wall Street (AP via Baltimore Sun, 1 Dec).",
- "matters": "<p>Berkshire Hathaway announced after Tuesday&rsquo;s close that Warren Buffett died on 1 December, aged 96; no cause was given. Class B shares were down about 0.9&ndash;1.1% in extended trading, with sources differing on the exact print (Yahoo Finance; Fox Business; FX Leaders, 1&ndash;2 Dec). Greg Abel remains CEO.</p><p>Tuesday&rsquo;s session was again chip-led: Nvidia rose about 2.7&ndash;2.8% after Semafor-sourced reporting that the White House treats President Trump&rsquo;s interest in a US government stake in the company as serious; no size or terms were reported and Trump has not raised it with the company (Forbes; Yahoo Finance; stockanalysis.com, 1 Dec). ISM Manufacturing printed 55.4 vs 55.0 expected and 55.5 prior, with prices paid down to 70.2 from 75.2 (investingLive; stockanalysis.com, 1 Dec). The 10-year Treasury yield closed about 5.05&ndash;5.06%, from 4.93% late Monday per AP (AP via Baltimore Sun; Vista Global, 1 Dec), and Brent settled up 4.81% at $94.79 after tankers struck mines in the Strait of Hormuz (Vista Global, 1 Dec).</p><p>This morning S&amp;P 500 futures were about &minus;0.3% and Nasdaq-100 futures about &minus;1%, with Dow futures about +0.25%; Deutsche Bank tied the pullback to more critical reports from Nvidia&rsquo;s closed-door House meetings emerging after the close (CNBC; Deutsche Bank via TMGM, 2 Dec). Today: ADP employment at 13:15 GMT, consensus about 80k vs 86k prior (ATFX, 2 Dec).</p>",
+ "tapeLine": "Latest US close is Wednesday 2 December: S&amp;P 500 &minus;0.04% to 7,401.26; Nasdaq Composite &minus;0.45% to 24,689.01; Dow +0.63% to 51,257.32, a seventh straight gain (Business Upturn; Investrade; KuCoin News, 2 Dec). A minority of recaps print different S&amp;P closes (7,405.26; 7,408.63; one has 7,418.40, up 0.19%); the majority figures are used.",
+ "matters": "<p>Wednesday split the market: the Dow rose 0.63% for a seventh straight gain while the Nasdaq Composite fell 0.45% and the S&amp;P 500 finished essentially flat. Nvidia fell about 3% and the Philadelphia Semiconductor Index 2.59% after lawmakers said Jensen Huang told Tuesday&rsquo;s closed-door House interview that company chips were diverted to China (KuCoin News; TechFlow, 2&ndash;3 Dec; Yahoo News, 3 Dec). General counsel Tim Teter&rsquo;s own interview on Wednesday ran about nine and a half hours, and lawmakers said his account diverged from Huang&rsquo;s on several points (Yahoo News; CNBC, 2&ndash;3 Dec). Berkshire Hathaway Class B closed higher by under 0.5% in its first session after Warren Buffett&rsquo;s death (Options Oracle; Capp Notes, 2 Dec).</p><p>After the bell, Salesforce guided fourth-quarter revenue to $12.14&ndash;12.29 billion, below analyst estimates, and fell roughly 10&ndash;11% in extended trading; Snowflake raised its full-year product revenue forecast to $6.232 billion and rose about 7&ndash;9% (Vault; TechFlow; KuCoin News, 2&ndash;3 Dec). ADP private payrolls rose 76,000 in November against about 80,000 expected, with October revised down to 67,000 from 86,000 (Investing.com; Political.org, 2 Dec). The 10-year Treasury yield ended about 5.07&ndash;5.08% and Brent settled $95.33, +0.57% (Investrade; Investing.com, 2 Dec).</p><p>This morning Dow futures were &minus;0.55%, S&amp;P 500 futures &minus;0.54% and Nasdaq-100 futures &minus;0.41% at 05:31 ET (Rallies.ai; IUX, 3 Dec). Huang&rsquo;s public Senate Banking Committee hearing is reported for 10:00 ET, the same time as ISM Services; jobless claims are at 08:30 ET (Premarket Daily; Investing.com, 3 Dec).</p>",
  "calendar": [
   {
-   "time": "08:15 ET Wed",
-   "event": "ADP employment (Nov) (ATFX, 2 Dec)",
-   "consensus": "+80k",
-   "prior": "+86k",
+   "time": "08:30 ET Thu",
+   "event": "Initial jobless claims; forecasts range 188k&ndash;195k across calendars (Investing.com; XTB, 3 Dec)",
+   "consensus": "188k&ndash;195k",
+   "prior": "189k",
    "impact": "medium"
   },
   {
-   "time": "Wed 2 Dec",
-   "event": "Nvidia general counsel Tim Teter transcribed interview (CNBC, 30 Nov)",
+   "time": "10:00 ET Thu",
+   "event": "ISM Services (Nov) (Trading Economics; investingLive, 3 Dec)",
+   "consensus": "54.5",
+   "prior": "54.5",
+   "impact": "medium"
+  },
+  {
+   "time": "10:00 ET Thu",
+   "event": "Huang public hearing, Senate Banking Committee (Premarket Daily; FX Leaders, 3 Dec)",
+   "consensus": "&mdash;",
+   "prior": "&mdash;",
+   "impact": "high"
+  },
+  {
+   "time": "Thu 3 Dec",
+   "event": "Marvell results (BigGo Finance, 3 Dec)",
    "consensus": "&mdash;",
    "prior": "&mdash;",
    "impact": "low"
   },
   {
-   "time": "Thu 3 Dec",
-   "event": "Huang public hearing, Senate Banking Committee (NBC News; CNBC, 30 Nov)",
-   "consensus": "&mdash;",
-   "prior": "&mdash;",
-   "impact": "medium"
-  },
-  {
-   "time": "Thu 3 Dec",
-   "event": "ISM Services (Nov) (TalkMarkets)",
-   "consensus": "54.5",
-   "prior": "&mdash;",
-   "impact": "medium"
-  },
-  {
    "time": "08:30 ET Fri 4 Dec",
-   "event": "November jobs report; payroll consensus about 90k, unemployment 4.1% (ATFX, 2 Dec)",
-   "consensus": "90k",
+   "event": "November jobs report; payroll estimates about 86k&ndash;92k, unemployment 4.1% (ADP coverage, 2 Dec; ATFX, 2 Dec)",
+   "consensus": "~90k",
    "prior": "&mdash;",
    "impact": "high"
   },
@@ -68,51 +68,56 @@
    "impact": "high"
   }
  ],
- "alsoOnTape": "US 10-year Treasury yield closed Tuesday at about 5.05% (Vista Global: 5.054%; AP via Baltimore Sun: 5.06%, 1 Dec). February Brent settled $94.79, +4.81%; WTI settled about $86.30&ndash;86.41, up about 4.7&ndash;4.9% depending on source (Vista Global, 1 Dec). Brent was above $95 this morning (FXStreet; ATFX, 2 Dec).",
+ "alsoOnTape": "US 10-year Treasury yield ended Wednesday at about 5.07&ndash;5.08% (Investrade: 5.076%, +2.2bp; Investing.com: 5.071%, 2 Dec). Brent settled $95.33, +$0.54 or 0.57% (Investrade, 2 Dec); other reports had it trading near $96 during the session (TalkMarkets, 2 Dec). Philadelphia Semiconductor Index &minus;2.59% Wednesday (TechFlow, 3 Dec).",
  "overnight": [
-  "<b>US futures</b> &mdash; S&amp;P 500 futures about &minus;0.3%; Nasdaq-100 futures about &minus;1% (one reading &minus;1.08%); Dow futures about +0.25%. Premarket, not closes (CNBC; Deutsche Bank via TMGM, 2 Dec).",
-  "<b>Asia, Wednesday</b> &mdash; Kospi +0.90%, Shanghai Composite +0.79%, S&amp;P/ASX 200 +0.76%, Nikkei +0.58%, Hang Seng &minus;0.56% (Deutsche Bank via TMGM, 2 Dec). Intraday snapshot; closes not confirmed.",
-  "<b>Europe</b> &mdash; Tuesday closes: STOXX 600 +0.75%, DAX +0.73%, CAC 40 +0.83%, FTSE 100 +0.84% (Deutsche Bank via TMGM, 2 Dec). Wednesday: Euro Stoxx 50 futures &minus;0.2% before the open (Newsquawk, 2 Dec).",
-  "<b>Strait of Hormuz</b> &mdash; the IRGC Navy said two oil tankers struck naval mines and caught fire overnight (Newsquawk, 2 Dec)."
+  "<b>US futures</b> &mdash; Dow futures &minus;283 points or 0.55%; S&amp;P 500 E-minis &minus;40 points or 0.54%; Nasdaq-100 E-minis &minus;0.41% at 05:31 ET. Premarket, not closes; an earlier 01:35 ET snapshot had Nasdaq-100 futures +0.20% (Rallies.ai; IUX; Stocktwits, 3 Dec).",
+  "<b>Asia, Thursday</b> &mdash; Kospi +3.2% to 5,516.86 led by Samsung Electronics and SK Hynix; Nikkei 225 +1.6% to 61,609.90 with SoftBank Group higher; Hang Seng &minus;0.5% (AFP via Yahoo Finance; Saxo, 3 Dec).",
+  "<b>Europe</b> &mdash; STOXX 600 +0.3% in early Thursday trading per CNBC. Saxo&rsquo;s morning note has the index +1.1% with the FTSE 100 at a record high; the two readings are from different points and are not reconciled here (CNBC; Saxo, 3 Dec).",
+  "<b>After-hours earnings</b> &mdash; Salesforce about &minus;10% and Snowflake about +8% in extended trading after results (Vault; KuCoin News, 2&ndash;3 Dec).",
+  "<b>Nvidia</b> &mdash; reports differ on premarket direction: one has the shares &minus;1.3%, another modestly higher. Huang&rsquo;s prepared remarks are reported to say he does not believe the company diverted chips to China (Rallies.ai; FX Leaders; TipRanks, 3 Dec)."
  ],
  "deals": [],
  "macro": [
-  "<b>ISM Manufacturing (Nov)</b> &mdash; 55.4 vs 55.0 expected and 55.5 prior, an 11th straight month above 50. Prices paid 70.2 vs 75.2 prior and 72.0 forecast; new orders 56.9; employment 54.2; production 54.8 vs 59.0 (investingLive; stockanalysis.com, 1 Dec).",
-  "<b>S&amp;P Global manufacturing PMI (Nov)</b> &mdash; 53.8 vs 54.9 prior and 54.5 forecast (stockanalysis.com, 1 Dec).",
-  "<b>US calendar</b> &mdash; ADP today, consensus about 80k vs 86k prior; ISM Services Thursday; payrolls Friday, consensus about 90k with unemployment at 4.1% (ATFX, 2 Dec; TalkMarkets).",
-  "<b>Treasuries</b> &mdash; 10-year closed about 5.05&ndash;5.06% Tuesday vs 4.93% late Monday per AP (AP via Baltimore Sun; Vista Global, 1 Dec). Investing.com&rsquo;s Monday close, used in yesterday&rsquo;s brief, was 4.953%.",
-  "<b>Central banks</b> &mdash; Fed meets 8&ndash;9 December; Newsquawk describes an ECB hike in December as very likely (Newsquawk, 1 Dec)."
+  "<b>ADP (Nov)</b> &mdash; private payrolls +76,000 vs about 80,000 expected; October revised to 67,000 from 86,000; three-month average 76,000, the highest since July; base pay +3.3% year on year (Investing.com; TheStreet Pro; Political.org, 2 Dec).",
+  "<b>US calendar</b> &mdash; jobless claims 08:30 ET, forecasts 188k&ndash;195k vs 189k prior; ISM Services 10:00 ET, consensus 54.5 (one calendar 54.6) vs 54.5 prior; payrolls Friday, estimates about 86k&ndash;92k with unemployment at 4.1% (Investing.com; XTB; Trading Economics, 3 Dec).",
+  "<b>Treasuries</b> &mdash; 10-year about 5.07&ndash;5.08% Wednesday, a second close above 5% (Investrade; Investing.com, 2 Dec).",
+  "<b>Oil</b> &mdash; Brent settled $95.33, +0.57%, after Tuesday&rsquo;s $94.79 (Investrade, 2 Dec).",
+  "<b>Fed</b> &mdash; meets 8&ndash;9 December; wire reports on the Treasury move describe a 25-basis-point hike as fully priced by money markets (Newstrack, 2 Dec)."
  ],
  "flow": [
   "Breadth, dealer gamma, put-call and skew are paid data and are not on this page."
  ],
  "levels": [],
  "regime": {
-  "tag": "Three straight gains led by chips, with the 10-year yield back above 5% and Brent up nearly 5% in a session; futures softer this morning after Buffett&rsquo;s death and Nvidia hearing reports.",
-  "sizing": "Event-dense week continues: ADP today, Huang Senate Banking hearing and ISM Services Thursday, payrolls Friday, Fed meeting 8&ndash;9 December."
+  "tag": "Rotation inside a flat index: Dow up seven sessions running, Nasdaq and chips lower on the Nvidia hearings, 10-year yield above 5% for a second close; futures about half a percent lower this morning.",
+  "sizing": "Event-dense day: jobless claims 08:30 ET, then ISM Services and Huang&rsquo;s public Senate hearing both reported for 10:00 ET; payrolls Friday; Fed meeting 8&ndash;9 December."
  },
  "watchlist": [],
- "secondOrder": "Tuesday&rsquo;s equity gains came alongside a roughly 12&ndash;13 basis-point rise in the 10-year yield to above 5% and a near-5% jump in crude (AP via Baltimore Sun; Vista Global, 1 Dec), while the ISM prices-paid gauge fell to its lowest since January (stockanalysis.com, 1 Dec) &mdash; that reading predates this week&rsquo;s oil move. The Nasdaq&rsquo;s gain was again well above the Dow&rsquo;s (+1.31% vs +0.22%), and this morning&rsquo;s futures weakness is likewise concentrated in the Nasdaq-100. Observations, not forecasts.",
+ "secondOrder": "Wednesday&rsquo;s flat S&amp;P 500 masked a 1.08-point gap between the Dow (+0.63%) and the Nasdaq Composite (&minus;0.45%), the reverse of Tuesday, when the Nasdaq led by a similar margin (Business Upturn, 1&ndash;2 Dec). Asia&rsquo;s chip-heavy Kospi rose 3.2% on Thursday even after the Philadelphia Semiconductor Index fell 2.59% (AFP via Yahoo Finance; TechFlow, 3 Dec). Unlike Wednesday morning, when futures weakness sat in the Nasdaq-100, this morning&rsquo;s decline is of similar size across Dow, S&amp;P 500 and Nasdaq-100 futures (Rallies.ai; IUX, 3 Dec). Observations, not forecasts.",
  "scorecard": [
   {
    "verdict": "right",
-   "text": "The prior brief noted S&amp;P 500 futures about +0.3% before Tuesday&rsquo;s open. Cash closed S&amp;P +0.81%, Nasdaq +1.31%, Dow +0.22% (Vista Global; Business Upturn, 1 Dec)."
+   "text": "The prior brief noted Nasdaq-100 futures about &minus;1% and S&amp;P 500 futures about &minus;0.3% with Dow futures about +0.25%. Cash closed Nasdaq &minus;0.45%, S&amp;P &minus;0.04%, Dow +0.63% (Business Upturn; Investrade, 2 Dec) &mdash; same ordering, smaller declines."
   },
   {
    "verdict": "right",
-   "text": "The prior brief listed ISM Manufacturing at 55.0 consensus vs 55.5 prior; it printed 55.4 (investingLive, 1 Dec). The brief made no call on the number."
+   "text": "The prior brief observed that the futures weakness was concentrated in tech. Nvidia fell about 3% and the Philadelphia Semiconductor Index 2.59% on Wednesday (KuCoin News; TechFlow, 2&ndash;3 Dec)."
   },
   {
    "verdict": "right",
-   "text": "The prior brief observed the rebound was concentrated in tech. Tuesday&rsquo;s Nasdaq gain was again the largest of the three indexes, with Nvidia up about 2.7&ndash;2.8% (Vista Global; AP via Baltimore Sun, 1 Dec)."
+   "text": "The prior brief listed ADP at about 80k consensus vs 86k prior; it printed 76,000, with October revised to 67,000 (Investing.com, 2 Dec). The brief made no call on the number."
   },
   {
    "verdict": "wrong",
-   "text": "The prior brief listed ADP with no prior figure; ATFX gives the prior as 86k (ATFX, 2 Dec). It also did not carry the Trump/Nvidia stake report, which Forbes had moving Nvidia in Tuesday&rsquo;s premarket (Forbes, 1 Dec)."
+   "text": "The prior brief&rsquo;s regime line tied softer futures partly to Buffett&rsquo;s death; Berkshire Class B closed higher on Wednesday and the Dow rose 0.63% (Options Oracle; Capp Notes, 2 Dec)."
+  },
+  {
+   "verdict": "wrong",
+   "text": "The prior brief did not carry Wednesday&rsquo;s after-close results from Salesforce and Snowflake, which moved about &minus;10% and +8% in extended trading (Vault; KuCoin News, 2&ndash;3 Dec), and listed ISM Services with no prior figure; calendars give 54.5 (Trading Economics, 3 Dec)."
   },
   {
    "verdict": "open",
-   "text": "The prior brief listed Huang&rsquo;s Thursday Senate Banking hearing and Friday&rsquo;s payrolls; both still ahead."
+   "text": "The prior brief listed Huang&rsquo;s Senate Banking hearing and ISM Services for today and payrolls for Friday; all still ahead."
   },
   {
    "verdict": "open",
@@ -130,88 +135,124 @@
  "midday": null,
  "sources": [
   {
-   "label": "Vista Global — Wall Street opens December higher as AI rebound lifts the Nasdaq 1.3% and the 10-year tops 5%",
-   "url": "https://vistapglobal.com/wall-street-opens-december-higher-as-ai-rebound-lifts-the-nasdaq-1-3-and-the-10-year-yield-tops-5-amd-ant-be-cbrs-eprx-hood-modd-nvda-pltr-ser-spcx-tsla/"
+   "label": "Business Upturn — US stocks mixed at close as Dow rises while Nasdaq slips",
+   "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-mixed-at-close-as-dow-rises-while-nasdaq-slips/"
   },
   {
-   "label": "Business Upturn — US stocks rise at close as Nasdaq leads December gains",
-   "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-rise-at-close-as-nasdaq-leads-december-gains/"
+   "label": "Investrade — Market Review: December 02, 2026",
+   "url": "https://investrade.com/market-review-december-02-2026/"
   },
   {
-   "label": "Baltimore Sun (AP) — Nvidia and other AI stocks recover more of their losses as Wall Street's winning streak hits 3 days",
-   "url": "https://www.baltimoresun.com/2026/12/01/wall-street-december/"
+   "label": "KuCoin News — US markets mixed on Dec 2: Dow up seven days, NVDA drops 3%, Salesforce plunges 10% after hours",
+   "url": "https://www.kucoin.com/news/flash/us-markets-mixed-on-dec-2-dow-hits-7-day-high-nvda-falls-3-salesforce-plummets-10-after-hours"
   },
   {
-   "label": "CNBC — S&P 500 futures edge lower after stocks begin December on a positive note",
-   "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html"
+   "label": "TechFlow — US stock market trends (Dec 3): Dow's 7th consecutive gain, Nvidia drops 3%, Salesforce falls over 10% after hours",
+   "url": "https://www.techflowpost.com/en-US/article/35892/us-stocks-dec-3-dow-7-streak-nvidia-down-3-salesforce-down-10"
   },
   {
-   "label": "Motley Fool — Stock Market Today, Dec. 1",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+   "label": "Options Oracle — Wall Street's first day without Buffett",
+   "url": "https://optionsoracle.substack.com/p/wall-streets-first-day-without-buffett"
   },
   {
-   "label": "Yahoo Finance — Investing legend Warren Buffett dead at 96",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/investing-legend-warren-buffett-dead-001253516.html"
+   "label": "Capp Notes — Closing Look, Wednesday, December 2, 2026",
+   "url": "https://cappnotes.substack.com/p/closing-look-wednesday-december-2"
   },
   {
-   "label": "Fox Business — Warren Buffett dies at 96 as Berkshire Hathaway announces his death",
-   "url": "https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96"
+   "label": "Vault — Salesforce sinks on its outlook; Nvidia slips",
+   "url": "https://vaultwealth.com/resources/daily-pour/03-december/"
   },
   {
-   "label": "FX Leaders — Berkshire Hathaway shares dip 1% after Warren Buffett dies at 96",
-   "url": "https://www.fxleaders.com/news/2026/12/02/berkshire-hathaway-shares-dip-1-after-warren-buffett-dies-at-96/"
+   "label": "Yahoo News — Top Nvidia lawyer's account diverged from Huang's, lawmakers say",
+   "url": "https://www.yahoo.com/news/politics/articles/top-nvidia-lawyer-account-diverged-023730380.html"
   },
   {
-   "label": "Forbes — Nvidia rises in premarket after report says Trump is 'seriously' considering US government stake",
-   "url": "https://www.forbes.com/sites/siladityaray/2026/12/01/nvidia-shares-jump-4-after-report-says-trump-is-weighing-government-stake-in-chipmaker/"
+   "label": "CNBC — Nvidia not under investigation, Blanche says as Tim Teter testifies",
+   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html"
   },
   {
-   "label": "Yahoo Finance — Trump administration mulls buying stake in Nvidia as Jensen Huang testifies to Congress",
-   "url": "https://finance.yahoo.com/technology/articles/trump-administration-mulls-buying-stake-151100351.html"
+   "label": "Investing.com — US private payrolls rise to 76,000 in November - ADP",
+   "url": "https://www.investing.com/news/economic-indicators/us-private-payrolls-rise-to-76000-in-november--adp-5061672"
   },
   {
-   "label": "stockanalysis.com — Trump weighs a US government stake in Nvidia",
-   "url": "https://stockanalysis.com/news/trump-weighs-us-government-stake-nvidia/"
+   "label": "TheStreet Pro — ADP hiring comes in at 76,000, lifting the trend to its best since July",
+   "url": "https://pro.thestreet.com/market-commentary/adp-hiring-comes-in-at-76000-lifting-the-trend-to-its-best-since-july"
   },
   {
-   "label": "investingLive — US ISM manufacturing PMI for November 55.4 versus 55.0 expected",
-   "url": "https://investinglive.com/news/us-ism-manufacturing-pmi-for-november-55-4-versus-55-0-expected/"
+   "label": "Political.org — US private payrolls rise 76,000 in November as ADP cuts October gain to 67,000",
+   "url": "https://political.org/2026/12/02/us-private-payrolls-rise-76000-in-november-just-under-forecasts-as-adp-cuts-october-gain-to-67000/"
   },
   {
-   "label": "stockanalysis.com — US manufacturing index edges down from 55.5 to 55.4 in November",
-   "url": "https://stockanalysis.com/news/ism-manufacturing-november-2026/"
+   "label": "Investing.com — United States 10-Year Bond Yield historical data",
+   "url": "https://www.investing.com/rates-bonds/u.s.-10-year-bond-yield-historical-data"
   },
   {
-   "label": "TMGM (Deutsche Bank) — Equities: Global stocks rise but US futures retreat",
-   "url": "https://tmgm.com/en-eu/analysis/market-news/article/equities-global-stocks-rise-but-us-futures-retreat-deutsche-bank-202612020737"
+   "label": "TalkMarkets — Yields above 5% and $96 oil split the market in two",
+   "url": "https://talkmarkets.com/article/yields-above-5-and-96-oil-split-the-market-in-two-092948"
   },
   {
-   "label": "Newsquawk — Daily European Equity Opening News, 2nd December 2026",
-   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---2nd-december-2026"
+   "label": "Newstrack — US Treasury yields rise as 10-year tops 5% on higher oil prices, strong manufacturing data",
+   "url": "https://english.newstrack.com/world-news/us-treasury-yields-rise-as-10-year-bond-tops-5-on-higher-oil-prices-strong-manufacturing-data-652223"
   },
   {
-   "label": "Newsquawk — European Market Wrap, 1st December 2026",
-   "url": "https://www.newsquawk.com/headlines/newsquawk-european-market-wrap---1st-december-2026"
+   "label": "Rallies.ai — Wall St futures fall as investors await Huang's Senate hearing",
+   "url": "https://rallies.ai/news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-31c7f55770d89855"
+  },
+  {
+   "label": "IUX — Wall Street futures fall ahead of Nvidia hearing",
+   "url": "https://www.iux24.com/news/wall-street-futures-fall-as-investors-await-nvidia-ceo-hearing-and-fed-rate-path-20261203/"
+  },
+  {
+   "label": "FX Leaders — Dow futures slip as Wall Street braces for Huang's public Senate testimony",
+   "url": "https://www.fxleaders.com/news/2026/12/03/dow-futures-slip-as-wall-street-braces-for-nvidia-ceo-jensen-huangs-public-senate-testimony/"
+  },
+  {
+   "label": "Stocktwits — Dow, S&P 500 futures slip, Nasdaq futures gain amid focus on Huang's testimony",
+   "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-futures-slip-nasdaq-futures-gain-amid-focus-on-huang-s-congress-testimony-and-fed-policy-decision-bb-crm-snow-mdb-garner-attention/cN55BDNR9qe"
+  },
+  {
+   "label": "Premarket Daily — Nvidia Senate hearing rattles futures, Dec 3",
+   "url": "https://premarketdaily.com/2026/12/03/will-jensen-huangs-senate-testimony-tighten-the-screws-on-chip-exports/"
+  },
+  {
+   "label": "TipRanks — Stock Market Today, Dec. 3: Wall Street cautious ahead of Huang's public testimony",
+   "url": "https://www.tipranks.com/news/stock-market-today-dec-3-wall-street-cautious-ahead-of-jensen-huangs-public-testimony"
+  },
+  {
+   "label": "BigGo Finance — Futures as Nvidia's Huang faces Congress; Marvell earnings on deck",
+   "url": "https://finance.biggo.com/news/d60c139c-9040-4fa9-b668-8ccaf01bf75a"
+  },
+  {
+   "label": "Yahoo Finance (AFP) — Asian tech firms lead markets higher as traders brush off Wall St swoon",
+   "url": "https://sg.finance.yahoo.com/news/asian-tech-firms-lead-markets-024110266.html"
+  },
+  {
+   "label": "Saxo — Market Quick Take, 3 December 2026",
+   "url": "https://home.saxo/content/articles/macro/market-quick-take---jensen-huang-senate-hearing-bessent-katayama-meeting-in-focus---3-december-2026-03122026"
+  },
+  {
+   "label": "CNBC — Stock market today: live updates",
+   "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html"
+  },
+  {
+   "label": "Investing.com — Jobless claims, services PMI and ISM data highlight Thursday's economic agenda",
+   "url": "https://au.investing.com/news/stock-market-news/jobless-claims-services-pmi-and-ism-data-highlight-thursdays-economic-agenda-93CH-4808378"
+  },
+  {
+   "label": "XTB — Economic calendar: services data from Europe and the US in the spotlight",
+   "url": "https://www.xtb.com/int/market-analysis/news-and-research/economic-calendar-services-data-from-europe-and-the-u-s-in-the-spotlight"
+  },
+  {
+   "label": "Trading Economics — United States ISM Services PMI",
+   "url": "https://tradingeconomics.com/united-states/non-manufacturing-pmi"
+  },
+  {
+   "label": "investingLive — What are the main events for today?",
+   "url": "https://investinglive.com/news/what-are-the-main-events-for-today-99/"
   },
   {
    "label": "ATFX — Wall Street mourns Warren Buffett; markets await US ADP data",
    "url": "https://www.atfxcapital.com/en/analysis/market-news/20261202-daily-market-highlight"
-  },
-  {
-   "label": "FXStreet — Bad news Wednesday hits sentiment",
-   "url": "https://www.fxstreet.com/analysis/bad-news-wednesday-hits-sentiment-202612020935"
-  },
-  {
-   "label": "CNBC — Democrats slam exclusion from Huang interview",
-   "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html"
-  },
-  {
-   "label": "NBC News — What Jensen Huang tells Congress",
-   "url": "https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061"
-  },
-  {
-   "label": "TalkMarkets — Economic data forecast for the week of Nov. 30, 2026",
-   "url": "https://talkmarkets.com/article/economic-data-forecast-for-the-week-of-nov-30-2026"
   }
  ]
 }
