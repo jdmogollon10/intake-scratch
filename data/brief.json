@@ -1,258 +1,249 @@
 {
  "status": "live",
- "session": "Thursday, December 3, 2026",
- "builtAt": "2026-12-03T11:36:10Z",
+ "session": "Friday, December 4, 2026",
+ "builtAt": "2026-12-04T11:35:47Z",
  "tape": [
   {
    "n": "S&P 500",
-   "v": "7,401.26",
-   "c": "-0.04% Wed",
-   "dir": "down"
+   "v": "7,405.98",
+   "c": "+0.06% Thu",
+   "dir": "up"
   },
   {
    "n": "Nasdaq Comp",
-   "v": "24,689.01",
-   "c": "-0.45% Wed",
-   "dir": "down"
+   "v": "24,773.02",
+   "c": "+0.34% Thu",
+   "dir": "up"
   },
   {
    "n": "Dow",
-   "v": "51,257.32",
-   "c": "+0.63% Wed",
-   "dir": "up"
+   "v": "51,156.87",
+   "c": "-0.20% Thu",
+   "dir": "down"
   }
  ],
- "tapeLine": "Latest US close is Wednesday 2 December: S&amp;P 500 &minus;0.04% to 7,401.26; Nasdaq Composite &minus;0.45% to 24,689.01; Dow +0.63% to 51,257.32, a seventh straight gain (Business Upturn; Investrade; KuCoin News, 2 Dec). A minority of recaps print different S&amp;P closes (7,405.26; 7,408.63; one has 7,418.40, up 0.19%); the majority figures are used.",
- "matters": "<p>Wednesday split the market: the Dow rose 0.63% for a seventh straight gain while the Nasdaq Composite fell 0.45% and the S&amp;P 500 finished essentially flat. Nvidia fell about 3% and the Philadelphia Semiconductor Index 2.59% after lawmakers said Jensen Huang told Tuesday&rsquo;s closed-door House interview that company chips were diverted to China (KuCoin News; TechFlow, 2&ndash;3 Dec; Yahoo News, 3 Dec). General counsel Tim Teter&rsquo;s own interview on Wednesday ran about nine and a half hours, and lawmakers said his account diverged from Huang&rsquo;s on several points (Yahoo News; CNBC, 2&ndash;3 Dec). Berkshire Hathaway Class B closed higher by under 0.5% in its first session after Warren Buffett&rsquo;s death (Options Oracle; Capp Notes, 2 Dec).</p><p>After the bell, Salesforce guided fourth-quarter revenue to $12.14&ndash;12.29 billion, below analyst estimates, and fell roughly 10&ndash;11% in extended trading; Snowflake raised its full-year product revenue forecast to $6.232 billion and rose about 7&ndash;9% (Vault; TechFlow; KuCoin News, 2&ndash;3 Dec). ADP private payrolls rose 76,000 in November against about 80,000 expected, with October revised down to 67,000 from 86,000 (Investing.com; Political.org, 2 Dec). The 10-year Treasury yield ended about 5.07&ndash;5.08% and Brent settled $95.33, +0.57% (Investrade; Investing.com, 2 Dec).</p><p>This morning Dow futures were &minus;0.55%, S&amp;P 500 futures &minus;0.54% and Nasdaq-100 futures &minus;0.41% at 05:31 ET (Rallies.ai; IUX, 3 Dec). Huang&rsquo;s public Senate Banking Committee hearing is reported for 10:00 ET, the same time as ISM Services; jobless claims are at 08:30 ET (Premarket Daily; Investing.com, 3 Dec).</p>",
+ "tapeLine": "Latest US close is Thursday 3 December: S&amp;P 500 +0.06% to 7,405.98; Nasdaq Composite +0.34% to 24,773.02; Dow &minus;0.20% to 51,156.87, ending a seven-session winning streak (NBC Palm Springs/AP; Swingfolio; 111things, 3 Dec). A minority of recaps print different closes (S&amp;P 7,405.20; one has 7,411.87 with the Nasdaq at 24,814.28); the AP-based figures are used.",
+ "matters": "<p>Thursday reversed Wednesday&rsquo;s split: the Nasdaq Composite rose 0.34% and the S&amp;P 500 0.06% while the Dow fell 0.20%, about 100 points, ending its seven-session run. The S&amp;P 500 was down as much as 0.8% early and up as much as 0.3% at midday, per AP (NBC Palm Springs/AP; Swingfolio, 3 Dec). Jensen Huang&rsquo;s Senate Banking Committee hearing ran roughly three and a half to four hours; he told senators he has &ldquo;great confidence&rdquo; Nvidia chips are not being diverted, and the committee voted to approve a subpoena of Commerce Secretary Howard Lutnick as the hearing ended. Nvidia closed about 1% lower (CNBC; Yahoo Finance; The Hill, 3 Dec). Security stocks rose after the NSA and two other federal agencies issued an advisory on AI and encryption (Swingfolio; Fox News, 3 Dec).</p><p>The data beat forecasts: ISM Services rose to 55.8 in November from 54.5 against a consensus of about 54.5, with new orders at 61.9 and prices paid easing to 68.5 from 73.0; initial jobless claims fell to 181,000 against about 195,000 expected (Benzinga; TMGM; GlobalEye; PIQ Markets, 3&ndash;4 Dec). The 10-year Treasury yield ended near 5.06% and Brent settled $92.94, &minus;2.5% (Trading Economics; Nation Thailand, 3 Dec).</p><p>Overnight, the Wall Street Journal reported that OpenAI ended November with roughly $50 billion in annualized revenue, about 20% below its internal fourth-quarter target (CNBC; Yahoo Finance, 4 Dec). Nasdaq-100 futures were down about 2.5%, S&amp;P 500 futures about 1.2&ndash;1.3% and Dow futures about 0.5% in early-morning snapshots; Nvidia was 3&ndash;4.5% lower premarket depending on the report (Premarket Daily; Yahoo Finance; Rallies.ai; Moomoo, 4 Dec). The November jobs report is due at 08:30 ET.</p>",
  "calendar": [
   {
-   "time": "08:30 ET Thu",
-   "event": "Initial jobless claims; forecasts range 188k&ndash;195k across calendars (Investing.com; XTB, 3 Dec)",
-   "consensus": "188k&ndash;195k",
-   "prior": "189k",
-   "impact": "medium"
-  },
-  {
-   "time": "10:00 ET Thu",
-   "event": "ISM Services (Nov) (Trading Economics; investingLive, 3 Dec)",
-   "consensus": "54.5",
-   "prior": "54.5",
-   "impact": "medium"
-  },
-  {
-   "time": "10:00 ET Thu",
-   "event": "Huang public hearing, Senate Banking Committee (Premarket Daily; FX Leaders, 3 Dec)",
-   "consensus": "&mdash;",
-   "prior": "&mdash;",
-   "impact": "high"
-  },
-  {
-   "time": "Thu 3 Dec",
-   "event": "Marvell results (BigGo Finance, 3 Dec)",
-   "consensus": "&mdash;",
-   "prior": "&mdash;",
-   "impact": "low"
-  },
-  {
-   "time": "08:30 ET Fri 4 Dec",
-   "event": "November jobs report; payroll estimates about 86k&ndash;92k, unemployment 4.1% (ADP coverage, 2 Dec; ATFX, 2 Dec)",
-   "consensus": "~90k",
-   "prior": "&mdash;",
+   "time": "08:30 ET Fri",
+   "event": "November jobs report; payroll estimates 86k&ndash;90k vs 165k in October, unemployment seen at 4.1% (CNBC, 3 Dec; FXStreet, 4 Dec)",
+   "consensus": "86k&ndash;90k",
+   "prior": "165k",
    "impact": "high"
   },
   {
    "time": "8&ndash;9 Dec",
-   "event": "Fed meeting",
+   "event": "Fed meeting; one Thursday-night report cites CME FedWatch at about 92% for a quarter-point hike (World Today News, 3 Dec)",
    "consensus": "&mdash;",
    "prior": "&mdash;",
    "impact": "high"
   }
  ],
- "alsoOnTape": "US 10-year Treasury yield ended Wednesday at about 5.07&ndash;5.08% (Investrade: 5.076%, +2.2bp; Investing.com: 5.071%, 2 Dec). Brent settled $95.33, +$0.54 or 0.57% (Investrade, 2 Dec); other reports had it trading near $96 during the session (TalkMarkets, 2 Dec). Philadelphia Semiconductor Index &minus;2.59% Wednesday (TechFlow, 3 Dec).",
+ "alsoOnTape": "US 10-year Treasury yield ended Thursday near 5.06%, about one basis point lower (Trading Economics, 3 Dec; another report has 5.056%). Brent settled $92.94, &minus;2.5%, on record US output and rising inventories (Nation Thailand, 3 Dec). Russell 2000 &minus;0.1% to 2,778.70 (Swingfolio, 3 Dec).",
  "overnight": [
-  "<b>US futures</b> &mdash; Dow futures &minus;283 points or 0.55%; S&amp;P 500 E-minis &minus;40 points or 0.54%; Nasdaq-100 E-minis &minus;0.41% at 05:31 ET. Premarket, not closes; an earlier 01:35 ET snapshot had Nasdaq-100 futures +0.20% (Rallies.ai; IUX; Stocktwits, 3 Dec).",
-  "<b>Asia, Thursday</b> &mdash; Kospi +3.2% to 5,516.86 led by Samsung Electronics and SK Hynix; Nikkei 225 +1.6% to 61,609.90 with SoftBank Group higher; Hang Seng &minus;0.5% (AFP via Yahoo Finance; Saxo, 3 Dec).",
-  "<b>Europe</b> &mdash; STOXX 600 +0.3% in early Thursday trading per CNBC. Saxo&rsquo;s morning note has the index +1.1% with the FTSE 100 at a record high; the two readings are from different points and are not reconciled here (CNBC; Saxo, 3 Dec).",
-  "<b>After-hours earnings</b> &mdash; Salesforce about &minus;10% and Snowflake about +8% in extended trading after results (Vault; KuCoin News, 2&ndash;3 Dec).",
-  "<b>Nvidia</b> &mdash; reports differ on premarket direction: one has the shares &minus;1.3%, another modestly higher. Huang&rsquo;s prepared remarks are reported to say he does not believe the company diverted chips to China (Rallies.ai; FX Leaders; TipRanks, 3 Dec)."
+  "<b>US futures</b> &mdash; Nasdaq-100 futures about &minus;2.5% (one report: &minus;2.57% to 26,948), S&amp;P 500 futures &minus;1.16% to &minus;1.3%, Dow futures &minus;0.51% in early-morning snapshots. Premarket, not closes (Premarket Daily; Yahoo Finance; Benzinga, 4 Dec).",
+  "<b>OpenAI</b> &mdash; the Wall Street Journal reported roughly $50 billion in annualized revenue at the end of November, flat from two months earlier and about 20% below the internal fourth-quarter target, citing people familiar (CNBC; Yahoo Finance, 4 Dec).",
+  "<b>Chips, premarket</b> &mdash; Nvidia &minus;3% to &minus;4.5% depending on the report; Marvell, which reported fiscal third-quarter revenue of $3.155 billion, +52% year on year, about &minus;6% (Yahoo Finance; Rallies.ai; Moomoo, 4 Dec).",
+  "<b>Asia, Friday</b> &mdash; Kospi &minus;5.01% to 5,241.55; Nikkei 225 about &minus;2.7%; Hang Seng &minus;1.17%; Shanghai &minus;1.24%. Earlier-session reports showed smaller declines, and one early snapshot had the Nikkei higher (Economies.com; Investing.com, 4 Dec).",
+  "<b>Europe</b> &mdash; STOXX 600 &minus;0.15% in early trading, after six straight gains (Economies.com, 4 Dec).",
+  "<b>After-hours earnings</b> &mdash; DocuSign about +3&ndash;4% after raising its FY27 sales outlook; Veeva about &minus;7&ndash;8% on fourth-quarter EPS guidance of about $2.29 vs $2.31 consensus; Ulta about +1% on EPS of $5.90 and a raised full-year outlook (Investing.com; Benzinga, 3 Dec)."
  ],
  "deals": [],
  "macro": [
-  "<b>ADP (Nov)</b> &mdash; private payrolls +76,000 vs about 80,000 expected; October revised to 67,000 from 86,000; three-month average 76,000, the highest since July; base pay +3.3% year on year (Investing.com; TheStreet Pro; Political.org, 2 Dec).",
-  "<b>US calendar</b> &mdash; jobless claims 08:30 ET, forecasts 188k&ndash;195k vs 189k prior; ISM Services 10:00 ET, consensus 54.5 (one calendar 54.6) vs 54.5 prior; payrolls Friday, estimates about 86k&ndash;92k with unemployment at 4.1% (Investing.com; XTB; Trading Economics, 3 Dec).",
-  "<b>Treasuries</b> &mdash; 10-year about 5.07&ndash;5.08% Wednesday, a second close above 5% (Investrade; Investing.com, 2 Dec).",
-  "<b>Oil</b> &mdash; Brent settled $95.33, +0.57%, after Tuesday&rsquo;s $94.79 (Investrade, 2 Dec).",
-  "<b>Fed</b> &mdash; meets 8&ndash;9 December; wire reports on the Treasury move describe a 25-basis-point hike as fully priced by money markets (Newstrack, 2 Dec)."
+  "<b>ISM Services (Nov)</b> &mdash; 55.8 vs 54.5 prior and about 54.5 consensus, the strongest since February; new orders 61.9; prices paid 68.5 from 73.0. The employment index is reported as 48.9 by one source and 49.8 by another (Benzinga; TMGM; Factrail; PIQ Markets, 3&ndash;4 Dec).",
+  "<b>Jobless claims</b> &mdash; 181,000 for the week ending 28 November vs about 195,000 expected (GlobalEye; Fattail, 3 Dec).",
+  "<b>Challenger</b> &mdash; 75,321 planned job cuts announced in November, +71% from October (Factrail, 3 Dec).",
+  "<b>Payrolls today</b> &mdash; 08:30 ET; estimates 86,000 (Dow Jones) to 90,000 (FactSet) vs 165,000 in October; unemployment seen at 4.1% (CNBC, 3 Dec; FXStreet, 4 Dec).",
+  "<b>Treasuries</b> &mdash; 10-year near 5.06% Thursday, a third close above 5% (Trading Economics, 3 Dec).",
+  "<b>Oil</b> &mdash; Brent settled $92.94, &minus;2.5%, after Wednesday&rsquo;s $95.33 (Nation Thailand, 3 Dec).",
+  "<b>Fed</b> &mdash; meets 8&ndash;9 December; one Thursday-night report cites CME FedWatch at about 92% for a quarter-point hike (World Today News, 3 Dec)."
  ],
  "flow": [
   "Breadth, dealer gamma, put-call and skew are paid data and are not on this page."
  ],
  "levels": [],
  "regime": {
-  "tag": "Rotation inside a flat index: Dow up seven sessions running, Nasdaq and chips lower on the Nvidia hearings, 10-year yield above 5% for a second close; futures about half a percent lower this morning.",
-  "sizing": "Event-dense day: jobless claims 08:30 ET, then ISM Services and Huang&rsquo;s public Senate hearing both reported for 10:00 ET; payrolls Friday; Fed meeting 8&ndash;9 December."
+  "tag": "AI-led selling overnight after the OpenAI revenue report: Nasdaq-100 futures about 2.5% lower, Kospi &minus;5%, against a Thursday cash session that closed near flat; 10-year yield above 5% for a third close.",
+  "sizing": "Payrolls at 08:30 ET land on top of the overnight move; Fed meeting 8&ndash;9 December."
  },
  "watchlist": [],
- "secondOrder": "Wednesday&rsquo;s flat S&amp;P 500 masked a 1.08-point gap between the Dow (+0.63%) and the Nasdaq Composite (&minus;0.45%), the reverse of Tuesday, when the Nasdaq led by a similar margin (Business Upturn, 1&ndash;2 Dec). Asia&rsquo;s chip-heavy Kospi rose 3.2% on Thursday even after the Philadelphia Semiconductor Index fell 2.59% (AFP via Yahoo Finance; TechFlow, 3 Dec). Unlike Wednesday morning, when futures weakness sat in the Nasdaq-100, this morning&rsquo;s decline is of similar size across Dow, S&amp;P 500 and Nasdaq-100 futures (Rallies.ai; IUX, 3 Dec). Observations, not forecasts.",
+ "secondOrder": "Index leadership has flipped three sessions running: Nasdaq led Tuesday, Dow led Wednesday, Nasdaq led Thursday (Business Upturn, 1&ndash;2 Dec; NBC Palm Springs/AP, 3 Dec). Thursday&rsquo;s futures were about half a percent lower before the open and the S&amp;P 500 still closed up 0.06%. This morning&rsquo;s futures decline is concentrated in the Nasdaq-100 (about &minus;2.5%) with Dow futures about &minus;0.5% (Premarket Daily; Yahoo Finance, 4 Dec). The Kospi&rsquo;s 5.01% fall more than reverses Thursday&rsquo;s 3.2% gain (Economies.com, 4 Dec). Observations, not forecasts.",
  "scorecard": [
   {
-   "verdict": "right",
-   "text": "The prior brief noted Nasdaq-100 futures about &minus;1% and S&amp;P 500 futures about &minus;0.3% with Dow futures about +0.25%. Cash closed Nasdaq &minus;0.45%, S&amp;P &minus;0.04%, Dow +0.63% (Business Upturn; Investrade, 2 Dec) &mdash; same ordering, smaller declines."
-  },
-  {
-   "verdict": "right",
-   "text": "The prior brief observed that the futures weakness was concentrated in tech. Nvidia fell about 3% and the Philadelphia Semiconductor Index 2.59% on Wednesday (KuCoin News; TechFlow, 2&ndash;3 Dec)."
-  },
-  {
-   "verdict": "right",
-   "text": "The prior brief listed ADP at about 80k consensus vs 86k prior; it printed 76,000, with October revised to 67,000 (Investing.com, 2 Dec). The brief made no call on the number."
+   "verdict": "wrong",
+   "text": "The prior brief&rsquo;s regime line carried futures about half a percent lower across all three indices. Cash closed S&amp;P 500 +0.06% and Nasdaq +0.34%; only the Dow fell, &minus;0.20% (NBC Palm Springs/AP; Swingfolio, 3 Dec)."
   },
   {
    "verdict": "wrong",
-   "text": "The prior brief&rsquo;s regime line tied softer futures partly to Buffett&rsquo;s death; Berkshire Class B closed higher on Wednesday and the Dow rose 0.63% (Options Oracle; Capp Notes, 2 Dec)."
+   "text": "The prior brief tagged Huang&rsquo;s Senate hearing high impact. Nvidia closed about 1% lower and the Nasdaq rose (CNBC; Yahoo Finance, 3 Dec)."
   },
   {
    "verdict": "wrong",
-   "text": "The prior brief did not carry Wednesday&rsquo;s after-close results from Salesforce and Snowflake, which moved about &minus;10% and +8% in extended trading (Vault; KuCoin News, 2&ndash;3 Dec), and listed ISM Services with no prior figure; calendars give 54.5 (Trading Economics, 3 Dec)."
+   "text": "The prior brief tagged Marvell&rsquo;s results low impact; the shares are reported about 6% lower premarket Friday, though alongside the OpenAI report (Rallies.ai; Moomoo, 4 Dec)."
+  },
+  {
+   "verdict": "right",
+   "text": "The prior brief listed jobless claims (188k&ndash;195k forecast) and ISM Services (54.5 consensus) without a call; they printed 181,000 and 55.8, both better than forecast (GlobalEye; Benzinga, 3 Dec)."
+  },
+  {
+   "verdict": "right",
+   "text": "The prior brief noted Nvidia premarket reports disagreed on direction and that Huang&rsquo;s prepared remarks denied diversion; he testified to &ldquo;great confidence&rdquo; chips are not being diverted (Yahoo Finance; CNBC, 3 Dec)."
   },
   {
    "verdict": "open",
-   "text": "The prior brief listed Huang&rsquo;s Senate Banking hearing and ISM Services for today and payrolls for Friday; all still ahead."
+   "text": "The prior brief listed payrolls for today at about 90k; due 08:30 ET."
   },
   {
    "verdict": "open",
-   "text": "The prior brief carried a SpaceX/Tesla merger as reported and unconfirmed; no announcement found this morning."
+   "text": "The prior brief noted a December Fed hike is described as fully priced; decision due at the 8&ndash;9 December meeting."
   },
   {
    "verdict": "open",
-   "text": "The prior brief noted S&amp;P&rsquo;s CreditWatch negative on Nvidia; no rating action found this morning."
+   "text": "Carried: SpaceX/Tesla merger, reported as under exploration by board committees since October; no announcement found this morning (Bloomberg Government)."
   },
   {
    "verdict": "open",
-   "text": "The prior brief noted a December Fed hike is widely expected; decision due at the 8&ndash;9 December meeting."
+   "text": "Carried: S&amp;P&rsquo;s CreditWatch negative on Nvidia, placed 25 November with a 90-day review window; no rating action found this morning (The Next Web; investingLive)."
   }
  ],
  "midday": null,
  "sources": [
   {
+   "label": "NBC Palm Springs (AP) — Wall Street closes mixed as Dow falls 100 points, Nasdaq gains",
+   "url": "https://www.nbcpalmsprings.com/business-finance-and-tech/2026/12/03/wall-street-closes-mixed-as-dow-falls-100-points-nasdaq-gains"
+  },
+  {
+   "label": "Swingfolio — US Close Dec 3, 2026: S&P 500 +0.06%, cyber stocks jump",
+   "url": "https://swingfolio.com/daily/us/2026-12-03/afternoon"
+  },
+  {
+   "label": "111things — Nasdaq rises and Dow falls in mixed Dec. 3 market close",
+   "url": "https://111things.com/business-economy/nasdaq-dow-us-stock-market-close-december-3-2026/"
+  },
+  {
+   "label": "24/7 Wall St. — S&P 500 closes at 7,405 as tech lifts index while Dow slips",
+   "url": "https://247wallst.com/cards/money-kept-rotating-into-tech-on-the-last-day-before-the-fed-gspc-market-bell-01m8yvh2x0s7qsezjvhe6r4fqm"
+  },
+  {
+   "label": "The Weekend Spread — The Close: Thursday, December 3, 2026",
+   "url": "https://theweekendspread.substack.com/p/the-close-thursday-december-3-2026"
+  },
+  {
+   "label": "CNBC — Nvidia CEO Jensen Huang Senate testimony recap",
+   "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+  },
+  {
+   "label": "Yahoo Finance — Nvidia CEO testimony live",
+   "url": "https://finance.yahoo.com/technology/live/nvidia-ceo-testimony-live-jensen-huang-appears-before-senate-banking-committee-120000965.html"
+  },
+  {
+   "label": "The Hill — Live updates: Jensen Huang takes fire at tense Senate Banking hearing",
+   "url": "https://thehill.com/homenews/administration/6255842-live-updates-trump-jensen-huang-senate/"
+  },
+  {
+   "label": "Fox News — Jensen Huang defends tenure at Nvidia after NSA issues advisory",
+   "url": "https://www.foxnews.com/live-news/jensen-huang-cryptography-ai-hearing-december-3"
+  },
+  {
+   "label": "Benzinga — Gold gains over 2%; ISM Services PMI rises in November",
+   "url": "https://www.benzinga.com/markets/market-summary/26/12/63844045/gold-gains-over-2-ism-services-pmi-rises-in-november"
+  },
+  {
+   "label": "TMGM — US ISM Services PMI rose to 55.8 in November",
+   "url": "https://www.tmgm.com/en/analysis/market-news/article/us-ism-services-pmi-rose-to-558-in-november-202612031505"
+  },
+  {
+   "label": "GlobalEye — US services and jobless data beat forecasts",
+   "url": "https://globaleye24.com/news/us-services-and-jobless-data-beat-forecasts-4197"
+  },
+  {
+   "label": "Fattail — ISM Services PMI November 2026: 55.8, claims at 181K",
+   "url": "https://fattail.ai/ism-services-pmi-november-2026-jobless-claims-dec-9-hike/"
+  },
+  {
+   "label": "Factrail — US services orders surge, but hiring falls as the Fed weighs rates",
+   "url": "https://factrail.ai/news/november-2026-ism-services-orders-up-hiring-down-december-3-pa1200"
+  },
+  {
+   "label": "PIQ Markets — Morning Blast, 4th December",
+   "url": "https://piqmarkets.com/originals/morning-blast-4th-december-openai-falls-short-the-fed-s-vanishing-forecasts-and"
+  },
+  {
+   "label": "Trading Economics — US 10 Year Treasury Note Yield",
+   "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+  },
+  {
+   "label": "Nation Thailand — Brent falls 2.5% on Dec 3 as US oil output hits a record",
+   "url": "https://www.nationthailand.com/news/world/40074244"
+  },
+  {
+   "label": "CNBC — Neocloud stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+   "url": "https://cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+  },
+  {
+   "label": "Yahoo Finance — Stock market today: Dow, S&P 500, Nasdaq fall as OpenAI report revives AI fears",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
+  },
+  {
+   "label": "Premarket Daily — OpenAI revenue miss pulls Nasdaq futures -2.6%, jobs report due Dec 4",
+   "url": "https://premarketdaily.com/2026/12/04/openai-revenue-miss-drags-nasdaq-futures-down-2-6-while-jobs-data-looms/"
+  },
+  {
+   "label": "Benzinga — Stock Market Today: Dow Jones, S&P 500 futures fall ahead of November's jobs data",
+   "url": "https://www.benzinga.com/markets/equities/26/12/63862818/stock-market-today-dow-jones-sp-500-futures-fall-as-trump-calls-for-lower-interest-rates-ahead-of-novembers-jobs-data-veev-ulta-docu-in-focus"
+  },
+  {
+   "label": "Rallies.ai — Chip stocks fall after report flags OpenAI revenue shortfall",
+   "url": "https://rallies.ai/news/chip-stocks-fall-after-report-flags-openai-revenue-shortfall-0648654b433b474a"
+  },
+  {
+   "label": "Moomoo — Flow Focus: AI's rally unraveled overnight",
+   "url": "https://www.moomoo.com/community/feed/flow-focus-ai-s-rally-unraveled-overnight-the-fed-and-117727030280198"
+  },
+  {
+   "label": "Economies.com — Global stocks fall sharply as OpenAI revenue concerns reignite technology sell-off",
+   "url": "https://www.economies.com/markets/europe-news/global-stocks-fall-sharply-as-openai-revenue-concerns-reignite-technology-sell-off-50986"
+  },
+  {
+   "label": "Investing.com — Asian stocks slide as OpenAI revenue shortfall rekindles AI spending fears",
+   "url": "https://uk.investing.com/news/stock-market-news/asian-stocks-slide-as-openai-revenue-shortfall-rekindles-ai-spending-fears-5017920"
+  },
+  {
+   "label": "Investing.com — After-Hours Movers: S, DOCU, PATH, VEEV, GWRE, IOT, ULTA",
+   "url": "https://www.investing.com/news/stock-market-news/afterhours-movers-s-docu-path-veev-gwre-iot-ulta-432SI-5065558"
+  },
+  {
+   "label": "Benzinga — Ulta Beauty, Veeva Systems and 3 stocks to watch heading into Friday",
+   "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/63862087/ulta-beauty-veeva-systems-and-3-stocks-to-watch-heading-into-friday"
+  },
+  {
+   "label": "CNBC — The November 2026 jobs report will be released Friday. Here's what to expect",
+   "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html"
+  },
+  {
+   "label": "FXStreet — US Nonfarm Payrolls expected to rise in November",
+   "url": "https://www.fxstreet.com/news/us-nonfarm-payrolls-expected-to-rise-in-november-202612040930"
+  },
+  {
+   "label": "World Today News — S&P 500 futures flat ahead of November jobs report; Fed rate hike odds at 92%",
+   "url": "https://www.world-today-news.com/s-fed-rate-hike-odds-at-92/"
+  },
+  {
+   "label": "Bloomberg Government — Musk says SpaceX and Tesla have begun exploring a merger",
+   "url": "https://news.bgov.com/antitrust/musk-says-spacex-tesla-have-formed-committees-to-explore-merger"
+  },
+  {
+   "label": "The Next Web — S&P puts Nvidia's AA credit rating on downgrade watch over governance",
+   "url": "https://thenextweb.com/news/nvidia-credit-rating-sp-creditwatch-governance"
+  },
+  {
+   "label": "investingLive — S&P puts Nvidia's AA rating on watch for a possible cut, as Moody's holds steady",
+   "url": "https://investinglive.com/stocks/s-p-puts-nvidia-s-aa-rating-on-watch-for-a-possible-cut-as-moody-s-holds-steady/"
+  },
+  {
    "label": "Business Upturn — US stocks mixed at close as Dow rises while Nasdaq slips",
    "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-mixed-at-close-as-dow-rises-while-nasdaq-slips/"
-  },
-  {
-   "label": "Investrade — Market Review: December 02, 2026",
-   "url": "https://investrade.com/market-review-december-02-2026/"
-  },
-  {
-   "label": "KuCoin News — US markets mixed on Dec 2: Dow up seven days, NVDA drops 3%, Salesforce plunges 10% after hours",
-   "url": "https://www.kucoin.com/news/flash/us-markets-mixed-on-dec-2-dow-hits-7-day-high-nvda-falls-3-salesforce-plummets-10-after-hours"
-  },
-  {
-   "label": "TechFlow — US stock market trends (Dec 3): Dow's 7th consecutive gain, Nvidia drops 3%, Salesforce falls over 10% after hours",
-   "url": "https://www.techflowpost.com/en-US/article/35892/us-stocks-dec-3-dow-7-streak-nvidia-down-3-salesforce-down-10"
-  },
-  {
-   "label": "Options Oracle — Wall Street's first day without Buffett",
-   "url": "https://optionsoracle.substack.com/p/wall-streets-first-day-without-buffett"
-  },
-  {
-   "label": "Capp Notes — Closing Look, Wednesday, December 2, 2026",
-   "url": "https://cappnotes.substack.com/p/closing-look-wednesday-december-2"
-  },
-  {
-   "label": "Vault — Salesforce sinks on its outlook; Nvidia slips",
-   "url": "https://vaultwealth.com/resources/daily-pour/03-december/"
-  },
-  {
-   "label": "Yahoo News — Top Nvidia lawyer's account diverged from Huang's, lawmakers say",
-   "url": "https://www.yahoo.com/news/politics/articles/top-nvidia-lawyer-account-diverged-023730380.html"
-  },
-  {
-   "label": "CNBC — Nvidia not under investigation, Blanche says as Tim Teter testifies",
-   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html"
-  },
-  {
-   "label": "Investing.com — US private payrolls rise to 76,000 in November - ADP",
-   "url": "https://www.investing.com/news/economic-indicators/us-private-payrolls-rise-to-76000-in-november--adp-5061672"
-  },
-  {
-   "label": "TheStreet Pro — ADP hiring comes in at 76,000, lifting the trend to its best since July",
-   "url": "https://pro.thestreet.com/market-commentary/adp-hiring-comes-in-at-76000-lifting-the-trend-to-its-best-since-july"
-  },
-  {
-   "label": "Political.org — US private payrolls rise 76,000 in November as ADP cuts October gain to 67,000",
-   "url": "https://political.org/2026/12/02/us-private-payrolls-rise-76000-in-november-just-under-forecasts-as-adp-cuts-october-gain-to-67000/"
-  },
-  {
-   "label": "Investing.com — United States 10-Year Bond Yield historical data",
-   "url": "https://www.investing.com/rates-bonds/u.s.-10-year-bond-yield-historical-data"
-  },
-  {
-   "label": "TalkMarkets — Yields above 5% and $96 oil split the market in two",
-   "url": "https://talkmarkets.com/article/yields-above-5-and-96-oil-split-the-market-in-two-092948"
-  },
-  {
-   "label": "Newstrack — US Treasury yields rise as 10-year tops 5% on higher oil prices, strong manufacturing data",
-   "url": "https://english.newstrack.com/world-news/us-treasury-yields-rise-as-10-year-bond-tops-5-on-higher-oil-prices-strong-manufacturing-data-652223"
-  },
-  {
-   "label": "Rallies.ai — Wall St futures fall as investors await Huang's Senate hearing",
-   "url": "https://rallies.ai/news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-31c7f55770d89855"
-  },
-  {
-   "label": "IUX — Wall Street futures fall ahead of Nvidia hearing",
-   "url": "https://www.iux24.com/news/wall-street-futures-fall-as-investors-await-nvidia-ceo-hearing-and-fed-rate-path-20261203/"
-  },
-  {
-   "label": "FX Leaders — Dow futures slip as Wall Street braces for Huang's public Senate testimony",
-   "url": "https://www.fxleaders.com/news/2026/12/03/dow-futures-slip-as-wall-street-braces-for-nvidia-ceo-jensen-huangs-public-senate-testimony/"
-  },
-  {
-   "label": "Stocktwits — Dow, S&P 500 futures slip, Nasdaq futures gain amid focus on Huang's testimony",
-   "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-futures-slip-nasdaq-futures-gain-amid-focus-on-huang-s-congress-testimony-and-fed-policy-decision-bb-crm-snow-mdb-garner-attention/cN55BDNR9qe"
-  },
-  {
-   "label": "Premarket Daily — Nvidia Senate hearing rattles futures, Dec 3",
-   "url": "https://premarketdaily.com/2026/12/03/will-jensen-huangs-senate-testimony-tighten-the-screws-on-chip-exports/"
-  },
-  {
-   "label": "TipRanks — Stock Market Today, Dec. 3: Wall Street cautious ahead of Huang's public testimony",
-   "url": "https://www.tipranks.com/news/stock-market-today-dec-3-wall-street-cautious-ahead-of-jensen-huangs-public-testimony"
-  },
-  {
-   "label": "BigGo Finance — Futures as Nvidia's Huang faces Congress; Marvell earnings on deck",
-   "url": "https://finance.biggo.com/news/d60c139c-9040-4fa9-b668-8ccaf01bf75a"
-  },
-  {
-   "label": "Yahoo Finance (AFP) — Asian tech firms lead markets higher as traders brush off Wall St swoon",
-   "url": "https://sg.finance.yahoo.com/news/asian-tech-firms-lead-markets-024110266.html"
-  },
-  {
-   "label": "Saxo — Market Quick Take, 3 December 2026",
-   "url": "https://home.saxo/content/articles/macro/market-quick-take---jensen-huang-senate-hearing-bessent-katayama-meeting-in-focus---3-december-2026-03122026"
-  },
-  {
-   "label": "CNBC — Stock market today: live updates",
-   "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html"
-  },
-  {
-   "label": "Investing.com — Jobless claims, services PMI and ISM data highlight Thursday's economic agenda",
-   "url": "https://au.investing.com/news/stock-market-news/jobless-claims-services-pmi-and-ism-data-highlight-thursdays-economic-agenda-93CH-4808378"
-  },
-  {
-   "label": "XTB — Economic calendar: services data from Europe and the US in the spotlight",
-   "url": "https://www.xtb.com/int/market-analysis/news-and-research/economic-calendar-services-data-from-europe-and-the-u-s-in-the-spotlight"
-  },
-  {
-   "label": "Trading Economics — United States ISM Services PMI",
-   "url": "https://tradingeconomics.com/united-states/non-manufacturing-pmi"
-  },
-  {
-   "label": "investingLive — What are the main events for today?",
-   "url": "https://investinglive.com/news/what-are-the-main-events-for-today-99/"
-  },
-  {
-   "label": "ATFX — Wall Street mourns Warren Buffett; markets await US ADP data",
-   "url": "https://www.atfxcapital.com/en/analysis/market-news/20261202-daily-market-highlight"
   }
  ]
 }
