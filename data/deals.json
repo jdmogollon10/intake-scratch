@@ -1,5 +1,75 @@
 [
  {
+  "src": "PE Wire",
+  "type": "M&A",
+  "industry": "Energy",
+  "region": "—",
+  "value": "$9.8B",
+  "title": "Apollo and CPPIB to acquire Capital Power in $9.8bn deal",
+  "link": "https://privateequitywire.com/news/apollo-and-cppib-to-acquire-capital-power-in-9-8bn-deal",
+  "date": "2026-12-04T10:46:00Z"
+ },
+ {
+  "src": "PE Wire",
+  "type": "Financing",
+  "industry": "—",
+  "region": "—",
+  "value": "$880M",
+  "title": "T Rowe Price raises $880m for debut private equity fund",
+  "link": "https://privateequitywire.com/news/t-rowe-price-raises-880m-for-debut-private-equity-fund",
+  "date": "2026-12-04T10:32:00Z"
+ },
+ {
+  "src": "WSJ",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Blockbuster IPOs Threaten to Flood the Market With Stock",
+  "link": "https://www.wsj.com/finance/stocks/blockbuster-ipos-threaten-to-flood-the-market-with-stock-62d78330?mod=rss_markets_main",
+  "date": "2026-12-04T10:30:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "Financials",
+  "region": "Asia-Pacific",
+  "value": "Undisclosed",
+  "title": "Avatar Capital Partners Acquires 1,300-Unit Japan Multifamily Portfolio Backed by Mizuho Bank and Tokyu Land Capital Management Partnership",
+  "link": "https://www.prnewswire.com/news-releases/avatar-capital-partners-acquires-1-300-unit-japan-multifamily-portfolio-backed-by-mizuho-bank-and-tokyu-land-capital-management-partnership-302957045.html",
+  "date": "2026-12-04T02:00:00Z"
+ },
+ {
+  "src": "WSJ",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Ulta Beauty Inks Partnership Deal with NFL",
+  "link": "https://www.wsj.com/business/earnings/ulta-beauty-lifts-full-year-outlook-on-strong-demand-1e83ed79?mod=pls_whats_news_us_business_f",
+  "date": "2026-12-03T22:43:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "Telecom & Media",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "OpenLink Partners Acquires Ohio Transparent Telecom and Digital Access Ohio",
+  "link": "https://www.prnewswire.com/news-releases/openlink-partners-acquires-ohio-transparent-telecom-and-digital-access-ohio-302957376.html",
+  "date": "2026-12-03T21:53:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "EQUINOX EXPANDS ITS LUXURY LIFESTYLE PORTFOLIO WITH THE ACQUISITION OF HEIMAT LOS ANGELES, NOW EQUINOX LA BREA",
+  "link": "https://www.prnewswire.com/news-releases/equinox-expands-its-luxury-lifestyle-portfolio-with-the-acquisition-of-heimat-los-angeles-now-equinox-la-brea-302957033.html",
+  "date": "2026-12-03T17:30:00Z"
+ },
+ {
   "src": "WSJ",
   "type": "M&A",
   "industry": "—",
@@ -7,7 +77,17 @@
   "value": "$2.8B",
   "title": "Hershey Strikes $2.8 Billion Deal for Protein-Bar Maker Built",
   "link": "https://www.wsj.com/business/retail/hershey-strikes-2-8-billion-deal-for-protein-bar-maker-built-154f5705?mod=pls_whats_news_us_business_f",
-  "date": "2026-12-03T12:55:00Z"
+  "date": "2026-12-03T17:14:00Z"
+ },
+ {
+  "src": "WSJ",
+  "type": "M&A",
+  "industry": "Energy",
+  "region": "—",
+  "value": "$9.8B",
+  "title": "Capital Power Agrees to $9.8 Billion Takeover by Apollo, CPP Investments",
+  "link": "https://www.wsj.com/business/deals/capital-power-agrees-to-9-8-billion-takeover-by-apollo-cpp-investments-f8e59a02?mod=pls_whats_news_us_business_f",
+  "date": "2026-12-03T17:00:00Z"
  },
  {
   "src": "PR Newswire",
@@ -15,109 +95,39 @@
   "industry": "—",
   "region": "—",
   "value": "Undisclosed",
-  "title": "Pye-Barker Fire & Safety Acquires Atlantic Security Systems, Inc., Strengthening Security Services in the Mid-Atlantic Region",
-  "link": "https://www.prnewswire.com/news-releases/pye-barker-fire--safety-acquires-atlantic-security-systems-inc-strengthening-security-services-in-the-mid-atlantic-region-302956544.html",
-  "date": "2026-12-03T12:12:00Z"
+  "title": "Greenix Pest Control Expands Massachusetts Presence Through Acquisition of Seaport Pest Solutions",
+  "link": "https://www.prnewswire.com/news-releases/greenix-pest-control-expands-massachusetts-presence-through-acquisition-of-seaport-pest-solutions-302955350.html",
+  "date": "2026-12-03T16:23:00Z"
  },
  {
-  "src": "PR Newswire",
-  "type": "M&A",
+  "src": "LAVCA",
+  "type": "Strategic Investment",
   "industry": "—",
   "region": "—",
   "value": "Undisclosed",
-  "title": "The Hershey Company Announces Intent to Acquire BUILT Brands",
-  "link": "https://www.prnewswire.com/news-releases/the-hershey-company-announces-intent-to-acquire-built-brands-302956048.html",
-  "date": "2026-12-03T12:00:00Z"
+  "title": "XP Sells 40% Stake in Superbac",
+  "link": "https://www.lavca.org/xp-sells-40-stake-in-superbac/",
+  "date": "2026-12-03T16:16:54Z"
  },
  {
-  "src": "PE Wire",
+  "src": "LAVCA",
+  "type": "Strategic Investment",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Colca Capital Acquires 100% Stake in Memory Corp.",
+  "link": "https://www.lavca.org/colca-capital-acquires-100-stake-in-memory-corp/",
+  "date": "2026-12-03T16:16:08Z"
+ },
+ {
+  "src": "LAVCA",
   "type": "Financing",
   "industry": "—",
   "region": "—",
-  "value": "$370M",
-  "title": "PSG leads $370m funding round in Aikido at $4bn valuation",
-  "link": "https://privateequitywire.com/news/psg-leads-370m-funding-round-in-aikido-at-4bn-valuation",
-  "date": "2026-12-03T10:34:00Z"
- },
- {
-  "src": "PE Wire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "US",
   "value": "Undisclosed",
-  "title": "Patria completes acquisition of UnitedHealth’s South American assets",
-  "link": "https://privateequitywire.com/news/patria-completes-acquisition-of-unitedhealths-south-american-assets",
-  "date": "2026-12-03T10:31:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "Consumer",
-  "region": "Europe",
-  "value": "Undisclosed",
-  "title": "Volvo Trucks acquires French retail partner",
-  "link": "https://www.prnewswire.com/news-releases/volvo-trucks-acquires-french-retail-partner-302956494.html",
-  "date": "2026-12-03T07:29:00Z"
- },
- {
-  "src": "WSJ",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "$4B",
-  "title": "Safran Agrees to $4 Billion Deal to Buy Night-Vision Goggle Maker Theon",
-  "link": "https://www.wsj.com/business/deals/safran-agrees-to-4-billion-deal-to-buy-night-vision-goggle-maker-theon-40798522?mod=pls_whats_news_us_business_f",
-  "date": "2026-12-03T07:28:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "Financials",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Thunes to Acquire Januar in Landmark Move to Redefine Global Payments Interoperability Across Digital Asset and Fiat Infrastructure",
-  "link": "https://www.prnewswire.com/news-releases/thunes-to-acquire-januar-in-landmark-move-to-redefine-global-payments-interoperability-across-digital-asset-and-fiat-infrastructure-302955672.html",
-  "date": "2026-12-03T07:00:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "New America Acquisition I Corp. Files Definitive Proxy Statement for 2026 Annual Meeting of Shareholders",
-  "link": "https://www.prnewswire.com/news-releases/new-america-acquisition-i-corp-files-definitive-proxy-statement-for-2026-annual-meeting-of-shareholders-302955880.html",
-  "date": "2026-12-02T21:15:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "Healthcare",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Iwi Life and Medella Springs Merge to Form Richwood Life Sciences: Bringing Clinically Studied Natural Products to Doctors, Pharmacists, and Consumers",
-  "link": "https://www.prnewswire.com/news-releases/iwi-life-and-medella-springs-merge-to-form-richwood-life-sciences-bringing-clinically-studied-natural-products-to-doctors-pharmacists-and-consumers-302955814.html",
-  "date": "2026-12-02T18:44:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Arixa Capital Acquires Boomerang Finance",
-  "link": "https://www.prnewswire.com/news-releases/arixa-capital-acquires-boomerang-finance-302955782.html",
-  "date": "2026-12-02T18:08:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "Industrials",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Cognizant fait l'acquisition d'illumifin et étend sa stratégie de développement de l'IA aux opérations automatisées pour les soins de longue durée et l'administration des assurances",
-  "link": "https://www.prnewswire.com/news-releases/cognizant-fait-lacquisition-dillumifin-et-etend-sa-strategie-de-developpement-de-lia-aux-operations-automatisees-pour-les-soins-de-longue-duree-et-ladministration-des-assurances-302955746.html",
-  "date": "2026-12-02T17:20:00Z"
+  "title": "Cometa Leads USD14m Series A for Palomma",
+  "link": "https://www.lavca.org/cometa-leads-usd14m-series-a-for-palomma/",
+  "date": "2026-12-03T16:14:21Z"
  },
  {
   "src": "PR Newswire",
@@ -125,19 +135,19 @@
   "industry": "Technology",
   "region": "—",
   "value": "Undisclosed",
-  "title": "Blue Ridge Construction Capital Establishes Outdoor Living Platform with Acquisition of FA Outdoor Spaces",
-  "link": "https://www.prnewswire.com/news-releases/blue-ridge-construction-capital-establishes-outdoor-living-platform-with-acquisition-of-fa-outdoor-spaces-302955736.html",
-  "date": "2026-12-02T17:08:00Z"
+  "title": "Fullcast Acquires Zilliant and Unveils AI-Native Revenue Platform Strategy",
+  "link": "https://www.prnewswire.com/news-releases/fullcast-acquires-zilliant-and-unveils-ai-native-revenue-platform-strategy-302956044.html",
+  "date": "2026-12-03T16:00:00Z"
  },
  {
   "src": "PR Newswire",
   "type": "M&A",
-  "industry": "Technology",
-  "region": "Europe",
-  "value": "$11.3B",
-  "title": "Merck KGaA, Darmstadt, Germany, Completes US$ 11.3 Billion Acquisition of Bio-Techne",
-  "link": "https://www.prnewswire.com/news-releases/merck-kgaa-darmstadt-germany-completes-us-11-3-billion-acquisition-of-bio-techne-302955673.html",
-  "date": "2026-12-02T16:10:00Z"
+  "industry": "Energy",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Aprio Acquires Firley, Moran, Freer & Eassa, Expanding Industry Capabilities and Entering Energy Market",
+  "link": "https://www.prnewswire.com/news-releases/aprio-acquires-firley-moran-freer--eassa-expanding-industry-capabilities-and-entering-energy-market-302957074.html",
+  "date": "2026-12-03T16:00:00Z"
  },
  {
   "src": "PR Newswire",
@@ -145,38 +155,28 @@
   "industry": "—",
   "region": "—",
   "value": "Undisclosed",
-  "title": "Aria Care Partners Acquires Dental Service Line of SenovaCare",
-  "link": "https://www.prnewswire.com/news-releases/aria-care-partners-acquires-dental-service-line-of-senovacare-302955600.html",
-  "date": "2026-12-02T15:43:00Z"
+  "title": "Cara Collective Acquires Clear Space Junk Removal",
+  "link": "https://www.prnewswire.com/news-releases/cara-collective-acquires-clear-space-junk-removal-302956012.html",
+  "date": "2026-12-03T15:30:00Z"
  },
  {
-  "src": "WSJ",
+  "src": "PR Newswire",
   "type": "M&A",
   "industry": "—",
   "region": "—",
-  "value": "$4B",
-  "title": "Safran in Talks to Buy Night-Vision System Maker Theon at $4 Billion Valuation",
-  "link": "https://www.wsj.com/business/deals/safran-in-talks-to-buy-night-vision-system-maker-theon-c5ff8fb2?mod=pls_whats_news_us_business_f",
-  "date": "2026-12-02T15:27:00Z"
+  "value": "Undisclosed",
+  "title": "Landmark Structures to Combine With Global Storage Solutions Provider CST Industries via Acquisition",
+  "link": "https://www.prnewswire.com/news-releases/landmark-structures-to-combine-with-global-storage-solutions-provider-cst-industries-via-acquisition-302956859.html",
+  "date": "2026-12-03T15:00:00Z"
  },
  {
   "src": "PR Newswire",
   "type": "M&A",
-  "industry": "Technology",
+  "industry": "—",
   "region": "—",
   "value": "Undisclosed",
-  "title": "Letter AI Acquires The Enablement Squad, Investing in the Future of Enablement",
-  "link": "https://www.prnewswire.com/news-releases/letter-ai-acquires-the-enablement-squad-investing-in-the-future-of-enablement-302954776.html",
-  "date": "2026-12-02T15:00:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "Technology",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "GEP ACQUIRES PURECODE AI ENGINEERING TEAM TO STRENGTHEN R&D FOR ITS AI-NATIVE PROCUREMENT AND SUPPLY CHAIN PLATFORM, QUANTUM INTELLIGENCE",
-  "link": "https://www.prnewswire.com/news-releases/gep-acquires-purecode-ai-engineering-team-to-strengthen-rd-for-its-ai-native-procurement-and-supply-chain-platform-quantum-intelligence-302955571.html",
-  "date": "2026-12-02T14:38:00Z"
+  "title": "Affiliates of CriticalPoint Acquire Kitchen Art and The Kitchen Showcase",
+  "link": "https://www.prnewswire.com/news-releases/affiliates-of-criticalpoint-acquire-kitchen-art-and-the-kitchen-showcase-302955861.html",
+  "date": "2026-12-03T14:01:00Z"
  }
 ]
