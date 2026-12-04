@@ -1,5 +1,115 @@
 [
  {
+  "src": "WSJ",
+  "type": "IPO",
+  "industry": "Financials",
+  "region": "—",
+  "value": "$4B",
+  "title": "Brokerage Promising Access to Hot IPO Shares Was a $4 Billion Fraud, SEC Says",
+  "link": "https://www.wsj.com/finance/stocks/brokerage-promising-access-to-hot-ipo-shares-was-a-4-billion-fraud-sec-says-4fc1ab04?mod=rss_markets_main",
+  "date": "2026-12-04T18:58:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Poetic Acquires Aneta, Builder of a State-of-the-Art Harness for Multiday Deep Research",
+  "link": "https://www.prnewswire.com/news-releases/poetic-acquires-aneta-builder-of-a-state-of-the-art-harness-for-multiday-deep-research-302958206.html",
+  "date": "2026-12-04T18:38:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Tetragon Financial Group Limited Announcement of Final Results of Tender Offer to Purchase Tetragon Non-Voting Shares",
+  "link": "https://www.prnewswire.com/news-releases/tetragon-financial-group-limited-announcement-of-final-results-of-tender-offer-to-purchase-tetragon-non-voting-shares-302958163.html",
+  "date": "2026-12-04T17:43:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "MatHolding Signs Agreement with Orbia to Acquire Netafim, the Global Precision Irrigation Leader",
+  "link": "https://www.prnewswire.com/news-releases/matholding-signs-agreement-with-orbia-to-acquire-netafim-the-global-precision-irrigation-leader-302958155.html",
+  "date": "2026-12-04T17:35:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Hilco Global Acquires Approximately 300 Forklifts and Fleet Vehicles, Bringing Multi-State Inventory to Market for Immediate Sale",
+  "link": "https://www.prnewswire.com/news-releases/hilco-global-acquires-approximately-300-forklifts-and-fleet-vehicles-bringing-multi-state-inventory-to-market-for-immediate-sale-302957620.html",
+  "date": "2026-12-04T15:15:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "Technology",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Yellow.ai and Bluerock Acquisition Corp. Advance Proposed Business Combination with Public Filing of Registration Statement on Form S-4",
+  "link": "https://www.prnewswire.com/news-releases/yellowai-and-bluerock-acquisition-corp-advance-proposed-business-combination-with-public-filing-of-registration-statement-on-form-s-4-302958001.html",
+  "date": "2026-12-04T13:40:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "—",
+  "region": "US",
+  "value": "Undisclosed",
+  "title": "Joint Venture Acquires 340,715-Square-Foot, Two-Building Office Campus in Cerritos, California",
+  "link": "https://www.prnewswire.com/news-releases/joint-venture-acquires-340-715-square-foot-two-building-office-campus-in-cerritos-california-302957996.html",
+  "date": "2026-12-04T13:31:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "Technology",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Fabric Acquires PlushCare to Accelerate Its Physician-Led, AI-Native Care Model",
+  "link": "https://www.prnewswire.com/news-releases/fabric-acquires-plushcare-to-accelerate-its-physician-led-ai-native-care-model-302957678.html",
+  "date": "2026-12-04T13:00:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Talentech acquires Jobylon to strengthen its enterprise offering and accelerate growth in the Nordics and Benelux",
+  "link": "https://www.prnewswire.com/news-releases/talentech-acquires-jobylon-to-strengthen-its-enterprise-offering-and-accelerate-growth-in-the-nordics-and-benelux-302957966.html",
+  "date": "2026-12-04T12:47:00Z"
+ },
+ {
+  "src": "IPOScoop",
+  "type": "IPO",
+  "industry": "—",
+  "region": "—",
+  "value": "$80M",
+  "title": "The IPO Buzz: Football Manager SPAC Raises $80 Million",
+  "link": "https://www.iposcoop.com/the-ipo-buzz-football-manager-spac-raises-80-million/",
+  "date": "2026-12-04T12:27:36Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "EigenQ and Silicon Valley Acquisition Corp. Announce Effectiveness of Form S-4 Registration Statement",
+  "link": "https://www.prnewswire.com/news-releases/eigenq-and-silicon-valley-acquisition-corp-announce-effectiveness-of-form-s-4-registration-statement-302957441.html",
+  "date": "2026-12-04T12:00:00Z"
+ },
+ {
   "src": "PE Wire",
   "type": "M&A",
   "industry": "Energy",
@@ -68,115 +178,5 @@
   "title": "EQUINOX EXPANDS ITS LUXURY LIFESTYLE PORTFOLIO WITH THE ACQUISITION OF HEIMAT LOS ANGELES, NOW EQUINOX LA BREA",
   "link": "https://www.prnewswire.com/news-releases/equinox-expands-its-luxury-lifestyle-portfolio-with-the-acquisition-of-heimat-los-angeles-now-equinox-la-brea-302957033.html",
   "date": "2026-12-03T17:30:00Z"
- },
- {
-  "src": "WSJ",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "$2.8B",
-  "title": "Hershey Strikes $2.8 Billion Deal for Protein-Bar Maker Built",
-  "link": "https://www.wsj.com/business/retail/hershey-strikes-2-8-billion-deal-for-protein-bar-maker-built-154f5705?mod=pls_whats_news_us_business_f",
-  "date": "2026-12-03T17:14:00Z"
- },
- {
-  "src": "WSJ",
-  "type": "M&A",
-  "industry": "Energy",
-  "region": "—",
-  "value": "$9.8B",
-  "title": "Capital Power Agrees to $9.8 Billion Takeover by Apollo, CPP Investments",
-  "link": "https://www.wsj.com/business/deals/capital-power-agrees-to-9-8-billion-takeover-by-apollo-cpp-investments-f8e59a02?mod=pls_whats_news_us_business_f",
-  "date": "2026-12-03T17:00:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Greenix Pest Control Expands Massachusetts Presence Through Acquisition of Seaport Pest Solutions",
-  "link": "https://www.prnewswire.com/news-releases/greenix-pest-control-expands-massachusetts-presence-through-acquisition-of-seaport-pest-solutions-302955350.html",
-  "date": "2026-12-03T16:23:00Z"
- },
- {
-  "src": "LAVCA",
-  "type": "Strategic Investment",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "XP Sells 40% Stake in Superbac",
-  "link": "https://www.lavca.org/xp-sells-40-stake-in-superbac/",
-  "date": "2026-12-03T16:16:54Z"
- },
- {
-  "src": "LAVCA",
-  "type": "Strategic Investment",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Colca Capital Acquires 100% Stake in Memory Corp.",
-  "link": "https://www.lavca.org/colca-capital-acquires-100-stake-in-memory-corp/",
-  "date": "2026-12-03T16:16:08Z"
- },
- {
-  "src": "LAVCA",
-  "type": "Financing",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Cometa Leads USD14m Series A for Palomma",
-  "link": "https://www.lavca.org/cometa-leads-usd14m-series-a-for-palomma/",
-  "date": "2026-12-03T16:14:21Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "Technology",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Fullcast Acquires Zilliant and Unveils AI-Native Revenue Platform Strategy",
-  "link": "https://www.prnewswire.com/news-releases/fullcast-acquires-zilliant-and-unveils-ai-native-revenue-platform-strategy-302956044.html",
-  "date": "2026-12-03T16:00:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "Energy",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Aprio Acquires Firley, Moran, Freer & Eassa, Expanding Industry Capabilities and Entering Energy Market",
-  "link": "https://www.prnewswire.com/news-releases/aprio-acquires-firley-moran-freer--eassa-expanding-industry-capabilities-and-entering-energy-market-302957074.html",
-  "date": "2026-12-03T16:00:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Cara Collective Acquires Clear Space Junk Removal",
-  "link": "https://www.prnewswire.com/news-releases/cara-collective-acquires-clear-space-junk-removal-302956012.html",
-  "date": "2026-12-03T15:30:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Landmark Structures to Combine With Global Storage Solutions Provider CST Industries via Acquisition",
-  "link": "https://www.prnewswire.com/news-releases/landmark-structures-to-combine-with-global-storage-solutions-provider-cst-industries-via-acquisition-302956859.html",
-  "date": "2026-12-03T15:00:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Affiliates of CriticalPoint Acquire Kitchen Art and The Kitchen Showcase",
-  "link": "https://www.prnewswire.com/news-releases/affiliates-of-criticalpoint-acquire-kitchen-art-and-the-kitchen-showcase-302955861.html",
-  "date": "2026-12-03T14:01:00Z"
  }
 ]
