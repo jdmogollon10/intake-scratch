@@ -1,13 +1,23 @@
 [
  {
-  "src": "WSJ",
-  "type": "IPO",
+  "src": "PR Newswire",
+  "type": "M&A",
   "industry": "Financials",
   "region": "—",
-  "value": "$4B",
-  "title": "Brokerage Promising Access to Hot IPO Shares Was a $4 Billion Fraud, SEC Says",
-  "link": "https://www.wsj.com/finance/stocks/brokerage-promising-access-to-hot-ipo-shares-was-a-4-billion-fraud-sec-says-4fc1ab04?mod=rss_markets_main",
-  "date": "2026-12-04T18:58:00Z"
+  "value": "Undisclosed",
+  "title": "Bank First Corporation Announces Completion of Acquisition of PSB Holdings, Inc.",
+  "link": "https://www.prnewswire.com/news-releases/bank-first-corporation-announces-completion-of-acquisition-of-psb-holdings-inc-302958283.html",
+  "date": "2026-12-04T21:10:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Curaleaf Announces Extension of Its Offer to Purchase the Shares of Aurora Cannabis",
+  "link": "https://www.prnewswire.com/news-releases/curaleaf-announces-extension-of-its-offer-to-purchase-the-shares-of-aurora-cannabis-302958253.html",
+  "date": "2026-12-04T21:01:00Z"
  },
  {
   "src": "PR Newswire",
@@ -168,15 +178,5 @@
   "title": "OpenLink Partners Acquires Ohio Transparent Telecom and Digital Access Ohio",
   "link": "https://www.prnewswire.com/news-releases/openlink-partners-acquires-ohio-transparent-telecom-and-digital-access-ohio-302957376.html",
   "date": "2026-12-03T21:53:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "EQUINOX EXPANDS ITS LUXURY LIFESTYLE PORTFOLIO WITH THE ACQUISITION OF HEIMAT LOS ANGELES, NOW EQUINOX LA BREA",
-  "link": "https://www.prnewswire.com/news-releases/equinox-expands-its-luxury-lifestyle-portfolio-with-the-acquisition-of-heimat-los-angeles-now-equinox-la-brea-302957033.html",
-  "date": "2026-12-03T17:30:00Z"
  }
 ]
