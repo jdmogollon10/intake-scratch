@@ -1,13 +1,63 @@
 [
  {
-  "src": "PR Newswire",
+  "src": "WSJ",
   "type": "M&A",
-  "industry": "Financials",
+  "industry": "—",
   "region": "—",
   "value": "Undisclosed",
-  "title": "Bank First Corporation Announces Completion of Acquisition of PSB Holdings, Inc.",
-  "link": "https://www.prnewswire.com/news-releases/bank-first-corporation-announces-completion-of-acquisition-of-psb-holdings-inc-302958283.html",
-  "date": "2026-12-04T21:10:00Z"
+  "title": "SpaceX, Tesla Call Off Talks to Execute Largest Merger in History",
+  "link": "https://www.wsj.com/business/spacex-tesla-stop-merger-talks-d258a995?mod=pls_whats_news_us_business_f",
+  "date": "2026-12-07T22:53:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "Strategic Investment",
+  "industry": "Energy",
+  "region": "Europe",
+  "value": "Undisclosed",
+  "title": "AIMCo and Ardian partner to invest in EWE, one of Germany's leading integrated energy utilities",
+  "link": "https://www.prnewswire.com/news-releases/aimco-and-ardian-partner-to-invest-in-ewe-one-of-germany-s-leading-integrated-energy-utilities-820767613.html",
+  "date": "2026-12-07T22:30:00Z"
+ },
+ {
+  "src": "WSJ",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "The Tesla-SpaceX Merger Is Put on Ice",
+  "link": "https://www.wsj.com/business/the-tesla-spacex-merger-is-put-on-ice-4cf4e5bc?mod=pls_whats_news_us_business_f",
+  "date": "2026-12-07T22:30:00Z"
+ },
+ {
+  "src": "MarketWatch",
+  "type": "M&A",
+  "industry": "Technology",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
+  "link": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
+  "date": "2026-12-07T21:30:00Z"
+ },
+ {
+  "src": "WSJ",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "SpaceX-Tesla Merger Fails to Launch",
+  "link": "https://www.wsj.com/finance/stocks/spacex-tesla-merger-fails-to-launch-d6bea000?mod=pls_whats_news_us_business_f",
+  "date": "2026-12-07T21:28:00Z"
+ },
+ {
+  "src": "MarketWatch",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
+  "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
+  "date": "2026-12-07T21:20:00Z"
  },
  {
   "src": "PR Newswire",
@@ -15,9 +65,9 @@
   "industry": "—",
   "region": "—",
   "value": "Undisclosed",
-  "title": "Curaleaf Announces Extension of Its Offer to Purchase the Shares of Aurora Cannabis",
-  "link": "https://www.prnewswire.com/news-releases/curaleaf-announces-extension-of-its-offer-to-purchase-the-shares-of-aurora-cannabis-302958253.html",
-  "date": "2026-12-04T21:01:00Z"
+  "title": "Equifax Completes Acquisition of Círculo de Crédito",
+  "link": "https://www.prnewswire.com/news-releases/equifax-completes-acquisition-of-circulo-de-credito-302959544.html",
+  "date": "2026-12-07T21:15:00Z"
  },
  {
   "src": "PR Newswire",
@@ -25,9 +75,19 @@
   "industry": "—",
   "region": "—",
   "value": "Undisclosed",
-  "title": "Poetic Acquires Aneta, Builder of a State-of-the-Art Harness for Multiday Deep Research",
-  "link": "https://www.prnewswire.com/news-releases/poetic-acquires-aneta-builder-of-a-state-of-the-art-harness-for-multiday-deep-research-302958206.html",
-  "date": "2026-12-04T18:38:00Z"
+  "title": "Construction Partners, Inc. Completes North Carolina Acquisition",
+  "link": "https://www.prnewswire.com/news-releases/construction-partners-inc-completes-north-carolina-acquisition-302959515.html",
+  "date": "2026-12-07T21:15:00Z"
+ },
+ {
+  "src": "WSJ",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Stocks Decline, Tesla Shares Slide After SpaceX Merger Talks End",
+  "link": "https://www.wsj.com/finance/commodities-futures/u-s-stock-indexes-steady-as-23-hour-trade-arrives-9852b1ca?mod=rss_markets_main",
+  "date": "2026-12-07T19:35:00Z"
  },
  {
   "src": "PR Newswire",
@@ -35,29 +95,19 @@
   "industry": "—",
   "region": "—",
   "value": "Undisclosed",
-  "title": "Tetragon Financial Group Limited Announcement of Final Results of Tender Offer to Purchase Tetragon Non-Voting Shares",
-  "link": "https://www.prnewswire.com/news-releases/tetragon-financial-group-limited-announcement-of-final-results-of-tender-offer-to-purchase-tetragon-non-voting-shares-302958163.html",
-  "date": "2026-12-04T17:43:00Z"
+  "title": "North Carolina Fulfillment Company Stampede Changes Hands as Founders Exit and an Acquisition Entrepreneur Steps In",
+  "link": "https://www.prnewswire.com/news-releases/north-carolina-fulfillment-company-stampede-changes-hands-as-founders-exit-and-an-acquisition-entrepreneur-steps-in-302959523.html",
+  "date": "2026-12-07T19:12:00Z"
  },
  {
   "src": "PR Newswire",
   "type": "M&A",
-  "industry": "—",
+  "industry": "Industrials",
   "region": "—",
   "value": "Undisclosed",
-  "title": "MatHolding Signs Agreement with Orbia to Acquire Netafim, the Global Precision Irrigation Leader",
-  "link": "https://www.prnewswire.com/news-releases/matholding-signs-agreement-with-orbia-to-acquire-netafim-the-global-precision-irrigation-leader-302958155.html",
-  "date": "2026-12-04T17:35:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Hilco Global Acquires Approximately 300 Forklifts and Fleet Vehicles, Bringing Multi-State Inventory to Market for Immediate Sale",
-  "link": "https://www.prnewswire.com/news-releases/hilco-global-acquires-approximately-300-forklifts-and-fleet-vehicles-bringing-multi-state-inventory-to-market-for-immediate-sale-302957620.html",
-  "date": "2026-12-04T15:15:00Z"
+  "title": "GrayMatter Acquires Guardian Manufacturing, Expanding Industrial Automation and Aerospace Expertise",
+  "link": "https://www.prnewswire.com/news-releases/graymatter-acquires-guardian-manufacturing-expanding-industrial-automation-and-aerospace-expertise-302959418.html",
+  "date": "2026-12-07T17:18:00Z"
  },
  {
   "src": "PR Newswire",
@@ -65,29 +115,9 @@
   "industry": "Technology",
   "region": "—",
   "value": "Undisclosed",
-  "title": "Yellow.ai and Bluerock Acquisition Corp. Advance Proposed Business Combination with Public Filing of Registration Statement on Form S-4",
-  "link": "https://www.prnewswire.com/news-releases/yellowai-and-bluerock-acquisition-corp-advance-proposed-business-combination-with-public-filing-of-registration-statement-on-form-s-4-302958001.html",
-  "date": "2026-12-04T13:40:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "US",
-  "value": "Undisclosed",
-  "title": "Joint Venture Acquires 340,715-Square-Foot, Two-Building Office Campus in Cerritos, California",
-  "link": "https://www.prnewswire.com/news-releases/joint-venture-acquires-340-715-square-foot-two-building-office-campus-in-cerritos-california-302957996.html",
-  "date": "2026-12-04T13:31:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "Technology",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Fabric Acquires PlushCare to Accelerate Its Physician-Led, AI-Native Care Model",
-  "link": "https://www.prnewswire.com/news-releases/fabric-acquires-plushcare-to-accelerate-its-physician-led-ai-native-care-model-302957678.html",
-  "date": "2026-12-04T13:00:00Z"
+  "title": "Arcline-Backed Continental Aerospace Technologies Acquires Penn Yan Aero",
+  "link": "https://www.prnewswire.com/news-releases/arcline-backed-continental-aerospace-technologies-acquires-penn-yan-aero-302959306.html",
+  "date": "2026-12-07T17:00:00Z"
  },
  {
   "src": "PR Newswire",
@@ -95,88 +125,58 @@
   "industry": "—",
   "region": "—",
   "value": "Undisclosed",
-  "title": "Talentech acquires Jobylon to strengthen its enterprise offering and accelerate growth in the Nordics and Benelux",
-  "link": "https://www.prnewswire.com/news-releases/talentech-acquires-jobylon-to-strengthen-its-enterprise-offering-and-accelerate-growth-in-the-nordics-and-benelux-302957966.html",
-  "date": "2026-12-04T12:47:00Z"
- },
- {
-  "src": "IPOScoop",
-  "type": "IPO",
-  "industry": "—",
-  "region": "—",
-  "value": "$80M",
-  "title": "The IPO Buzz: Football Manager SPAC Raises $80 Million",
-  "link": "https://www.iposcoop.com/the-ipo-buzz-football-manager-spac-raises-80-million/",
-  "date": "2026-12-04T12:27:36Z"
+  "title": "Olon Industries Acquires Premier EuroCase",
+  "link": "https://www.prnewswire.com/news-releases/olon-industries-acquires-premier-eurocase-302959398.html",
+  "date": "2026-12-07T16:52:00Z"
  },
  {
   "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "EigenQ and Silicon Valley Acquisition Corp. Announce Effectiveness of Form S-4 Registration Statement",
-  "link": "https://www.prnewswire.com/news-releases/eigenq-and-silicon-valley-acquisition-corp-announce-effectiveness-of-form-s-4-registration-statement-302957441.html",
-  "date": "2026-12-04T12:00:00Z"
- },
- {
-  "src": "PE Wire",
   "type": "M&A",
   "industry": "Energy",
   "region": "—",
-  "value": "$9.8B",
-  "title": "Apollo and CPPIB to acquire Capital Power in $9.8bn deal",
-  "link": "https://privateequitywire.com/news/apollo-and-cppib-to-acquire-capital-power-in-9-8bn-deal",
-  "date": "2026-12-04T10:46:00Z"
+  "value": "Undisclosed",
+  "title": "CMS Energy Announces Launch of Tender Offer for Any and All of its Outstanding 3.45% Senior Notes due 2027",
+  "link": "https://www.prnewswire.com/news-releases/cms-energy-announces-launch-of-tender-offer-for-any-and-all-of-its-outstanding-3-45-senior-notes-due-2027--302959290.html",
+  "date": "2026-12-07T15:11:00Z"
  },
  {
   "src": "PE Wire",
-  "type": "Financing",
-  "industry": "—",
-  "region": "—",
-  "value": "$880M",
-  "title": "T Rowe Price raises $880m for debut private equity fund",
-  "link": "https://privateequitywire.com/news/t-rowe-price-raises-880m-for-debut-private-equity-fund",
-  "date": "2026-12-04T10:32:00Z"
- },
- {
-  "src": "WSJ",
   "type": "M&A",
   "industry": "—",
   "region": "—",
-  "value": "Undisclosed",
-  "title": "Blockbuster IPOs Threaten to Flood the Market With Stock",
-  "link": "https://www.wsj.com/finance/stocks/blockbuster-ipos-threaten-to-flood-the-market-with-stock-62d78330?mod=rss_markets_main",
-  "date": "2026-12-04T10:30:00Z"
+  "value": "$8B",
+  "title": "TDR-backed Cumberland Farms in exclusive $8bn takeover talks with Couche-Tard",
+  "link": "https://privateequitywire.com/news/tdr-backed-cumberland-farms-in-exclusive-8bn-takeover-talks-with-couche-tard",
+  "date": "2026-12-07T14:45:00Z"
  },
  {
   "src": "PR Newswire",
   "type": "M&A",
-  "industry": "Financials",
-  "region": "Asia-Pacific",
-  "value": "Undisclosed",
-  "title": "Avatar Capital Partners Acquires 1,300-Unit Japan Multifamily Portfolio Backed by Mizuho Bank and Tokyu Land Capital Management Partnership",
-  "link": "https://www.prnewswire.com/news-releases/avatar-capital-partners-acquires-1-300-unit-japan-multifamily-portfolio-backed-by-mizuho-bank-and-tokyu-land-capital-management-partnership-302957045.html",
-  "date": "2026-12-04T02:00:00Z"
- },
- {
-  "src": "WSJ",
-  "type": "M&A",
-  "industry": "—",
+  "industry": "Industrials",
   "region": "—",
   "value": "Undisclosed",
-  "title": "Ulta Beauty Inks Partnership Deal with NFL",
-  "link": "https://www.wsj.com/business/earnings/ulta-beauty-lifts-full-year-outlook-on-strong-demand-1e83ed79?mod=pls_whats_news_us_business_f",
-  "date": "2026-12-03T22:43:00Z"
+  "title": "TCW Steel City Serves as Administrative Agent on Acquisition Financing for EPIC Piping LLC",
+  "link": "https://www.prnewswire.com/news-releases/tcw-steel-city-serves-as-administrative-agent-on-acquisition-financing-for-epic-piping-llc-302958488.html",
+  "date": "2026-12-07T14:05:00Z"
  },
  {
   "src": "PR Newswire",
   "type": "M&A",
-  "industry": "Telecom & Media",
+  "industry": "Healthcare",
   "region": "—",
   "value": "Undisclosed",
-  "title": "OpenLink Partners Acquires Ohio Transparent Telecom and Digital Access Ohio",
-  "link": "https://www.prnewswire.com/news-releases/openlink-partners-acquires-ohio-transparent-telecom-and-digital-access-ohio-302957376.html",
-  "date": "2026-12-03T21:53:00Z"
+  "title": "Quest Products Acquires Zellie's LLC, Accelerating Its Leadership in Oral Health Care",
+  "link": "https://www.prnewswire.com/news-releases/quest-products-acquires-zellies-llc-accelerating-its-leadership-in-oral-health-care-302958179.html",
+  "date": "2026-12-07T14:00:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "Technology",
+  "region": "US",
+  "value": "Undisclosed",
+  "title": "Closed Loop Private Equity-Backed Sage Sustainable Electronics Acquires Global Asset, Expanding National IT Asset Disposition Platform Into Texas",
+  "link": "https://www.prnewswire.com/news-releases/closed-loop-private-equity-backed-sage-sustainable-electronics-acquires-global-asset-expanding-national-it-asset-disposition-platform-into-texas-302958834.html",
+  "date": "2026-12-07T14:00:00Z"
  }
 ]
