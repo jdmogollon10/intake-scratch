@@ -1,103 +1,13 @@
 [
  {
-  "src": "WSJ",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "SpaceX, Tesla Call Off Talks to Execute Largest Merger in History",
-  "link": "https://www.wsj.com/business/spacex-tesla-stop-merger-talks-d258a995?mod=pls_whats_news_us_business_f",
-  "date": "2026-12-07T22:53:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "Strategic Investment",
-  "industry": "Energy",
-  "region": "Europe",
-  "value": "Undisclosed",
-  "title": "AIMCo and Ardian partner to invest in EWE, one of Germany's leading integrated energy utilities",
-  "link": "https://www.prnewswire.com/news-releases/aimco-and-ardian-partner-to-invest-in-ewe-one-of-germany-s-leading-integrated-energy-utilities-820767613.html",
-  "date": "2026-12-07T22:30:00Z"
- },
- {
-  "src": "WSJ",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "The Tesla-SpaceX Merger Is Put on Ice",
-  "link": "https://www.wsj.com/business/the-tesla-spacex-merger-is-put-on-ice-4cf4e5bc?mod=pls_whats_news_us_business_f",
-  "date": "2026-12-07T22:30:00Z"
- },
- {
-  "src": "MarketWatch",
-  "type": "M&A",
-  "industry": "Technology",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
-  "link": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
-  "date": "2026-12-07T21:30:00Z"
- },
- {
-  "src": "WSJ",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "SpaceX-Tesla Merger Fails to Launch",
-  "link": "https://www.wsj.com/finance/stocks/spacex-tesla-merger-fails-to-launch-d6bea000?mod=pls_whats_news_us_business_f",
-  "date": "2026-12-07T21:28:00Z"
- },
- {
-  "src": "MarketWatch",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
-  "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
-  "date": "2026-12-07T21:20:00Z"
- },
- {
   "src": "PR Newswire",
   "type": "M&A",
   "industry": "—",
   "region": "—",
   "value": "Undisclosed",
-  "title": "Equifax Completes Acquisition of Círculo de Crédito",
-  "link": "https://www.prnewswire.com/news-releases/equifax-completes-acquisition-of-circulo-de-credito-302959544.html",
-  "date": "2026-12-07T21:15:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Construction Partners, Inc. Completes North Carolina Acquisition",
-  "link": "https://www.prnewswire.com/news-releases/construction-partners-inc-completes-north-carolina-acquisition-302959515.html",
-  "date": "2026-12-07T21:15:00Z"
- },
- {
-  "src": "WSJ",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Stocks Decline, Tesla Shares Slide After SpaceX Merger Talks End",
-  "link": "https://www.wsj.com/finance/commodities-futures/u-s-stock-indexes-steady-as-23-hour-trade-arrives-9852b1ca?mod=rss_markets_main",
-  "date": "2026-12-07T19:35:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "North Carolina Fulfillment Company Stampede Changes Hands as Founders Exit and an Acquisition Entrepreneur Steps In",
-  "link": "https://www.prnewswire.com/news-releases/north-carolina-fulfillment-company-stampede-changes-hands-as-founders-exit-and-an-acquisition-entrepreneur-steps-in-302959523.html",
-  "date": "2026-12-07T19:12:00Z"
+  "title": "Dotwork Acquires LaunchNotes to Make Enterprise Decisions Stick",
+  "link": "https://www.prnewswire.com/news-releases/dotwork-acquires-launchnotes-to-make-enterprise-decisions-stick-302961107.html",
+  "date": "2026-12-08T21:33:00Z"
  },
  {
   "src": "PR Newswire",
@@ -105,19 +15,29 @@
   "industry": "Industrials",
   "region": "—",
   "value": "Undisclosed",
-  "title": "GrayMatter Acquires Guardian Manufacturing, Expanding Industrial Automation and Aerospace Expertise",
-  "link": "https://www.prnewswire.com/news-releases/graymatter-acquires-guardian-manufacturing-expanding-industrial-automation-and-aerospace-expertise-302959418.html",
-  "date": "2026-12-07T17:18:00Z"
+  "title": "Tru Arrow-Chase Properties Partners Acquires Light Industrial Building in Tampa Market",
+  "link": "https://www.prnewswire.com/news-releases/tru-arrow-chase-properties-partners-acquires-light-industrial-building-in-tampa-market-302960976.html",
+  "date": "2026-12-08T20:00:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "Strategic Investment",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Accor completes the disposal of its stake in Essendi",
+  "link": "https://www.prnewswire.com/news-releases/accor-completes-the-disposal-of-its-stake-in-essendi-302960430.html",
+  "date": "2026-12-08T17:00:00Z"
  },
  {
   "src": "PR Newswire",
   "type": "M&A",
-  "industry": "Technology",
-  "region": "—",
+  "industry": "—",
+  "region": "US",
   "value": "Undisclosed",
-  "title": "Arcline-Backed Continental Aerospace Technologies Acquires Penn Yan Aero",
-  "link": "https://www.prnewswire.com/news-releases/arcline-backed-continental-aerospace-technologies-acquires-penn-yan-aero-302959306.html",
-  "date": "2026-12-07T17:00:00Z"
+  "title": "MDS of Michigan Acquired by DXP Enterprises (NASDAQ: DXPE)",
+  "link": "https://www.prnewswire.com/news-releases/mds-of-michigan-acquired-by-dxp-enterprises-nasdaq-dxpe-302960542.html",
+  "date": "2026-12-08T16:12:00Z"
  },
  {
   "src": "PR Newswire",
@@ -125,58 +45,138 @@
   "industry": "—",
   "region": "—",
   "value": "Undisclosed",
-  "title": "Olon Industries Acquires Premier EuroCase",
-  "link": "https://www.prnewswire.com/news-releases/olon-industries-acquires-premier-eurocase-302959398.html",
-  "date": "2026-12-07T16:52:00Z"
+  "title": "Greenix Pest Control Expands into Maine with Acquisition of Insight Pest Solutions",
+  "link": "https://www.prnewswire.com/news-releases/greenix-pest-control-expands-into-maine-with-acquisition-of-insight-pest-solutions-302955367.html",
+  "date": "2026-12-08T15:28:00Z"
  },
  {
   "src": "PR Newswire",
   "type": "M&A",
-  "industry": "Energy",
+  "industry": "—",
   "region": "—",
   "value": "Undisclosed",
-  "title": "CMS Energy Announces Launch of Tender Offer for Any and All of its Outstanding 3.45% Senior Notes due 2027",
-  "link": "https://www.prnewswire.com/news-releases/cms-energy-announces-launch-of-tender-offer-for-any-and-all-of-its-outstanding-3-45-senior-notes-due-2027--302959290.html",
-  "date": "2026-12-07T15:11:00Z"
+  "title": "Copper Run surpasses 300 closed deals milestone following latest acquisition",
+  "link": "https://www.prnewswire.com/news-releases/copper-run-surpasses-300-closed-deals-milestone-following-latest-acquisition-302960724.html",
+  "date": "2026-12-08T15:13:00Z"
+ },
+ {
+  "src": "Crunchbase",
+  "type": "Financing",
+  "industry": "Technology",
+  "region": "—",
+  "value": "$6.5M",
+  "title": "Exclusive: Ex-Meta Engineers Raise $6.5M To Help AI Keep Up with Changes At Work",
+  "link": "https://news.crunchbase.com/ai/contextpath-enterprise-ai-sabir-alizada-majdi-haouech-meta/",
+  "date": "2026-12-08T15:00:32Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Pinnacle Mergers & Acquisitions Facilitates Sale of Twin Cities Performance Ferrari in Minnesota",
+  "link": "https://www.prnewswire.com/news-releases/pinnacle-mergers--acquisitions-facilitates-sale-of-twin-cities-performance-ferrari-in-minnesota-302960111.html",
+  "date": "2026-12-08T14:03:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "—",
+  "region": "US",
+  "value": "$20M",
+  "title": "Nickolas Asset Management Acquires American Tool & Mold's Clearwater Tooling Facility, Plans $20 Million Investment",
+  "link": "https://www.prnewswire.com/news-releases/nickolas-asset-management-acquires-american-tool--molds-clearwater-tooling-facility-plans-20-million-investment-302960002.html",
+  "date": "2026-12-08T14:00:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Seal Shield Acquires UV360 and Steribin, Establishing the Most Comprehensive UV-C Disinfection Patent Portfolio",
+  "link": "https://www.prnewswire.com/news-releases/seal-shield-acquires-uv360-and-steribin-establishing-the-most-comprehensive-uv-c-disinfection-patent-portfolio-302958326.html",
+  "date": "2026-12-08T14:00:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "Strategic Investment",
+  "industry": "Consumer",
+  "region": "Asia-Pacific",
+  "value": "Undisclosed",
+  "title": "Beach House Group Acquires Majority Stake in Australian Sunscreen Brand Standard Procedure",
+  "link": "https://www.prnewswire.com/news-releases/beach-house-group-acquires-majority-stake-in-australian-sunscreen-brand-standard-procedure-302959767.html",
+  "date": "2026-12-08T14:00:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "Technology",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Bluewave Technology Group Acquires CLD Consulting to Expand Cloud Communications and CX Services",
+  "link": "https://www.prnewswire.com/news-releases/bluewave-technology-group-acquires-cld-consulting-to-expand-cloud-communications-and-cx-services-302960598.html",
+  "date": "2026-12-08T14:00:00Z"
+ },
+ {
+  "src": "IPOScoop",
+  "type": "IPO",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "The IPO Buzz: Quiet Week in December with the Fed in Focus",
+  "link": "https://www.iposcoop.com/the-ipo-buzz-quiet-week-in-december-with-the-fed-in-focus/",
+  "date": "2026-12-08T13:48:34Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Royer Labs Acquires Mojave Audio, Expanding Its Portfolio of Premium Microphones and Recording Equipment",
+  "link": "https://www.prnewswire.com/news-releases/royer-labs-acquires-mojave-audio-expanding-its-portfolio-of-premium-microphones-and-recording-equipment-302960182.html",
+  "date": "2026-12-08T13:44:00Z"
  },
  {
   "src": "PE Wire",
   "type": "M&A",
   "industry": "—",
   "region": "—",
-  "value": "$8B",
-  "title": "TDR-backed Cumberland Farms in exclusive $8bn takeover talks with Couche-Tard",
-  "link": "https://privateequitywire.com/news/tdr-backed-cumberland-farms-in-exclusive-8bn-takeover-talks-with-couche-tard",
-  "date": "2026-12-07T14:45:00Z"
+  "value": "$6.5B",
+  "title": "TPG and CPP Investments acquire ParetoHealth in $6.5bn deal",
+  "link": "https://privateequitywire.com/news/tpg-and-cpp-investments-acquire-paretohealth-in-6-5bn-deal",
+  "date": "2026-12-08T10:41:00Z"
  },
  {
-  "src": "PR Newswire",
+  "src": "PE Wire",
   "type": "M&A",
-  "industry": "Industrials",
+  "industry": "—",
   "region": "—",
-  "value": "Undisclosed",
-  "title": "TCW Steel City Serves as Administrative Agent on Acquisition Financing for EPIC Piping LLC",
-  "link": "https://www.prnewswire.com/news-releases/tcw-steel-city-serves-as-administrative-agent-on-acquisition-financing-for-epic-piping-llc-302958488.html",
-  "date": "2026-12-07T14:05:00Z"
+  "value": "$6.5B",
+  "title": "Searchlight and BCI to exit Fidium in $6.5bn Verizon deal",
+  "link": "https://privateequitywire.com/news/searchlight-and-bci-to-exit-fidium-in-6-5bn-verizon-deal",
+  "date": "2026-12-08T10:34:00Z"
  },
  {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "Healthcare",
+  "src": "PE Wire",
+  "type": "Financing",
+  "industry": "—",
   "region": "—",
-  "value": "Undisclosed",
-  "title": "Quest Products Acquires Zellie's LLC, Accelerating Its Leadership in Oral Health Care",
-  "link": "https://www.prnewswire.com/news-releases/quest-products-acquires-zellies-llc-accelerating-its-leadership-in-oral-health-care-302958179.html",
-  "date": "2026-12-07T14:00:00Z"
+  "value": "$10B",
+  "title": "Coatue co-leads $10bn-plus Blue Origin funding round",
+  "link": "https://privateequitywire.com/news/coatue-co-leads-10bn-plus-blue-origin-funding-round",
+  "date": "2026-12-08T10:30:00Z"
  },
  {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "Technology",
-  "region": "US",
-  "value": "Undisclosed",
-  "title": "Closed Loop Private Equity-Backed Sage Sustainable Electronics Acquires Global Asset, Expanding National IT Asset Disposition Platform Into Texas",
-  "link": "https://www.prnewswire.com/news-releases/closed-loop-private-equity-backed-sage-sustainable-electronics-acquires-global-asset-expanding-national-it-asset-disposition-platform-into-texas-302958834.html",
-  "date": "2026-12-07T14:00:00Z"
+  "src": "PE Wire",
+  "type": "Financing",
+  "industry": "—",
+  "region": "—",
+  "value": "$13.4B",
+  "title": "Ares raises $13.4bn for global infrastructure debt investments",
+  "link": "https://privateequitywire.com/news/ares-raises-13-4bn-for-global-infrastructure-debt-investments",
+  "date": "2026-12-08T10:25:00Z"
  }
 ]
