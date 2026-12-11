@@ -1,133 +1,43 @@
 [
  {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
+  "src": "WSJ",
+  "type": "IPO",
+  "industry": "Financials",
   "region": "—",
   "value": "Undisclosed",
-  "title": "Maroone USA acquires Freeway Ford",
-  "link": "https://www.prnewswire.com/news-releases/maroone-usa-acquires-freeway-ford-302962566.html",
-  "date": "2026-12-09T22:43:00Z"
+  "title": "Fintech Company Plaid Plans Long-Awaited IPO Next Year",
+  "link": "https://www.wsj.com/finance/fintech-company-plaid-plans-long-awaited-ipo-next-year-a2a6040e?mod=pls_whats_news_us_business_f",
+  "date": "2026-12-11T00:03:00Z"
  },
  {
   "src": "PR Newswire",
   "type": "M&A",
-  "industry": "—",
+  "industry": "Financials",
   "region": "—",
   "value": "Undisclosed",
-  "title": "Ziegler Facilitates Strategic Introduction to Discovery Senior Living Leading to the Acquisition of Senior Solutions Management Group's Management Agreements",
-  "link": "https://www.prnewswire.com/news-releases/ziegler-facilitates-strategic-introduction-to-discovery-senior-living-leading-to-the-acquisition-of-senior-solutions-management-groups-management-agreements-302961649.html",
-  "date": "2026-12-09T21:00:00Z"
+  "title": "Future Standard Announces Proposed Merger of FS Credit Opportunities Corp. and FS Specialty Lending Fund",
+  "link": "https://www.prnewswire.com/news-releases/future-standard-announces-proposed-merger-of-fs-credit-opportunities-corp-and-fs-specialty-lending-fund-302963912.html",
+  "date": "2026-12-10T21:15:00Z"
  },
  {
   "src": "PR Newswire",
   "type": "M&A",
-  "industry": "—",
+  "industry": "Energy",
   "region": "—",
   "value": "Undisclosed",
-  "title": "Restoration Alliance Expands into Arizona with Acquisition of ServiceMaster Restoration by ORC",
-  "link": "https://www.prnewswire.com/news-releases/restoration-alliance-expands-into-arizona-with-acquisition-of-servicemaster-restoration-by-orc-302962433.html",
-  "date": "2026-12-09T20:18:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "New State Capital Partners Acquires Access, Unlocking New Chapter of Growth",
-  "link": "https://www.prnewswire.com/news-releases/new-state-capital-partners-acquires-access-unlocking-new-chapter-of-growth-302962225.html",
-  "date": "2026-12-09T17:15:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "US",
-  "value": "Undisclosed",
-  "title": "Texas businessmen and veteran growers acquire Green Valley Pecan Company and 6,517 acres in Sahuarita",
-  "link": "https://www.prnewswire.com/news-releases/texas-businessmen-and-veteran-growers-acquire-green-valley-pecan-company-and-6-517-acres-in-sahuarita-302962172.html",
-  "date": "2026-12-09T15:30:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Helium Ventures Acquires Leen, the Unified API for Security Data",
-  "link": "https://www.prnewswire.com/news-releases/helium-ventures-acquires-leen-the-unified-api-for-security-data-302961709.html",
-  "date": "2026-12-09T15:00:00Z"
+  "title": "Tree Care Partners Announces Three Strategic Acquisitions and Successful Refinancing to Support Continued Growth",
+  "link": "https://www.prnewswire.com/news-releases/tree-care-partners-announces-three-strategic-acquisitions-and-successful-refinancing-to-support-continued-growth-302963826.html",
+  "date": "2026-12-10T19:16:00Z"
  },
  {
   "src": "WSJ",
   "type": "M&A",
   "industry": "—",
   "region": "—",
-  "value": "$11.44B",
-  "title": "Melrose Industries Considering $11.44 Billion Takeover Proposal From Advent",
-  "link": "https://www.wsj.com/business/melrose-considering-11-44-billion-takeover-proposal-from-advent-4ae9ae18?mod=pls_whats_news_us_business_f",
-  "date": "2026-12-09T14:52:00Z"
- },
- {
-  "src": "WSJ",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "$2B",
-  "title": "Rory McIlroy-Backed Golf-Course Operator Strikes Nearly $2 Billion Deal",
-  "link": "https://www.wsj.com/business/deals/rory-mcilroy-backed-golf-course-operator-strikes-nearly-2-billion-deal-8efc6744?mod=pls_whats_news_us_business_f",
-  "date": "2026-12-09T14:49:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "Technology",
-  "region": "—",
   "value": "Undisclosed",
-  "title": "Arcessio Acquires Castor Technologies' Patented Manufacturability IP to Reduce Mechanical Part Costs",
-  "link": "https://www.prnewswire.com/news-releases/arcessio-acquires-castor-technologies-patented-manufacturability-ip-to-reduce-mechanical-part-costs-302961076.html",
-  "date": "2026-12-09T14:00:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "Industrials",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Aprio Expands Its Aerospace, Defense, Government & Space Powerhouse with Acquisition of Fairmont Consulting Group LLC",
-  "link": "https://www.prnewswire.com/news-releases/aprio-expands-its-aerospace-defense-government--space-powerhouse-with-acquisition-of-fairmont-consulting-group-llc-302961537.html",
-  "date": "2026-12-09T14:00:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "PureSpectrum Acquires Data Quality Co-op",
-  "link": "https://www.prnewswire.com/news-releases/purespectrum-acquires-data-quality-co-op-302961462.html",
-  "date": "2026-12-09T13:41:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "The J. M. Smucker Company Announces Expiration and Results of Cash Tender Offers for its Senior Notes",
-  "link": "https://www.prnewswire.com/news-releases/the-j-m-smucker-company-announces-expiration-and-results-of-cash-tender-offers-for-its-senior-notes-302961977.html",
-  "date": "2026-12-09T13:30:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "AdTech Holding Acquires Angle Agency, Expands into Apple Ads",
-  "link": "https://www.prnewswire.com/news-releases/adtech-holding-acquires-angle-agency-expands-into-apple-ads-302962065.html",
-  "date": "2026-12-09T13:20:00Z"
+  "title": "Law Firm Cahill Gordon to Merge With Hogan Lovells Cadwalader",
+  "link": "https://www.wsj.com/us-news/law/law-firm-cahill-gordon-to-merge-with-hogan-lovells-cadwalader-59dcbb9a?mod=pls_whats_news_us_business_f",
+  "date": "2026-12-10T18:32:00Z"
  },
  {
   "src": "PR Newswire",
@@ -135,9 +45,19 @@
   "industry": "Healthcare",
   "region": "—",
   "value": "Undisclosed",
-  "title": "Medallion Acquires A5 Healthcare, Launches a National Delegated Network",
-  "link": "https://www.prnewswire.com/news-releases/medallion-acquires-a5-healthcare-launches-a-national-delegated-network-302961190.html",
-  "date": "2026-12-09T13:10:00Z"
+  "title": "Curaleaf Acquires Option to Purchase Treevana Remedy's Medical Cannabis License in Georgia",
+  "link": "https://www.prnewswire.com/news-releases/curaleaf-acquires-option-to-purchase-treevana-remedys-medical-cannabis-license-in-georgia-302963775.html",
+  "date": "2026-12-10T18:27:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "Strategic Investment",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "ALIMENTATION COUCHE-TARD COMPLETES ACQUISITION OF CONTROLLING STAKE IN ŻABKA GROUP",
+  "link": "https://www.prnewswire.com/news-releases/alimentation-couche-tard-completes-acquisition-of-controlling-stake-in-abka-group-302963594.html",
+  "date": "2026-12-10T15:55:00Z"
  },
  {
   "src": "PR Newswire",
@@ -145,38 +65,118 @@
   "industry": "—",
   "region": "—",
   "value": "Undisclosed",
-  "title": "PEAK ROCK CAPITAL AFFILIATE COMPLETES ACQUISITION OF ACTION INDUSTRIES",
-  "link": "https://www.prnewswire.com/news-releases/peak-rock-capital-affiliate-completes-acquisition-of-action-industries-302961438.html",
-  "date": "2026-12-09T13:00:00Z"
+  "title": "Citrine Investment Group Affiliate Acquires Chandler Hall Senior Living Community in Newtown, Pennsylvania",
+  "link": "https://www.prnewswire.com/news-releases/citrine-investment-group-affiliate-acquires-chandler-hall-senior-living-community-in-newtown-pennsylvania-302962979.html",
+  "date": "2026-12-10T14:02:00Z"
  },
  {
-  "src": "WSJ",
-  "type": "M&A",
-  "industry": "Technology",
+  "src": "PR Newswire",
+  "type": "Strategic Investment",
+  "industry": "—",
   "region": "—",
   "value": "Undisclosed",
-  "title": "Nscale Cans Planned Purchase of AI-Software Startup Anyscale",
-  "link": "https://www.wsj.com/business/deals/nscale-cans-planned-purchase-of-ai-software-startup-anyscale-83719acf?mod=pls_whats_news_us_business_f",
-  "date": "2026-12-09T12:11:00Z"
+  "title": "Bell Canada announces sale of minority ownership stake in Northwestel to Sixty North Unity, financed in partnership with Canada Growth Fund",
+  "link": "https://www.prnewswire.com/news-releases/bell-canada-announces-sale-of-minority-ownership-stake-in-northwestel-to-sixty-north-unity-financed-in-partnership-with-canada-growth-fund-302962857.html",
+  "date": "2026-12-10T14:00:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "Financials",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Trucordia Acquires Assets of Eastern Michigan Agencies and Three Sixty Safety, Expanding Commercial Insurance and Workplace Safety Capabilities",
+  "link": "https://www.prnewswire.com/news-releases/trucordia-acquires-assets-of-eastern-michigan-agencies-and-three-sixty-safety-expanding-commercial-insurance-and-workplace-safety-capabilities-302962546.html",
+  "date": "2026-12-10T13:57:00Z"
  },
  {
   "src": "PR Newswire",
   "type": "M&A",
   "industry": "—",
+  "region": "LATAM",
+  "value": "Undisclosed",
+  "title": "TRG Acquires Hasar Mexico's Enterprise Mobility and Hardware Solutions Unit",
+  "link": "https://www.prnewswire.com/news-releases/trg-acquires-hasar-mexicos-enterprise-mobility-and-hardware-solutions-unit-302963406.html",
+  "date": "2026-12-10T13:56:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "Industrials",
+  "region": "US",
+  "value": "Undisclosed",
+  "title": "MySize (Nasdaq: MYSZ) Signs Definitive Agreement to Acquire Guardian Autonomy Solutions, Entering Autonomous and Unmanned Systems Market",
+  "link": "https://www.prnewswire.com/news-releases/mysize-nasdaq-mysz-signs-definitive-agreement-to-acquire-guardian-autonomy-solutions-entering-autonomous-and-unmanned-systems-market-302963372.html",
+  "date": "2026-12-10T13:30:00Z"
+ },
+ {
+  "src": "Crunchbase",
+  "type": "Financing",
+  "industry": "Healthcare",
+  "region": "—",
+  "value": "$7.5M",
+  "title": "Exclusive: Lenora Health Raises $7.5M To Run Employer Plans. It Only Makes Money If It Finds Savings",
+  "link": "https://news.crunchbase.com/health-wellness-biotech/operative-lorne-brown-lenora-health-employer-plan-funding/",
+  "date": "2026-12-10T13:00:05Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "Healthcare",
   "region": "—",
   "value": "Undisclosed",
-  "title": "Flō Networks Launches Public Tender Offers for Axtel at MXN 4.00 per CPO",
-  "link": "https://www.prnewswire.com/news-releases/fl-networks-launches-public-tender-offers-for-axtel-at-mxn-4-00-per-cpo-302961407.html",
-  "date": "2026-12-09T12:02:00Z"
+  "title": "Bausch Health Announces Proposal to Acquire Vanda Pharmaceuticals for $7.00 Per Share in an All-Cash Transaction",
+  "link": "https://www.prnewswire.com/news-releases/bausch-health-announces-proposal-to-acquire-vanda-pharmaceuticals-for-7-00-per-share-in-an-all-cash-transaction-302962703.html",
+  "date": "2026-12-10T13:00:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "—",
+  "region": "Brazil",
+  "value": "Undisclosed",
+  "title": "Mesh Acquires Aurex to Connect Stablecoins and Pix in Brazil",
+  "link": "https://www.prnewswire.com/news-releases/mesh-acquires-aurex-to-connect-stablecoins-and-pix-in-brazil-302961030.html",
+  "date": "2026-12-10T13:00:00Z"
  },
  {
   "src": "PE Wire",
-  "type": "Financing",
+  "type": "M&A",
   "industry": "—",
   "region": "—",
-  "value": "$25B",
-  "title": "Goldman Sachs to lead ClickHouse funding round at $25bn valuation",
-  "link": "https://privateequitywire.com/news/goldman-sachs-to-lead-clickhouse-funding-round-at-25bn-valuation",
-  "date": "2026-12-09T10:18:00Z"
+  "value": "£8.8B",
+  "title": "Advent and Bain in talks over £8.8bn Melrose takeover",
+  "link": "https://privateequitywire.com/news/advent-and-bain-in-talks-over-8-8bn-melrose-takeover",
+  "date": "2026-12-10T10:41:00Z"
+ },
+ {
+  "src": "PE Wire",
+  "type": "Strategic Investment",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Ares acquires minority stake in Copenhagen Infrastructure Partners",
+  "link": "https://privateequitywire.com/news/ares-acquires-minority-stake-in-copenhagen-infrastructure-partners",
+  "date": "2026-12-10T10:37:00Z"
+ },
+ {
+  "src": "PE Wire",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Investcorp-backed PKF O’Connor Davies in transatlantic merger talks",
+  "link": "https://privateequitywire.com/news/investcorp-backed-pkf-oconnor-davies-in-transatlantic-merger-talks",
+  "date": "2026-12-10T10:35:00Z"
+ },
+ {
+  "src": "PE Wire",
+  "type": "Strategic Investment",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Clearlake to make significant strategic investment in Troon, TPG and Leonard Green to exit",
+  "link": "https://privateequitywire.com/news/clearlake-to-acquire-troon-golf-from-tpg-and-leonard-green-in-2bn-deal",
+  "date": "2026-12-10T10:23:00Z"
  }
 ]
