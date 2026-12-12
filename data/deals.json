@@ -1,13 +1,163 @@
 [
  {
+  "src": "MarketWatch",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
+  "link": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
+  "date": "2026-12-12T01:02:00Z"
+ },
+ {
   "src": "WSJ",
-  "type": "IPO",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Stellantis Scraps Sale of Canada Plant After Striking Deal With Government",
+  "link": "https://www.wsj.com/world/americas/stellantis-scraps-sale-of-canada-plant-after-reaching-deal-with-government-7d5796ba?mod=pls_whats_news_us_business_f",
+  "date": "2026-12-11T19:26:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "Telecom & Media",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "From Fiber to Nursing Beds, Five Companies Sign Deals Worth Billions in Three Days",
+  "link": "https://www.prnewswire.com/news-releases/from-fiber-to-nursing-beds-five-companies-sign-deals-worth-billions-in-three-days-302964762.html",
+  "date": "2026-12-11T17:54:00Z"
+ },
+ {
+  "src": "WSJ",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Disney Seeks to Renew Jimmy Kimmel Deal, but Wants to Slash Costs",
+  "link": "https://www.wsj.com/business/media/disney-seeks-to-renew-jimmy-kimmel-deal-but-wants-to-slash-costs-d3931e9b?mod=pls_whats_news_us_business_f",
+  "date": "2026-12-11T17:18:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "—",
+  "region": "US",
+  "value": "Undisclosed",
+  "title": "Exchange Traded Concepts to Close and Liquidate DEEP Acquirers Small and Micro Deep Value ETF (NYSE: DEEP)",
+  "link": "https://www.prnewswire.com/news-releases/exchange-traded-concepts-to-close-and-liquidate-deep-acquirers-small-and-micro-deep-value-etf-nyse-deep-302964705.html",
+  "date": "2026-12-11T16:21:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Scarborough Company Acquired by Jeremy Hans of ETL Fund as Founder Retires After 48 Years",
+  "link": "https://www.prnewswire.com/news-releases/scarborough-company-acquired-by-jeremy-hans-of-etl-fund-as-founder-retires-after-48-years-302964635.html",
+  "date": "2026-12-11T15:15:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "Industrials",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Norton Packaging to Merge with M&M Industries",
+  "link": "https://www.prnewswire.com/news-releases/norton-packaging-to-merge-with-mm-industries-302964611.html",
+  "date": "2026-12-11T14:30:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "WJ Group acquires Stormtec and takes the Stormtec name across Canada",
+  "link": "https://www.prnewswire.com/news-releases/wj-group-acquires-stormtec-and-takes-the-stormtec-name-across-canada-302964092.html",
+  "date": "2026-12-11T14:00:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "GenieRx Completes Acquisition of Omnicare",
+  "link": "https://www.prnewswire.com/news-releases/genierx-completes-acquisition-of-omnicare-302964095.html",
+  "date": "2026-12-11T13:00:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "OceanaGold Closes Acquisition of Ausgold",
+  "link": "https://www.prnewswire.com/news-releases/oceanagold-closes-acquisition-of-ausgold-302964306.html",
+  "date": "2026-12-11T12:00:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
   "industry": "Financials",
   "region": "—",
   "value": "Undisclosed",
-  "title": "Fintech Company Plaid Plans Long-Awaited IPO Next Year",
-  "link": "https://www.wsj.com/finance/fintech-company-plaid-plans-long-awaited-ipo-next-year-a2a6040e?mod=pls_whats_news_us_business_f",
-  "date": "2026-12-11T00:03:00Z"
+  "title": "Arthur J. Gallagher & Co. Acquires Robins Row Insurance Holdings",
+  "link": "https://www.prnewswire.com/news-releases/arthur-j-gallagher--co-acquires-robins-row-insurance-holdings-302962420.html",
+  "date": "2026-12-11T11:45:00Z"
+ },
+ {
+  "src": "PE Wire",
+  "type": "IPO",
+  "industry": "—",
+  "region": "—",
+  "value": "$12B",
+  "title": "Lunate’s Axight eyes windfall from $12bn xFusion IPO",
+  "link": "https://privateequitywire.com/news/lunates-axight-eyes-windfall-from-12bn-xfusion-ipo",
+  "date": "2026-12-11T10:54:00Z"
+ },
+ {
+  "src": "PE Wire",
+  "type": "IPO",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Temasek-backed Atomberg IPO fully subscribed on first day",
+  "link": "https://privateequitywire.com/news/temasek-backed-atomberg-ipo-fully-subscribed-on-first-day",
+  "date": "2026-12-11T10:41:00Z"
+ },
+ {
+  "src": "PE Wire",
+  "type": "IPO",
+  "industry": "—",
+  "region": "—",
+  "value": "$161M",
+  "title": "KKR-backed InCred secures full subscription for $161m IPO",
+  "link": "https://privateequitywire.com/news/kkr-backed-incred-secures-full-subscription-for-161m-ipo",
+  "date": "2026-12-11T10:31:00Z"
+ },
+ {
+  "src": "PE Wire",
+  "type": "IPO",
+  "industry": "—",
+  "region": "Asia-Pacific",
+  "value": "Undisclosed",
+  "title": "TPG favours Asia OneHealthcare IPO as bidder interest cools",
+  "link": "https://privateequitywire.com/news/tpg-favours-asia-onehealthcare-ipo-as-bidder-interest-cools",
+  "date": "2026-12-11T10:18:00Z"
+ },
+ {
+  "src": "WSJ",
+  "type": "Strategic Investment",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Leonardo Board Approves Potential Avio Stake Increase Amid Iceye Takeover Bid",
+  "link": "https://www.wsj.com/business/leonardo-board-approves-potential-avio-stake-increase-amid-iceye-takeover-bid-687d24df?mod=pls_whats_news_us_business_f",
+  "date": "2026-12-11T07:01:00Z"
  },
  {
   "src": "PR Newswire",
@@ -28,155 +178,5 @@
   "title": "Tree Care Partners Announces Three Strategic Acquisitions and Successful Refinancing to Support Continued Growth",
   "link": "https://www.prnewswire.com/news-releases/tree-care-partners-announces-three-strategic-acquisitions-and-successful-refinancing-to-support-continued-growth-302963826.html",
   "date": "2026-12-10T19:16:00Z"
- },
- {
-  "src": "WSJ",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Law Firm Cahill Gordon to Merge With Hogan Lovells Cadwalader",
-  "link": "https://www.wsj.com/us-news/law/law-firm-cahill-gordon-to-merge-with-hogan-lovells-cadwalader-59dcbb9a?mod=pls_whats_news_us_business_f",
-  "date": "2026-12-10T18:32:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "Healthcare",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Curaleaf Acquires Option to Purchase Treevana Remedy's Medical Cannabis License in Georgia",
-  "link": "https://www.prnewswire.com/news-releases/curaleaf-acquires-option-to-purchase-treevana-remedys-medical-cannabis-license-in-georgia-302963775.html",
-  "date": "2026-12-10T18:27:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "Strategic Investment",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "ALIMENTATION COUCHE-TARD COMPLETES ACQUISITION OF CONTROLLING STAKE IN ŻABKA GROUP",
-  "link": "https://www.prnewswire.com/news-releases/alimentation-couche-tard-completes-acquisition-of-controlling-stake-in-abka-group-302963594.html",
-  "date": "2026-12-10T15:55:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Citrine Investment Group Affiliate Acquires Chandler Hall Senior Living Community in Newtown, Pennsylvania",
-  "link": "https://www.prnewswire.com/news-releases/citrine-investment-group-affiliate-acquires-chandler-hall-senior-living-community-in-newtown-pennsylvania-302962979.html",
-  "date": "2026-12-10T14:02:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "Strategic Investment",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Bell Canada announces sale of minority ownership stake in Northwestel to Sixty North Unity, financed in partnership with Canada Growth Fund",
-  "link": "https://www.prnewswire.com/news-releases/bell-canada-announces-sale-of-minority-ownership-stake-in-northwestel-to-sixty-north-unity-financed-in-partnership-with-canada-growth-fund-302962857.html",
-  "date": "2026-12-10T14:00:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "Financials",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Trucordia Acquires Assets of Eastern Michigan Agencies and Three Sixty Safety, Expanding Commercial Insurance and Workplace Safety Capabilities",
-  "link": "https://www.prnewswire.com/news-releases/trucordia-acquires-assets-of-eastern-michigan-agencies-and-three-sixty-safety-expanding-commercial-insurance-and-workplace-safety-capabilities-302962546.html",
-  "date": "2026-12-10T13:57:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "LATAM",
-  "value": "Undisclosed",
-  "title": "TRG Acquires Hasar Mexico's Enterprise Mobility and Hardware Solutions Unit",
-  "link": "https://www.prnewswire.com/news-releases/trg-acquires-hasar-mexicos-enterprise-mobility-and-hardware-solutions-unit-302963406.html",
-  "date": "2026-12-10T13:56:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "Industrials",
-  "region": "US",
-  "value": "Undisclosed",
-  "title": "MySize (Nasdaq: MYSZ) Signs Definitive Agreement to Acquire Guardian Autonomy Solutions, Entering Autonomous and Unmanned Systems Market",
-  "link": "https://www.prnewswire.com/news-releases/mysize-nasdaq-mysz-signs-definitive-agreement-to-acquire-guardian-autonomy-solutions-entering-autonomous-and-unmanned-systems-market-302963372.html",
-  "date": "2026-12-10T13:30:00Z"
- },
- {
-  "src": "Crunchbase",
-  "type": "Financing",
-  "industry": "Healthcare",
-  "region": "—",
-  "value": "$7.5M",
-  "title": "Exclusive: Lenora Health Raises $7.5M To Run Employer Plans. It Only Makes Money If It Finds Savings",
-  "link": "https://news.crunchbase.com/health-wellness-biotech/operative-lorne-brown-lenora-health-employer-plan-funding/",
-  "date": "2026-12-10T13:00:05Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "Healthcare",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Bausch Health Announces Proposal to Acquire Vanda Pharmaceuticals for $7.00 Per Share in an All-Cash Transaction",
-  "link": "https://www.prnewswire.com/news-releases/bausch-health-announces-proposal-to-acquire-vanda-pharmaceuticals-for-7-00-per-share-in-an-all-cash-transaction-302962703.html",
-  "date": "2026-12-10T13:00:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "Brazil",
-  "value": "Undisclosed",
-  "title": "Mesh Acquires Aurex to Connect Stablecoins and Pix in Brazil",
-  "link": "https://www.prnewswire.com/news-releases/mesh-acquires-aurex-to-connect-stablecoins-and-pix-in-brazil-302961030.html",
-  "date": "2026-12-10T13:00:00Z"
- },
- {
-  "src": "PE Wire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "£8.8B",
-  "title": "Advent and Bain in talks over £8.8bn Melrose takeover",
-  "link": "https://privateequitywire.com/news/advent-and-bain-in-talks-over-8-8bn-melrose-takeover",
-  "date": "2026-12-10T10:41:00Z"
- },
- {
-  "src": "PE Wire",
-  "type": "Strategic Investment",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Ares acquires minority stake in Copenhagen Infrastructure Partners",
-  "link": "https://privateequitywire.com/news/ares-acquires-minority-stake-in-copenhagen-infrastructure-partners",
-  "date": "2026-12-10T10:37:00Z"
- },
- {
-  "src": "PE Wire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Investcorp-backed PKF O’Connor Davies in transatlantic merger talks",
-  "link": "https://privateequitywire.com/news/investcorp-backed-pkf-oconnor-davies-in-transatlantic-merger-talks",
-  "date": "2026-12-10T10:35:00Z"
- },
- {
-  "src": "PE Wire",
-  "type": "Strategic Investment",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Clearlake to make significant strategic investment in Troon, TPG and Leonard Green to exit",
-  "link": "https://privateequitywire.com/news/clearlake-to-acquire-troon-golf-from-tpg-and-leonard-green-in-2bn-deal",
-  "date": "2026-12-10T10:23:00Z"
  }
 ]
