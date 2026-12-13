@@ -1,13 +1,13 @@
 [
  {
-  "src": "MarketWatch",
+  "src": "WSJ",
   "type": "M&A",
   "industry": "—",
   "region": "—",
   "value": "Undisclosed",
-  "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
-  "link": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
-  "date": "2026-12-12T01:02:00Z"
+  "title": "After SpaceX-Tesla Merger Talks Fail, Musk’s Biggest Fans Are Feeling Betrayed",
+  "link": "https://www.wsj.com/business/autos/tesla-spacex-merger-elon-musk-investors-3e7b8f0a?mod=pls_whats_news_us_business_f",
+  "date": "2026-12-12T10:30:00Z"
  },
  {
   "src": "WSJ",
@@ -28,16 +28,6 @@
   "title": "From Fiber to Nursing Beds, Five Companies Sign Deals Worth Billions in Three Days",
   "link": "https://www.prnewswire.com/news-releases/from-fiber-to-nursing-beds-five-companies-sign-deals-worth-billions-in-three-days-302964762.html",
   "date": "2026-12-11T17:54:00Z"
- },
- {
-  "src": "WSJ",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Disney Seeks to Renew Jimmy Kimmel Deal, but Wants to Slash Costs",
-  "link": "https://www.wsj.com/business/media/disney-seeks-to-renew-jimmy-kimmel-deal-but-wants-to-slash-costs-d3931e9b?mod=pls_whats_news_us_business_f",
-  "date": "2026-12-11T17:18:00Z"
  },
  {
   "src": "PR Newswire",
@@ -96,7 +86,7 @@
   "region": "—",
   "value": "Undisclosed",
   "title": "OceanaGold Closes Acquisition of Ausgold",
-  "link": "https://www.prnewswire.com/news-releases/oceanagold-closes-acquisition-of-ausgold-302964306.html",
+  "link": "https://www.prnewswire.com/news-releases/oceanagold-closes-acquisition-of-ausgold-885310828.html",
   "date": "2026-12-11T12:00:00Z"
  },
  {
@@ -178,5 +168,15 @@
   "title": "Tree Care Partners Announces Three Strategic Acquisitions and Successful Refinancing to Support Continued Growth",
   "link": "https://www.prnewswire.com/news-releases/tree-care-partners-announces-three-strategic-acquisitions-and-successful-refinancing-to-support-continued-growth-302963826.html",
   "date": "2026-12-10T19:16:00Z"
+ },
+ {
+  "src": "WSJ",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Law Firm Cahill Gordon to Merge With Hogan Lovells Cadwalader",
+  "link": "https://www.wsj.com/us-news/law/law-firm-cahill-gordon-to-merge-with-hogan-lovells-cadwalader-59dcbb9a?mod=pls_whats_news_us_business_f",
+  "date": "2026-12-10T18:32:00Z"
  }
 ]
