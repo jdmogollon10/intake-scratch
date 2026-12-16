@@ -3,131 +3,11 @@
   "src": "WSJ",
   "type": "M&A",
   "industry": "—",
-  "region": "—",
-  "value": "$11.2B",
-  "title": "AstraZeneca to Buy Rhythm for Up to $11.2 Billion",
-  "link": "https://www.wsj.com/business/deals/astrazeneca-to-buy-rhythm-for-up-to-11-2-billion-926283b8?mod=pls_whats_news_us_business_f",
-  "date": "2026-12-15T07:42:00Z"
- },
- {
-  "src": "MarketWatch",
-  "type": "M&A",
-  "industry": "Technology",
-  "region": "—",
+  "region": "US",
   "value": "Undisclosed",
-  "title": "Oracle’s shares jump after earnings beat and new cloud deals",
-  "link": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories",
-  "date": "2026-12-14T21:30:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "Divestiture",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Yatra to Sell Controlling Stake to ixigo",
-  "link": "https://www.prnewswire.com/news-releases/yatra-to-sell-controlling-stake-to-ixigo-302967010.html",
-  "date": "2026-12-14T21:29:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Pinnacle Mergers & Acquisitions Facilitates Sale of Oregon's Largest Volume Buick/GMC and Kia Dealerships",
-  "link": "https://www.prnewswire.com/news-releases/pinnacle-mergers--acquisitions-facilitates-sale-of-oregons-largest-volume-buickgmc-and-kia-dealerships-302966961.html",
-  "date": "2026-12-14T20:25:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Unlikely Collaborators Acquires SIY Global Expanding Perception Box Leadership Development",
-  "link": "https://www.prnewswire.com/news-releases/unlikely-collaborators-acquires-siy-global-expanding-perception-box-leadership-development-302966946.html",
-  "date": "2026-12-14T19:53:00Z"
- },
- {
-  "src": "WSJ",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "$134M",
-  "title": "Goldman Sachs Sets Record With $134 Million Deal Fee",
-  "link": "https://www.wsj.com/business/deals/goldman-sachs-record-deal-fee-ea4a71f9?mod=pls_whats_news_us_business_f",
-  "date": "2026-12-14T18:42:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "Technology",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Form Technologies to Acquire Castingpar Group, Expanding Global Aerospace & Defense Investment Casting Capabilities",
-  "link": "https://www.prnewswire.com/news-releases/form-technologies-to-acquire-castingpar-group-expanding-global-aerospace--defense-investment-casting-capabilities-302966786.html",
-  "date": "2026-12-14T18:00:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Aceable Begins Next Chapter in Growth Story Following Acquisition by Mill Point Capital",
-  "link": "https://www.prnewswire.com/news-releases/aceable-begins-next-chapter-in-growth-story-following-acquisition-by-mill-point-capital-302966720.html",
-  "date": "2026-12-14T17:00:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "Consumer",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "SAKAR INTERNATIONAL EXPANDS GLOBAL BRAND PORTFOLIO WITH ACQUISITION OF HOMEDICS, HOUSE OF MARLEY, MOTORDAYZ, REVAMP AND MORE!",
-  "link": "https://www.prnewswire.com/news-releases/sakar-international-expands-global-brand-portfolio-with-acquisition-of-homedics-house-of-marley-motordayz-revamp-and-more-302966741.html",
-  "date": "2026-12-14T15:47:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "Healthcare",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Data Chimp Labs and EcomIndustries Merge to Form KanziOS, a Governed Healthcare Operations Platform",
-  "link": "https://www.prnewswire.com/news-releases/data-chimp-labs-and-ecomindustries-merge-to-form-kanzios-a-governed-healthcare-operations-platform-302966735.html",
-  "date": "2026-12-14T15:42:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "BGL Announces the Acquisition of Middleby Outdoor by Turnspire Capital Partners",
-  "link": "https://www.prnewswire.com/news-releases/bgl-announces-the-acquisition-of-middleby-outdoor-by-turnspire-capital-partners-302966703.html",
-  "date": "2026-12-14T15:23:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "CFRA to Acquire Ned Davis Research",
-  "link": "https://www.prnewswire.com/news-releases/cfra-to-acquire-ned-davis-research-302966643.html",
-  "date": "2026-12-14T15:00:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "J.F. Lehman & Company Completes Acquisition of BNL Industries",
-  "link": "https://www.prnewswire.com/news-releases/jf-lehman--company-completes-acquisition-of-bnl-industries-302964944.html",
-  "date": "2026-12-14T14:15:00Z"
+  "title": "New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings",
+  "link": "https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?mod=pls_whats_news_us_business_f",
+  "date": "2026-12-16T03:53:00Z"
  },
  {
   "src": "PR Newswire",
@@ -135,19 +15,9 @@
   "industry": "Financials",
   "region": "—",
   "value": "Undisclosed",
-  "title": "Civista Bancshares, Inc. and Farmers Financial Corporation Announce Agreement for Civista to Acquire The Farmers Bank of Milton",
-  "link": "https://www.prnewswire.com/news-releases/civista-bancshares-inc-and-farmers-financial-corporation-announce-agreement-for-civista-to-acquire-the-farmers-bank-of-milton-302966650.html",
-  "date": "2026-12-14T14:15:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "Healthcare",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "DataSpring acquires Baton Health, uniting the nation's largest clinician dataset with continuous primary-source verification",
-  "link": "https://www.prnewswire.com/news-releases/dataspring-acquires-baton-health-uniting-the-nations-largest-clinician-dataset-with-continuous-primary-source-verification-302966066.html",
-  "date": "2026-12-14T14:14:00Z"
+  "title": "Royal Bank of Canada completes acquisition of Yarra Capital Management",
+  "link": "https://www.prnewswire.com/news-releases/royal-bank-of-canada-completes-acquisition-of-yarra-capital-management-302968550.html",
+  "date": "2026-12-16T02:00:00Z"
  },
  {
   "src": "PR Newswire",
@@ -155,28 +25,158 @@
   "industry": "Energy",
   "region": "—",
   "value": "Undisclosed",
-  "title": "HK Power Expands Pennsylvania Footprint with Acquisition of 27 MWdc Net Energy Metering Solar Portfolio from Prospect14",
-  "link": "https://www.prnewswire.com/news-releases/hk-power-expands-pennsylvania-footprint-with-acquisition-of-27-mwdc-net-energy-metering-solar-portfolio-from-prospect14-302966644.html",
-  "date": "2026-12-14T14:00:00Z"
+  "title": "ALIMENTATION COUCHE-TARD ANNOUNCES THE CLOSING OF ITS ACQUISITION OF IRVING OIL'S RETAIL FUEL AND CARDLOCK ASSETS IN QUÉBEC AND ONTARIO",
+  "link": "https://www.prnewswire.com/news-releases/alimentation-couche-tard-announces-the-closing-of-its-acquisition-of-irving-oils-retail-fuel-and-cardlock-assets-in-quebec-and-ontario-302968451.html",
+  "date": "2026-12-15T22:30:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "$232M",
+  "title": "Briar Capital Management Acquires $232 Million Summit Portfolio, 956 Class A Apartments in Lexington and Hampton Roads",
+  "link": "https://www.prnewswire.com/news-releases/briar-capital-management-acquires-232-million-summit-portfolio-956-class-a-apartments-in-lexington-and-hampton-roads-302968407.html",
+  "date": "2026-12-15T21:28:00Z"
+ },
+ {
+  "src": "MarketWatch",
+  "type": "M&A",
+  "industry": "Telecom & Media",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Trump talks up fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
+  "link": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories",
+  "date": "2026-12-15T21:24:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Thompson Acquires ICS Fire Systems, Expanding Specialized Fire Protection Capabilities in New England",
+  "link": "https://www.prnewswire.com/news-releases/thompson-acquires-ics-fire-systems-expanding-specialized-fire-protection-capabilities-in-new-england-302968359.html",
+  "date": "2026-12-15T20:29:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "Healthcare",
+  "region": "UK",
+  "value": "Undisclosed",
+  "title": "CJ Medical rejoint Vital Medtech à la suite de son acquisition par Fannin UK, une société du groupe Vital Medtech",
+  "link": "https://www.prnewswire.com/news-releases/cj-medical-rejoint-vital-medtech-a-la-suite-de-son-acquisition-par-fannin-uk-une-societe-du-groupe-vital-medtech-302968283.html",
+  "date": "2026-12-15T19:22:00Z"
+ },
+ {
+  "src": "Crunchbase",
+  "type": "M&A",
+  "industry": "Technology",
+  "region": "—",
+  "value": "$255M",
+  "title": "Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal",
+  "link": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
+  "date": "2026-12-15T19:09:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Rymar Acquires Rubaroc and Builds on Four Decades of Rubber Surfacing Innovation",
+  "link": "https://www.prnewswire.com/news-releases/rymar-acquires-rubaroc-and-builds-on-four-decades-of-rubber-surfacing-innovation-302968174.html",
+  "date": "2026-12-15T17:39:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Flō Networks Increases Tender Offer Price for Axtel to MXN 4.25 per CPO",
+  "link": "https://www.prnewswire.com/news-releases/flo-networks-increases-tender-offer-price-for-axtel-to-mxn-4-25-per-cpo-839090810.html",
+  "date": "2026-12-15T17:30:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "Financials",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "The Tel-Aviv Stock Exchange (TASE) Entry into Agreements for the Acquisition of Shares in Bank Clearing Center Ltd.",
+  "link": "https://www.prnewswire.com/news-releases/the-tel-aviv-stock-exchange-tase-entry-into-agreements-for-the-acquisition-of-shares-in-bank-clearing-center-ltd-302968151.html",
+  "date": "2026-12-15T17:16:00Z"
  },
  {
   "src": "WSJ",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "DoorDash Merger Attracts Scrutiny From Congressional Democrats",
+  "link": "https://www.wsj.com/business/doordash-merger-attracts-scrutiny-from-congressional-democrats-5dd085bf?mod=pls_whats_news_us_business_f",
+  "date": "2026-12-15T17:08:00Z"
+ },
+ {
+  "src": "IPOScoop",
   "type": "IPO",
   "industry": "—",
-  "region": "Asia-Pacific",
-  "value": "$2.65B",
-  "title": "Carlsberg’s India Business Seeks $2.65 Billion Valuation in IPO",
-  "link": "https://www.wsj.com/finance/stocks/carlsberg-launches-ipo-of-india-business-0ad2dd93?mod=pls_whats_news_us_business_f",
-  "date": "2026-12-14T11:32:00Z"
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "The IPO Buzz: Anthropic (ANT) in the Spotlight",
+  "link": "https://www.iposcoop.com/the-ipo-buzz-anthropic-ant-in-the-spotlight/",
+  "date": "2026-12-15T11:29:36Z"
+ },
+ {
+  "src": "WSJ",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "$11.2B",
+  "title": "AstraZeneca to Buy U.S. Obesity Specialist Rhythm for Up to $11.2 Billion",
+  "link": "https://www.wsj.com/business/deals/astrazeneca-to-buy-rhythm-for-up-to-11-2-billion-926283b8?mod=pls_whats_news_us_business_f",
+  "date": "2026-12-15T10:09:00Z"
  },
  {
   "src": "PE Wire",
   "type": "M&A",
-  "industry": "Industrials",
+  "industry": "Energy",
   "region": "—",
-  "value": "$74.4B",
-  "title": "Defence dealmaking hits record $74.4bn",
-  "link": "https://privateequitywire.com/news/defence-dealmaking-hits-record-74-4bn",
-  "date": "2026-12-14T10:24:00Z"
+  "value": "$29B",
+  "title": "HRTG to acquire $29bn energy private equity manager EIG",
+  "link": "https://privateequitywire.com/news/hrtg-to-acquire-29bn-energy-private-equity-manager-eig",
+  "date": "2026-12-15T09:51:00Z"
+ },
+ {
+  "src": "PE Wire",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "£5.7B",
+  "title": "Apollo’s £5.7bn easyJet takeover set for EU antitrust clearance",
+  "link": "https://privateequitywire.com/news/apollos-5-7bn-easyjet-takeover-set-for-eu-antitrust-clearance",
+  "date": "2026-12-15T09:47:00Z"
+ },
+ {
+  "src": "PE Wire",
+  "type": "Financing",
+  "industry": "Energy",
+  "region": "—",
+  "value": "$503M",
+  "title": "Power Sustainable raises $503m for second energy infrastructure fund",
+  "link": "https://privateequitywire.com/news/power-sustainable-raises-503m-for-second-energy-infrastructure-fund",
+  "date": "2026-12-15T09:34:00Z"
+ },
+ {
+  "src": "PE Wire",
+  "type": "Financing",
+  "industry": "—",
+  "region": "—",
+  "value": "£378M",
+  "title": "DE Shaw leads £378m Monzo funding round at $9.4bn valuation",
+  "link": "https://privateequitywire.com/news/de-shaw-leads-378m-monzo-funding-round-at-9-4bn-valuation",
+  "date": "2026-12-15T09:31:00Z"
  }
 ]
