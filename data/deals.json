@@ -1,6 +1,16 @@
 [
  {
   "src": "PR Newswire",
+  "type": "IPO",
+  "industry": "—",
+  "region": "US",
+  "value": "Undisclosed",
+  "title": "EigenQ Announces Martin Zinny as Post-Closing Chief Financial Officer Ahead of Anticipated Nasdaq Listing",
+  "link": "https://www.prnewswire.com/news-releases/eigenq-announces-martin-zinny-as-post-closing-chief-financial-officer-ahead-of-anticipated-nasdaq-listing-302971989.html",
+  "date": "2026-12-18T19:02:00Z"
+ },
+ {
+  "src": "PR Newswire",
   "type": "M&A",
   "industry": "Healthcare",
   "region": "—",
@@ -128,16 +138,6 @@
   "title": "Olin and Huntsman Announce Expected January 4 Closing Date for Merger",
   "link": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html",
   "date": "2026-12-18T13:00:00Z"
- },
- {
-  "src": "WSJ",
-  "type": "M&A",
-  "industry": "—",
-  "region": "Europe",
-  "value": "$1.1B",
-  "title": "Man Truck & Bus Eyes $1.1 Billion Germany Investment Following Labor Deal",
-  "link": "https://www.wsj.com/business/man-truck-bus-eyes-1-1-billion-germany-investment-following-labor-deal-927c5fb0?mod=rss_markets_main",
-  "date": "2026-12-18T11:58:00Z"
  },
  {
   "src": "PR Newswire",
