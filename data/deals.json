@@ -101,16 +101,6 @@
  },
  {
   "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "UK",
-  "value": "Undisclosed",
-  "title": "Sterling Announces Agreement to Acquire Birdsong Construction Company",
-  "link": "https://www.prnewswire.com/news-releases/sterling-announces-agreement-to-acquire-birdsong-construction-company-302971441.html",
-  "date": "2026-12-18T13:00:00Z"
- },
- {
-  "src": "PR Newswire",
   "type": "Strategic Investment",
   "industry": "—",
   "region": "—",
@@ -137,6 +127,16 @@
   "value": "Undisclosed",
   "title": "Olin and Huntsman Announce Expected January 4 Closing Date for Merger",
   "link": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html",
+  "date": "2026-12-18T13:00:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "—",
+  "region": "UK",
+  "value": "Undisclosed",
+  "title": "Sterling Announces Agreement to Acquire Birdsong Construction Company",
+  "link": "https://www.prnewswire.com/news-releases/sterling-announces-agreement-to-acquire-birdsong-construction-company-302971441.html",
   "date": "2026-12-18T13:00:00Z"
  },
  {
