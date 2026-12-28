@@ -3,6 +3,46 @@
   "src": "PR Newswire",
   "type": "M&A",
   "industry": "—",
+  "region": "US",
+  "value": "Undisclosed",
+  "title": "EigenQ Completes Business Combination with Silicon Valley Acquisition Corp.; Announces Nasdaq Trading Commencement",
+  "link": "https://www.prnewswire.com/news-releases/eigenq-completes-business-combination-with-silicon-valley-acquisition-corp-announces-nasdaq-trading-commencement-302975456.html",
+  "date": "2026-12-28T21:05:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "Healthcare",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "TURPAZ EXPANDS ITS HEALTH, WELLNESS AND LONGEVITY ACTIVITIES WITH THE ACQUISITION OF HERBAL REMEDIES LABORATORIES",
+  "link": "https://www.prnewswire.com/news-releases/turpaz-expands-its-health-wellness-and-longevity-activities-with-the-acquisition-of-herbal-remedies-laboratories-302975268.html",
+  "date": "2026-12-28T13:00:00Z"
+ },
+ {
+  "src": "IPOScoop",
+  "type": "IPO",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "The IPO Buzz: No Deals as U.S. Stocks Drop on Cuba News as 2026 Ends",
+  "link": "https://www.iposcoop.com/the-ipo-buzz-no-deals-as-u-s-stocks-drop-on-cuba-news-as-2026-ends/",
+  "date": "2026-12-28T12:01:14Z"
+ },
+ {
+  "src": "Crunchbase",
+  "type": "IPO",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "From Biggest IPO To Largest Funding Round, Startups Set Scores Of New Records In 2026",
+  "link": "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/",
+  "date": "2026-12-28T12:00:34Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "—",
   "region": "—",
   "value": "Undisclosed",
   "title": "Centerspace Announces Anticipated Closing Date of Merger with Independence Realty Trust; Declares Dividend in Connection with Pending Merger",
@@ -80,16 +120,6 @@
   "date": "2026-12-24T10:44:00Z"
  },
  {
-  "src": "WSJ",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "A Year of Historic IPOs Masks a Shrinking Pool of Public Companies",
-  "link": "https://www.wsj.com/finance/investing/why-this-years-blockbuster-ipos-werent-a-win-for-public-markets-5663b844?mod=rss_markets_main",
-  "date": "2026-12-24T10:30:00Z"
- },
- {
   "src": "PR Newswire",
   "type": "M&A",
   "industry": "Telecom & Media",
@@ -148,35 +178,5 @@
   "title": "Altria, Japan Tobacco Make Final $38.6 Billion Proposal to Buy Imperial Brands",
   "link": "https://www.wsj.com/business/altria-japan-tobacco-make-final-38-6-billion-proposal-to-buy-imperial-brands-8f892942?mod=pls_whats_news_us_business_f",
   "date": "2026-12-23T14:30:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "Industrials",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "TransDigm's Extant Aerospace Completes Acquisition of Woodward Product Lines",
-  "link": "https://www.prnewswire.com/news-releases/transdigms-extant-aerospace-completes-acquisition-of-woodward-product-lines-302974392.html",
-  "date": "2026-12-23T14:21:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
-  "link": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html",
-  "date": "2026-12-23T14:00:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "Technology",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "First Principles Tech Acquires PAIRIN, Strengthening Its AI-Native Workforce Development Offerings",
-  "link": "https://www.prnewswire.com/news-releases/first-principles-tech-acquires-pairin-strengthening-its-ai-native-workforce-development-offerings-302974061.html",
-  "date": "2026-12-23T13:47:00Z"
  }
 ]
