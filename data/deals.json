@@ -2,6 +2,46 @@
  {
   "src": "PR Newswire",
   "type": "M&A",
+  "industry": "Technology",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Hall Lidar and Velodyne Space Acquire 80,000-Square-Foot Montana Headquarters, Bringing High-Tech Manufacturing and Hundreds of Jobs to the State",
+  "link": "https://www.prnewswire.com/news-releases/hall-lidar-and-velodyne-space-acquire-80-000-square-foot-montana-headquarters-bringing-high-tech-manufacturing-and-hundreds-of-jobs-to-the-state-302975896.html",
+  "date": "2026-12-29T17:56:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "Industrials",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Active Thermal Solutions Purchases Key Assets of Thermal Solutions Manufacturing Including its Heavy Duty Division",
+  "link": "https://www.prnewswire.com/news-releases/active-thermal-solutions-purchases-key-assets-of-thermal-solutions-manufacturing-including-its-heavy-duty-division-302975848.html",
+  "date": "2026-12-29T15:00:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "Technology",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Wand AI Acquires Quantillium to Accelerate Autonomous Financial Intelligence and Expand Its AI Workforce Capabilities",
+  "link": "https://www.prnewswire.com/news-releases/wand-ai-acquires-quantillium-to-accelerate-autonomous-financial-intelligence-and-expand-its-ai-workforce-capabilities-302975555.html",
+  "date": "2026-12-29T14:30:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "Real Estate",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Great Outdoors Group Announces Commencement of Tender Offer to Acquire Sportsman's Warehouse Holdings, Inc.",
+  "link": "https://www.prnewswire.com/news-releases/great-outdoors-group-announces-commencement-of-tender-offer-to-acquire-sportsmans-warehouse-holdings-inc-302975530.html",
+  "date": "2026-12-29T13:45:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
   "industry": "—",
   "region": "US",
   "value": "Undisclosed",
@@ -80,36 +120,6 @@
   "date": "2026-12-24T15:30:00Z"
  },
  {
-  "src": "PR Newswire",
-  "type": "Divestiture",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Conagra Brands Enters Into Definitive Agreement with Highbury Canco to Divest Its Canadian Tomato Business",
-  "link": "https://www.prnewswire.com/news-releases/conagra-brands-enters-into-definitive-agreement-with-highbury-canco-to-divest-its-canadian-tomato-business-302974632.html",
-  "date": "2026-12-24T13:05:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash",
-  "link": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
-  "date": "2026-12-24T12:30:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Hyperscale Data Announces Intent to Launch a Cash Tender Offer to Acquire Up to $5,000,000 of Outstanding Shares at $0.19 Per Share",
-  "link": "https://www.prnewswire.com/news-releases/hyperscale-data-announces-intent-to-launch-a-cash-tender-offer-to-acquire-up-to-5-000-000-of-outstanding-shares-at-0-19-per-share-302974663.html",
-  "date": "2026-12-24T11:30:00Z"
- },
- {
   "src": "WSJ",
   "type": "M&A",
   "industry": "—",
@@ -118,26 +128,6 @@
   "title": "Imperial Brands Shares Top FTSE 100 Risers as Altria, Japan Tobacco Takeover Nears",
   "link": "https://www.wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=pls_whats_news_us_business_f",
   "date": "2026-12-24T10:44:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "Telecom & Media",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Active Interest Media Acquires Annie's Attic Brands and Assets, Establishes Fiber Arts & Crafts Group",
-  "link": "https://www.prnewswire.com/news-releases/active-interest-media-acquires-annies-attic-brands-and-assets-establishes-fiber-arts--crafts-group-302974582.html",
-  "date": "2026-12-23T21:48:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Silicon Valley Acquisition Corp. Shareholders Approve Business Combination with EigenQ",
-  "link": "https://www.prnewswire.com/news-releases/silicon-valley-acquisition-corp-shareholders-approve-business-combination-with-eigenq-302974544.html",
-  "date": "2026-12-23T21:00:00Z"
  },
  {
   "src": "WSJ",
@@ -150,26 +140,6 @@
   "date": "2026-12-23T19:37:00Z"
  },
  {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "Technology",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Arcline-Backed Continental Aerospace Technologies Announces Acquisition of Aircraft Specialties Services",
-  "link": "https://www.prnewswire.com/news-releases/arcline-backed-continental-aerospace-technologies-announces-acquisition-of-aircraft-specialties-services-302974433.html",
-  "date": "2026-12-23T17:00:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Century Living Acquires Former Regal Continental Theater Site in Denver, Begins Construction on Two-Building, 333-Unit Apartment Community",
-  "link": "https://www.prnewswire.com/news-releases/century-living-acquires-former-regal-continental-theater-site-in-denver-begins-construction-on-two-building-333-unit-apartment-community-302973344.html",
-  "date": "2026-12-23T14:56:00Z"
- },
- {
   "src": "WSJ",
   "type": "M&A",
   "industry": "—",
@@ -178,5 +148,35 @@
   "title": "Altria, Japan Tobacco Make Final $38.6 Billion Proposal to Buy Imperial Brands",
   "link": "https://www.wsj.com/business/altria-japan-tobacco-make-final-38-6-billion-proposal-to-buy-imperial-brands-8f892942?mod=pls_whats_news_us_business_f",
   "date": "2026-12-23T14:30:00Z"
+ },
+ {
+  "src": "PE Wire",
+  "type": "M&A",
+  "industry": "Financials",
+  "region": "—",
+  "value": "$10B",
+  "title": "GTCR nears deal for $10bn insurance software business Applied Systems",
+  "link": "https://privateequitywire.com/news/gtcr-nears-deal-for-10bn-insurance-software-business-applied-systems",
+  "date": "2026-12-23T11:30:00Z"
+ },
+ {
+  "src": "PE Wire",
+  "type": "Strategic Investment",
+  "industry": "—",
+  "region": "—",
+  "value": "$3.4B",
+  "title": "Brookfield sells stake in $3.4bn hydropower portfolio",
+  "link": "https://privateequitywire.com/news/brookfield-sells-stake-in-3-4bn-hydropower-portfolio",
+  "date": "2026-12-23T11:25:00Z"
+ },
+ {
+  "src": "PE Wire",
+  "type": "Strategic Investment",
+  "industry": "—",
+  "region": "—",
+  "value": "$1.46B",
+  "title": "Apollo to acquire Shell’s Silicon Ranch stake for $1.46bn",
+  "link": "https://privateequitywire.com/news/apollo-to-acquire-shells-silicon-ranch-stake-for-1-46bn",
+  "date": "2026-12-23T11:21:00Z"
  }
 ]
