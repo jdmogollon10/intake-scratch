@@ -2,6 +2,116 @@
  {
   "src": "PR Newswire",
   "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "BNCCORP and OppFi Mutually Terminate Acquisition Agreement",
+  "link": "https://www.prnewswire.com/news-releases/bnccorp-and-oppfi-mutually-terminate-acquisition-agreement-302976697.html",
+  "date": "2026-12-30T23:01:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "Financials",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Luminate Bank to acquire Interlinc Mortgage, Adding a Nationally Recognized Mortgage Lender to Its Growing Platform",
+  "link": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html",
+  "date": "2026-12-30T22:45:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "Technology",
+  "region": "US",
+  "value": "$450M",
+  "title": "American Industrial Technologies Executes Definitive Merger Agreement to Go Public on Nasdaq Through $450 Million Merger with SIM Acquisition Corp. I",
+  "link": "https://www.prnewswire.com/news-releases/american-industrial-technologies-executes-definitive-merger-agreement-to-go-public-on-nasdaq-through-450-million-merger-with-sim-acquisition-corp-i-302976632.html",
+  "date": "2026-12-30T21:45:00Z"
+ },
+ {
+  "src": "WSJ",
+  "type": "IPO",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Oura Removes Pricing, Size from IPO Filing",
+  "link": "https://www.wsj.com/business/oura-removes-pricing-size-from-ipo-filing-2b14c0cc?mod=pls_whats_news_us_business_f",
+  "date": "2026-12-30T18:39:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Valvoline™ Global Operations Completes Acquisition of Luval S.A.",
+  "link": "https://www.prnewswire.com/news-releases/valvoline-global-operations-completes-acquisition-of-luval-sa-302976495.html",
+  "date": "2026-12-30T17:00:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "Technology",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "NESR Completes Majority Acquisition of DyVaR® Water Technology",
+  "link": "https://www.prnewswire.com/news-releases/nesr-completes-majority-acquisition-of-dyvar-water-technology-302976365.html",
+  "date": "2026-12-30T12:41:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "Telecom & Media",
+  "region": "Europe",
+  "value": "Undisclosed",
+  "title": "Huhtamaki expands European molded fiber footprint with the acquisition of Grupo Celulosas Moldeadas",
+  "link": "https://www.prnewswire.com/news-releases/huhtamaki-expands-european-molded-fiber-footprint-with-the-acquisition-of-grupo-celulosas-moldeadas-302976356.html",
+  "date": "2026-12-30T12:23:00Z"
+ },
+ {
+  "src": "Crunchbase",
+  "type": "M&A",
+  "industry": "Healthcare",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Billion-Dollar Startup Acquisitions Surge As AI And Biotech Fuel M&A Boom",
+  "link": "https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data/",
+  "date": "2026-12-30T12:00:35Z"
+ },
+ {
+  "src": "WSJ",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "America’s Car Dealers Have Finally Run Into a Negotiator They Can’t Wear Down",
+  "link": "https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab?mod=pls_whats_news_us_business_f",
+  "date": "2026-12-30T10:30:00Z"
+ },
+ {
+  "src": "WSJ",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "$7B",
+  "title": "SK Hynix to Buy About $7 Billion of Equipment From ASML",
+  "link": "https://www.wsj.com/business/deals/sk-hynix-to-buy-about-7-billion-of-equipment-from-asml-ce538762?mod=pls_whats_news_us_business_f",
+  "date": "2026-12-30T09:31:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "Healthcare",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Concord Medical Announces Entry into Share Purchase Agreement for the Sale of Ascendium Group Limited",
+  "link": "https://www.prnewswire.com/news-releases/concord-medical-announces-entry-into-share-purchase-agreement-for-the-sale-of-ascendium-group-limited-302976018.html",
+  "date": "2026-12-29T21:15:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
   "industry": "Technology",
   "region": "—",
   "value": "Undisclosed",
@@ -40,26 +150,6 @@
   "date": "2026-12-29T13:45:00Z"
  },
  {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "US",
-  "value": "Undisclosed",
-  "title": "EigenQ Completes Business Combination with Silicon Valley Acquisition Corp.; Announces Nasdaq Trading Commencement",
-  "link": "https://www.prnewswire.com/news-releases/eigenq-completes-business-combination-with-silicon-valley-acquisition-corp-announces-nasdaq-trading-commencement-302975456.html",
-  "date": "2026-12-28T21:05:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "Healthcare",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "TURPAZ EXPANDS ITS HEALTH, WELLNESS AND LONGEVITY ACTIVITIES WITH THE ACQUISITION OF HERBAL REMEDIES LABORATORIES",
-  "link": "https://www.prnewswire.com/news-releases/turpaz-expands-its-health-wellness-and-longevity-activities-with-the-acquisition-of-herbal-remedies-laboratories-302975268.html",
-  "date": "2026-12-28T13:00:00Z"
- },
- {
   "src": "IPOScoop",
   "type": "IPO",
   "industry": "—",
@@ -80,16 +170,6 @@
   "date": "2026-12-28T12:00:34Z"
  },
  {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Centerspace Announces Anticipated Closing Date of Merger with Independence Realty Trust; Declares Dividend in Connection with Pending Merger",
-  "link": "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html",
-  "date": "2026-12-24T18:05:00Z"
- },
- {
   "src": "IPOScoop",
   "type": "IPO",
   "industry": "—",
@@ -98,85 +178,5 @@
   "title": "The IPO Buzz: Happy Holidays! Merry Christmas! Happy New Year!",
   "link": "https://www.iposcoop.com/the-ipo-buzz-happy-holidays-merry-christmas-happy-new-year-2/",
   "date": "2026-12-24T17:40:19Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Quarterhill Completes Acquisition of Conduent Tolling Solutions Business",
-  "link": "https://www.prnewswire.com/news-releases/quarterhill-completes-acquisition-of-conduent-tolling-solutions-business-302974895.html",
-  "date": "2026-12-24T17:13:00Z"
- },
- {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "Technology",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Arcline-Backed Continental Aerospace Technologies Announces Acquisition of AeroTec Engines Ltd.",
-  "link": "https://www.prnewswire.com/news-releases/arcline-backed-continental-aerospace-technologies-announces-acquisition-of-aerotec-engines-ltd-302974855.html",
-  "date": "2026-12-24T15:30:00Z"
- },
- {
-  "src": "WSJ",
-  "type": "M&A",
-  "industry": "—",
-  "region": "UK",
-  "value": "Undisclosed",
-  "title": "Imperial Brands Shares Top FTSE 100 Risers as Altria, Japan Tobacco Takeover Nears",
-  "link": "https://www.wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=pls_whats_news_us_business_f",
-  "date": "2026-12-24T10:44:00Z"
- },
- {
-  "src": "WSJ",
-  "type": "M&A",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Arnault Family Proposes Tender Offer for Outstanding Christian Dior Shares",
-  "link": "https://www.wsj.com/business/retail/arnault-family-proposes-tender-offer-for-outstanding-christian-dior-shares-ca50da99?mod=pls_whats_news_us_business_f",
-  "date": "2026-12-23T19:37:00Z"
- },
- {
-  "src": "WSJ",
-  "type": "M&A",
-  "industry": "—",
-  "region": "Asia-Pacific",
-  "value": "$38.6B",
-  "title": "Altria, Japan Tobacco Make Final $38.6 Billion Proposal to Buy Imperial Brands",
-  "link": "https://www.wsj.com/business/altria-japan-tobacco-make-final-38-6-billion-proposal-to-buy-imperial-brands-8f892942?mod=pls_whats_news_us_business_f",
-  "date": "2026-12-23T14:30:00Z"
- },
- {
-  "src": "PE Wire",
-  "type": "M&A",
-  "industry": "Financials",
-  "region": "—",
-  "value": "$10B",
-  "title": "GTCR nears deal for $10bn insurance software business Applied Systems",
-  "link": "https://privateequitywire.com/news/gtcr-nears-deal-for-10bn-insurance-software-business-applied-systems",
-  "date": "2026-12-23T11:30:00Z"
- },
- {
-  "src": "PE Wire",
-  "type": "Strategic Investment",
-  "industry": "—",
-  "region": "—",
-  "value": "$3.4B",
-  "title": "Brookfield sells stake in $3.4bn hydropower portfolio",
-  "link": "https://privateequitywire.com/news/brookfield-sells-stake-in-3-4bn-hydropower-portfolio",
-  "date": "2026-12-23T11:25:00Z"
- },
- {
-  "src": "PE Wire",
-  "type": "Strategic Investment",
-  "industry": "—",
-  "region": "—",
-  "value": "$1.46B",
-  "title": "Apollo to acquire Shell’s Silicon Ranch stake for $1.46bn",
-  "link": "https://privateequitywire.com/news/apollo-to-acquire-shells-silicon-ranch-stake-for-1-46bn",
-  "date": "2026-12-23T11:21:00Z"
  }
 ]
