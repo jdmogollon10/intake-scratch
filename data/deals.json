@@ -1,5 +1,35 @@
 [
  {
+  "src": "PE Wire",
+  "type": "Take-Private",
+  "industry": "—",
+  "region": "Europe",
+  "value": "€434.8M",
+  "title": "Carlyle backs founder-led take-private of Italy's GPI at €434.8m valuation",
+  "link": "https://privateequitywire.com/news/carlyle-backs-founder-led-take-private-of-italys-gpi-at-434-8m-valuation",
+  "date": "2026-12-31T15:13:00Z"
+ },
+ {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Blueport Acquisition Ltd and SINGAUTO Inc. Announce Shareholder Approval of Business Combination",
+  "link": "https://www.prnewswire.com/news-releases/blueport-acquisition-ltd-and-singauto-inc-announce-shareholder-approval-of-business-combination-302976778.html",
+  "date": "2026-12-31T09:00:00Z"
+ },
+ {
+  "src": "WSJ",
+  "type": "IPO",
+  "industry": "—",
+  "region": "—",
+  "value": "Undisclosed",
+  "title": "Hong Kong’s IPO Market Had Another Banner Year. A Repeat in 2027 Looks Harder",
+  "link": "https://www.wsj.com/finance/stocks/hong-kongs-ipo-market-had-another-banner-year-a-repeat-in-2027-looks-harder-b9a97784?mod=rss_markets_main",
+  "date": "2026-12-31T03:45:00Z"
+ },
+ {
   "src": "PR Newswire",
   "type": "M&A",
   "industry": "—",
@@ -148,35 +178,5 @@
   "title": "Great Outdoors Group Announces Commencement of Tender Offer to Acquire Sportsman's Warehouse Holdings, Inc.",
   "link": "https://www.prnewswire.com/news-releases/great-outdoors-group-announces-commencement-of-tender-offer-to-acquire-sportsmans-warehouse-holdings-inc-302975530.html",
   "date": "2026-12-29T13:45:00Z"
- },
- {
-  "src": "IPOScoop",
-  "type": "IPO",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "The IPO Buzz: No Deals as U.S. Stocks Drop on Cuba News as 2026 Ends",
-  "link": "https://www.iposcoop.com/the-ipo-buzz-no-deals-as-u-s-stocks-drop-on-cuba-news-as-2026-ends/",
-  "date": "2026-12-28T12:01:14Z"
- },
- {
-  "src": "Crunchbase",
-  "type": "IPO",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "From Biggest IPO To Largest Funding Round, Startups Set Scores Of New Records In 2026",
-  "link": "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/",
-  "date": "2026-12-28T12:00:34Z"
- },
- {
-  "src": "IPOScoop",
-  "type": "IPO",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "The IPO Buzz: Happy Holidays! Merry Christmas! Happy New Year!",
-  "link": "https://www.iposcoop.com/the-ipo-buzz-happy-holidays-merry-christmas-happy-new-year-2/",
-  "date": "2026-12-24T17:40:19Z"
  }
 ]
