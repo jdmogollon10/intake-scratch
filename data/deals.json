@@ -1,5 +1,15 @@
 [
  {
+  "src": "PR Newswire",
+  "type": "M&A",
+  "industry": "Energy",
+  "region": "US",
+  "value": "Undisclosed",
+  "title": "American Water and Essential Utilities Proposed Merger Progresses with Approval from the North Carolina Utilities Commission",
+  "link": "https://www.prnewswire.com/news-releases/american-water-and-essential-utilities-proposed-merger-progresses-with-approval-from-the-north-carolina-utilities-commission-302977135.html",
+  "date": "2026-12-31T21:15:00Z"
+ },
+ {
   "src": "PE Wire",
   "type": "Take-Private",
   "industry": "—",
@@ -18,16 +28,6 @@
   "title": "Blueport Acquisition Ltd and SINGAUTO Inc. Announce Shareholder Approval of Business Combination",
   "link": "https://www.prnewswire.com/news-releases/blueport-acquisition-ltd-and-singauto-inc-announce-shareholder-approval-of-business-combination-302976778.html",
   "date": "2026-12-31T09:00:00Z"
- },
- {
-  "src": "WSJ",
-  "type": "IPO",
-  "industry": "—",
-  "region": "—",
-  "value": "Undisclosed",
-  "title": "Hong Kong’s IPO Market Had Another Banner Year. A Repeat in 2027 Looks Harder",
-  "link": "https://www.wsj.com/finance/stocks/hong-kongs-ipo-market-had-another-banner-year-a-repeat-in-2027-looks-harder-b9a97784?mod=rss_markets_main",
-  "date": "2026-12-31T03:45:00Z"
  },
  {
   "src": "PR Newswire",
@@ -170,13 +170,13 @@
   "date": "2026-12-29T14:30:00Z"
  },
  {
-  "src": "PR Newswire",
-  "type": "M&A",
-  "industry": "Real Estate",
+  "src": "IPOScoop",
+  "type": "IPO",
+  "industry": "—",
   "region": "—",
   "value": "Undisclosed",
-  "title": "Great Outdoors Group Announces Commencement of Tender Offer to Acquire Sportsman's Warehouse Holdings, Inc.",
-  "link": "https://www.prnewswire.com/news-releases/great-outdoors-group-announces-commencement-of-tender-offer-to-acquire-sportsmans-warehouse-holdings-inc-302975530.html",
-  "date": "2026-12-29T13:45:00Z"
+  "title": "The IPO Buzz: No Deals as U.S. Stocks Drop on Cuba News as 2026 Ends",
+  "link": "https://www.iposcoop.com/the-ipo-buzz-no-deals-as-u-s-stocks-drop-on-cuba-news-as-2026-ends/",
+  "date": "2026-12-28T12:01:14Z"
  }
 ]
